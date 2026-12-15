@@ -1,5 +1,7 @@
 import json
+import os
 import tempfile
+import textwrap
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -40,6 +42,43 @@ class RepairPipelineTests(unittest.TestCase):
             for hour in (3, 16):
                 with self.subTest(quote=quote, hour=hour):
                     self.assertFalse(should_screen(datetime(2026, 12, 15, hour), "2026-10-19", quote)[0])
+
+    def test_daily_cache_only_resumes_trusted_same_day_failed_scans(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
+        scope = workflow.split("id: resume_scope", 1)[1].split("      - name:", 1)[0]
+        self.assertIn("steps.gate.outputs.run == 'true'", scope)
+        self.assertIn("!inputs.ui_only", scope)
+        self.assertIn("github.ref == 'refs/heads/main'", scope)
+        self.assertIn("github.repository == 'lupufan0519-design/ali-stock-daily-picks'", scope)
+        self.assertLess(workflow.index("actions/cache/restore@"), workflow.index("id: screening"))
+        self.assertLess(workflow.index("id: screening"), workflow.index("actions/cache/save@"))
+        path = "path: cache/daily_bars/tencent_qfq/${{ steps.resume_scope.outputs.day }}/*.json"
+        self.assertEqual(workflow.count(path), 2)
+        self.assertIn("restore-keys: daily-qfq-v1-${{ steps.resume_scope.outputs.day }}-", workflow)
+        self.assertIn("${{ github.run_id }}-${{ github.run_attempt }}", workflow)
+        self.assertIn("DAILY_CACHE_RESUME:", workflow)
+        self.assertIn("failure() && steps.screening.outcome == 'failure'", workflow)
+        self.assertIn("steps.cache_growth.outputs.grew == 'true'", workflow)
+        self.assertNotIn("cache/daily_bars", next(line for line in workflow.splitlines() if "git add" in line))
+
+    def test_daily_cache_scope_uses_actual_completed_day_not_dispatch_day(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
+        code = workflow.split("id: resume_scope", 1)[1].split("python - <<'PY'\n", 1)[1].split("\n          PY", 1)[0]
+        for bootstrap, requested, expected in (
+            ("false", "", "2025-12-15"),
+            ("true", "", "2025-12-12"),
+            ("true", "2025-12-11", "2025-12-11"),
+            ("true", "2025-12-13", ""),
+            ("true", "../../cache", ""),
+            ("true", "2099-01-01", ""),
+        ):
+            outputs = {}
+            with self.subTest(bootstrap=bootstrap, requested=requested), \
+                 patch.dict(os.environ, CLOSE_DATE="2025-12-15", BOOTSTRAP_LIVE=bootstrap, BOOTSTRAP_DATE=requested), \
+                 patch.object(cloud_daily, "read_bootstrap_trade_date", return_value="2025-12-12"), \
+                 patch.object(cloud_gate, "write_github_output", side_effect=outputs.__setitem__):
+                exec(textwrap.dedent(code), {})
+                self.assertEqual(outputs.get("day", ""), expected)
 
     def test_midnight_retry_passes_last_completed_date_even_when_quote_endpoint_fails(self):
         outputs = {}

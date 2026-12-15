@@ -165,7 +165,22 @@ class PayloadFreshnessTests(unittest.TestCase):
         self.assertEqual(result["signal_base_date"], "2026-09-09")
         self.assertFalse(result["live_pools"]["available"])
         self.assertEqual(result["quote_count"], 1)
+        self.assertIn("选股暂停", result["note"])
         record.assert_not_called()
+
+    def test_completed_close_does_not_keep_waiting_message(self):
+        payload = {"trade_date": "2026-09-22", "config": CFG, "live_universe": [seed(base="2026-09-22")]}
+        with patch("intraday.fetch_quotes", return_value=(
+            {"002132": quote(time="15:00:00")}, "fixture", "local",
+        )), patch("intraday.load_history", return_value={"dates": []}), \
+                patch("intraday.build_live_tracking", return_value={}), \
+                patch("intraday.record_intraday_pools", return_value=({"dates": []}, False)):
+            result = build_live_payload(
+                payload, datetime(2026, 9, 22, 23, tzinfo=ZoneInfo("Asia/Shanghai")),
+                trading_sessions=SESSIONS[:-1], reference_trade_date="2026-09-22",
+            )
+        self.assertEqual(result["selection_status"], "ready")
+        self.assertIn("已完成收盘扫描", result["note"])
 
     def test_missing_or_stale_quotes_cannot_create_removals(self):
         for quotes in ({}, {"002132": quote(time="09:30:00")}, {"002132": quote(day="2026-09-21")}):

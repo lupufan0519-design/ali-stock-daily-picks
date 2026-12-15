@@ -96,8 +96,14 @@ class DailyPricesTests(unittest.TestCase):
             self.assertEqual(daily.fetch_reference_sessions("2026-09-21"), ["2026-09-21"])
             self.assertEqual(daily.fetch_market_sessions()["latest_session"], "2026-09-22")
         data["quote_date"] = "2026-09-23"
-        with patch.object(daily, "fetch_daily_prices", return_value=data), self.assertRaises(daily.StaleDailyData):
+        with patch.object(daily, "fetch_daily_prices", return_value=data), \
+             patch("secondary_daily.fetch_secondary_sessions", side_effect=ValueError("unavailable")), \
+             self.assertRaises(daily.StaleDailyData):
             daily.fetch_market_sessions()
+        reference = {"latest_session": "2026-09-23"}
+        with patch.object(daily, "fetch_daily_prices", return_value=data), \
+             patch("secondary_daily.fetch_secondary_sessions", return_value=reference):
+            self.assertEqual(daily.fetch_market_sessions(), reference)
 
     def test_request_explicitly_asks_qfq_and_bounds_retries(self):
         with patch.object(daily, "_get_json", return_value=payload()) as getter:

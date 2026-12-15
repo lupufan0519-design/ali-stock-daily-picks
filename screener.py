@@ -5,6 +5,7 @@ import csv
 import html
 import json
 import math
+import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -1188,11 +1189,32 @@ def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluati
     if not workers:
         return [], []
     started = time.monotonic()
-    print(f"切换腾讯 HTTPS 前复权日线；目标交易日 {expected}；{workers} 路并发", flush=True)
+    print(f"切换 HTTPS 前复权日线；目标交易日 {expected}；{workers} 路并发", flush=True)
+    quotes = {}
+    if cfg.get("_latest_session") == expected and not cfg.get("_daily_cache_only"):
+        from intraday import fetch_tencent_quotes
+        try:
+            quotes = fetch_tencent_quotes([{"market": x.market, "code": x.code} for x in universe])
+        except Exception as exc:
+            print(f"批量报价校验不可用：{type(exc).__name__}", flush=True)
+
+    def request_bars(symbol, code):
+        quote = quotes.get(code)
+        if quote and str(quote.get("server_time", ""))[:10] == expected:
+            from sina_daily import fetch_sina_daily
+            try:
+                return fetch_sina_daily(symbol, cfg["history_bars"], expected, quote)
+            except (OSError, ValueError, RuntimeError):
+                pass
+        return fetch_session_prices(symbol, cfg["history_bars"], expected,
+                                    latest_session=cfg.get("_latest_session") == expected)
 
     def fetch_one(stock: Stock):
         symbol = ("sh" if stock.market == 1 else "sz") + stock.code
         try:
+            quote = quotes.get(stock.code, {})
+            if str(quote.get("server_time", ""))[:10] == expected and is_st_name(quote.get("name", "")):
+                return None, "", "st_excluded"
             if stock.code in cfg.get("_confirmed_prelisting", {}):
                 return None, "", "not_yet_listed"
             suspension = cfg.get("_confirmed_suspensions", {}).get(stock.code)
@@ -1203,8 +1225,7 @@ def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluati
             if data is None:
                 if cfg.get("_daily_cache_only"):
                     raise ValueError(f"No settled daily cache for {symbol} {expected}")
-                data = fetch_session_prices(symbol, cfg["history_bars"], expected,
-                                            latest_session=cfg.get("_latest_session") == expected)
+                data = request_bars(symbol, stock.code)
             if (is_st_name(data.get("quote_name", ""))
                     and data.get("quote_date", "") >= expected):
                 # Current source name, not a stale universe label, is evidence
@@ -1217,7 +1238,8 @@ def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluati
             if not tradable:
                 return None, "", "suspended_confirmed"
             # A company can become ST after the universe cache was written.
-            current_stock = replace(stock, name=data.get("quote_name") or stock.name)
+            current_name = quote.get("name") if str(quote.get("server_time", ""))[:10] == expected else ""
+            current_stock = replace(stock, name=current_name or data.get("quote_name") or stock.name)
             item = evaluate(current_stock, [Bar(**bar) for bar in data["bars"]], cfg)
             if item is not None:
                 item.live_seed["daily_price_source"] = data["source"] + " qfq"
@@ -1318,7 +1340,7 @@ def _scan_market_impl(cfg: dict, codes: set[str] | None = None) -> tuple[list[Ev
 
     usable_hosts = probe_daily_hosts(hosts, cfg) if cfg.get("_daily_source") != "http" else []
     if not usable_hosts:
-        cfg["_daily_price_source"] = "Tencent HTTPS qfq"
+        cfg["_daily_price_source"] = "HTTPS qfq (see evaluated_by_source)"
         evaluations, errors = scan_http_daily(universe, cfg)
         evaluations.sort(key=lambda x: (x.selected, x.matched_count, x.yellow_count, x.change_pct), reverse=True)
         return evaluations, errors, len(universe)
@@ -1348,7 +1370,7 @@ def _scan_market_impl(cfg: dict, codes: set[str] | None = None) -> tuple[list[Ev
         flush=True,
     )
     if errors:
-        cfg["_daily_price_source"] = "TDX forward-adjusted daily + Tencent HTTPS qfq fallback"
+        cfg["_daily_price_source"] = "TDX forward-adjusted daily + HTTPS qfq fallback"
         for error in errors[:5]:
             print(f"TDX 行情错误样例: {error}", flush=True)
         failed_codes = {line.split(" ", 1)[0] for line in errors}
@@ -1433,6 +1455,8 @@ def scan_market(cfg: dict, codes: set[str] | None = None) -> tuple[list[Evaluati
     # Return only private audit fields through cfg; public strategy parameters
     # remain unchanged and bootstrap/write_outputs receive the same calendar.
     cfg["_excluded_reason_counts"] = {}
+    if os.environ.get("DAILY_CACHE_RESUME") == "1":
+        cfg["_use_daily_cache"] = True
     try:
         evaluations, errors, scanned = _scan_market_impl(cfg, codes)
         rejected = audit_evaluation_windows(evaluations, cfg)
