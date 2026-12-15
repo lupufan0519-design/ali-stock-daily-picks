@@ -4,8 +4,11 @@ on:
   schedule:
     # 17:40 China Standard Time fallback. External triggers run at 15:40/16:40.
     - cron: "40 9 * * 1-5"
-    # 09:00 CST: recover the previous completed session if the evening failed.
-    - cron: "0 1 * * 1-5"
+    # 20:17 Shanghai time, when previously delayed daily bars can be ready.
+    - cron: "17 12 * * 1-5"
+    # Mon-Fri 00:17, 03:17 and 06:17 Shanghai time = Sun-Thu UTC.
+    # Delayed jobs recheck local time and the latest committed snapshot.
+    - cron: "17 16,19,22 * * 0-4"
   workflow_dispatch:
     inputs:
       force:
@@ -51,6 +54,9 @@ jobs:
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v6
+        with:
+          # A preceding queued run may have published since this event fired.
+          ref: ${{ github.ref }}
       - name: Check completed trading day
         id: gate
         env:

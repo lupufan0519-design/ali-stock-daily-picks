@@ -1180,7 +1180,7 @@ def probe_daily_hosts(hosts: Sequence[str], cfg: dict) -> list[str]:
 def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluation], list[str]]:
     """Bounded HTTPS fallback, explicit qfq basis, with per-symbol raw cache."""
     from daily_market_data import (
-        fetch_daily_prices, load_daily_cache, save_daily_cache, validate_freshness,
+        fetch_session_prices, load_daily_cache, save_daily_cache, validate_freshness,
     )
 
     expected = cfg["_expected_trade_date"]
@@ -1203,7 +1203,8 @@ def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluati
             if data is None:
                 if cfg.get("_daily_cache_only"):
                     raise ValueError(f"No settled daily cache for {symbol} {expected}")
-                data = fetch_daily_prices(symbol, cfg["history_bars"], through_date=expected)
+                data = fetch_session_prices(symbol, cfg["history_bars"], expected,
+                                            latest_session=cfg.get("_latest_session") == expected)
             if (is_st_name(data.get("quote_name", ""))
                     and data.get("quote_date", "") >= expected):
                 # Current source name, not a stale universe label, is evidence
@@ -1219,7 +1220,7 @@ def scan_http_daily(universe: Sequence[Stock], cfg: dict) -> tuple[list[Evaluati
             current_stock = replace(stock, name=data.get("quote_name") or stock.name)
             item = evaluate(current_stock, [Bar(**bar) for bar in data["bars"]], cfg)
             if item is not None:
-                item.live_seed["daily_price_source"] = "Tencent HTTPS qfq"
+                item.live_seed["daily_price_source"] = data["source"] + " qfq"
             reason = "" if item is not None else (
                 "insufficient_history" if len(data["bars"]) < cfg.get("minimum_history_bars", 100)
                 else "no_trading_volume"
@@ -1290,6 +1291,7 @@ def _scan_market_impl(cfg: dict, codes: set[str] | None = None) -> tuple[list[Ev
     if not sessions:
         raise RuntimeError(f"实际交易日数据未覆盖目标日期 {as_of}")
     cfg["_expected_trade_date"] = sessions[-1]
+    cfg["_latest_session"] = reference["latest_session"]
     cfg["_trading_dates"] = list(reference["sessions"])
     for key, fetcher in (("suspensions", fetch_nontrading_evidence), ("prelisting", fetch_prelisting_evidence)):
         try:
@@ -1401,11 +1403,16 @@ def write_scan_diagnostics(cfg: dict, evaluations: Sequence[Evaluation], errors:
         not item.eligible or is_st_name(item.name) for item in evaluations
     )
     excluded["no_recent_bottom"] = sum(item.eligible and not item.bottom_ok for item in evaluations)
+    price_sources = {}
+    for item in evaluations:
+        source = item.live_seed.get("daily_price_source", "TDX forward-adjusted daily")
+        price_sources[source] = price_sources.get(source, 0) + 1
     diagnostics = {
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "requested_trade_date": cfg.get("_as_of_date", ""),
         "trade_date": cfg.get("_expected_trade_date", ""),
         "source": cfg.get("_daily_price_source", "reference index / source preflight"),
+        "evaluated_by_source": price_sources,
         "scanned": scanned, "evaluated": len(evaluations), "error_count": len(errors),
         "errors": list(errors), "excluded_reason_counts": excluded,
         "trading_dates": cfg.get("_trading_dates", []),

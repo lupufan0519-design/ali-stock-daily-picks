@@ -1,11 +1,12 @@
 import json
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
 import cloud_daily
+import cloud_gate
 from audit_signal_history import repair_history
 from cloud_gate import should_screen
 from rebuild_ui import rebuild_ui
@@ -13,11 +14,45 @@ from rebuild_ui import rebuild_ui
 
 class RepairPipelineTests(unittest.TestCase):
     def test_before_open_can_repair_completed_session_not_current_intraday(self):
-        self.assertTrue(should_screen(datetime(2026, 9, 23, 9), "2026-09-09", "2026-09-22")[0])
-        self.assertFalse(should_screen(datetime(2026, 9, 23, 9), "2026-09-22", "2026-09-22")[0])
+        self.assertTrue(should_screen(datetime(2026, 9, 23, 8, 44), "2026-09-09", "2026-09-22")[0])
+        self.assertFalse(should_screen(datetime(2026, 9, 23, 8, 44), "2026-09-22", "2026-09-22")[0])
+        self.assertFalse(should_screen(datetime(2026, 9, 23, 8, 45), "2026-09-09", "2026-09-22")[0])
         self.assertFalse(should_screen(datetime(2026, 9, 23, 10), "2026-09-09", "2026-09-22")[0])
         self.assertFalse(should_screen(datetime(2026, 9, 23, 9), "2026-09-09", "2026-09-23")[0])
         self.assertFalse(should_screen(datetime(2026, 9, 26, 9), "2026-09-09", "2026-09-25")[0])
+
+    def test_daily_retries_run_on_shanghai_weekdays_with_a_full_job_budget(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
+        self.assertIn('cron: "17 12 * * 1-5"', workflow)
+        self.assertIn('cron: "17 16,19,22 * * 0-4"', workflow)
+        self.assertIn('ref: ${{ github.ref }}', workflow)
+        self.assertIn("timeout-minutes: 45", workflow)
+        for hour in (16, 19, 22):
+            with self.subTest(hour=hour):
+                monday = datetime(2026, 12, 13, hour, 17, tzinfo=timezone.utc)
+                saturday = datetime(2026, 12, 11, hour, 17, tzinfo=timezone.utc)
+                self.assertTrue(should_screen(monday, "2026-12-10", "2026-12-11")[0])
+                self.assertFalse(should_screen(monday, "2026-12-11", "2026-12-11")[0])
+                self.assertFalse(should_screen(saturday, "2026-12-10", "2026-12-11")[0])
+
+    def test_bad_or_absent_reference_dates_do_not_trigger_a_scan(self):
+        for quote in ("", "2026-12-13", "2026-11-31", "2026-12-16"):
+            for hour in (3, 16):
+                with self.subTest(quote=quote, hour=hour):
+                    self.assertFalse(should_screen(datetime(2026, 12, 15, hour), "2026-10-19", quote)[0])
+
+    def test_midnight_retry_passes_last_completed_date_even_when_quote_endpoint_fails(self):
+        outputs = {}
+        with patch("sys.argv", ["cloud_gate.py"]), \
+             patch.object(cloud_gate, "datetime", wraps=datetime) as clock, \
+             patch.object(cloud_gate, "read_last_trade_date", return_value="2026-10-19"), \
+             patch.object(cloud_gate, "fetch_tencent_trade_date", side_effect=TimeoutError), \
+             patch("daily_market_data.fetch_market_sessions", return_value={"latest_session": "2026-12-15"}), \
+             patch.object(cloud_gate, "write_github_output", side_effect=outputs.__setitem__):
+            clock.now.return_value = datetime(2026, 12, 16, 0, 17, tzinfo=cloud_gate.SHANGHAI)
+            self.assertEqual(cloud_gate.main(), 0)
+        self.assertEqual(outputs["run"], "true")
+        self.assertEqual(outputs["trade_date"], "2026-12-15")
 
     def test_close_cutoff_is_forwarded_to_actual_scan(self):
         today = datetime.now().astimezone().strftime("%Y-%m-%d")
