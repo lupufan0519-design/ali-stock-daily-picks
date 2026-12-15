@@ -121,26 +121,56 @@ def parse_daily_payload(payload: dict, symbol: str, *, through_date: str = "") -
 
 
 def fetch_daily_prices(symbol: str, count: int = 180, *, through_date: str = "",
-                       attempts: int = 3) -> dict:
+                       attempts: int = 3, latest_session: bool = False) -> dict:
     if not re.fullmatch(r"(?:sh|sz)\d{6}", symbol):
         raise ValueError("Invalid market symbol")
     end = _date(through_date) if through_date else ""
     if not 1 <= count <= 640:
         raise ValueError("Daily candle count must be between 1 and 640")
-    query = urlencode({
-        "param": f"{symbol},day,,{end},{count},qfq", "r": time.time_ns(),
-    })
+    # An explicit end date can omit the newest daily bar even after the close.
+    # Keep the requested date as the local cutoff and require an exact match.
+    query_end = "" if latest_session else end
     last_error = None
     for attempt in range(max(1, attempts)):
         try:
+            query = urlencode({
+                "param": f"{symbol},day,,{query_end},{count},qfq", "r": time.time_ns() + attempt,
+            })
             endpoint = ENDPOINTS[0] if (attempt == 0 or (attempts >= 3 and attempt == 1)) else ENDPOINTS[1]
             url = endpoint + "?" + query
-            return parse_daily_payload(_get_json(url), symbol, through_date=end)
+            data = parse_daily_payload(_get_json(url), symbol, through_date=end)
+            data["bars"] = data["bars"][-count:]
+            if end:
+                # Retain the current exchange risk-name evidence for the
+                # screener to exclude it even if this security has no daily bar.
+                if data["quote_date"] >= end and "ST" in data["quote_name"].upper():
+                    return data
+                validate_freshness(data, end)
+            return data
         except Exception as exc:
             last_error = exc
             if attempt + 1 < attempts:
                 time.sleep(0.3 * (attempt + 1))
+    if isinstance(last_error, StaleDailyData):
+        raise last_error
     raise DailyDataError(f"{symbol} HTTPS daily failed: {type(last_error).__name__}: {last_error}") from last_error
+
+
+def fetch_session_prices(symbol: str, count: int, expected: str, *, latest_session: bool) -> dict:
+    """Retry a stale or unavailable series with a separate full qfq history."""
+    from secondary_daily import fetch_secondary_daily
+
+    try:
+        return fetch_daily_prices(symbol, count, through_date=expected, latest_session=latest_session)
+    except DailyDataError as primary:
+        try:
+            data = fetch_secondary_daily(symbol, count, expected)
+            if (data.get("symbol") != symbol or data.get("adjustment") != "qfq"
+                    or not data.get("quote_name") or not validate_freshness(data, expected)):
+                raise DailyDataError("invalid backup series")
+            return data
+        except (OSError, ValueError) as backup:
+            raise DailyDataError(f"{primary}; alternate source: {backup}") from backup
 
 
 def fetch_market_sessions(count: int = 240) -> dict:

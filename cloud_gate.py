@@ -5,10 +5,12 @@ import json
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+
+from signal_freshness import valid_trade_date
 
 
 ROOT = Path(__file__).resolve().parent
@@ -17,6 +19,8 @@ SNAPSHOT_PATH = ROOT / "cloud_snapshot.json"
 HISTORY_PATH = ROOT / "results" / "history.json"
 SHANGHAI = ZoneInfo("Asia/Shanghai")
 SCREENING_START = "15:35"
+# Keep the full 45-minute job timeout clear of the 09:30 intraday publisher.
+CATCHUP_BEFORE = "08:45"
 
 
 def read_json_trade_date(path: Path, key: str) -> str:
@@ -77,6 +81,21 @@ def fetch_tencent_trade_date() -> str:
     return parse_tencent_trade_date(raw)
 
 
+def fetch_completed_reference_date() -> str:
+    """Require a real exchange date even if the quick quote endpoint is down."""
+    try:
+        quoted = fetch_tencent_trade_date()
+        if valid_trade_date(quoted):
+            return quoted
+    except Exception as exc:
+        print(f"Trade-date preflight unavailable: {type(exc).__name__}: {exc}")
+    from daily_market_data import fetch_market_sessions
+
+    # The daily endpoint cross-checks the latest bar against the index quote.
+    # Let an outage of both sources fail this attempt, rather than guessing.
+    return fetch_market_sessions()["latest_session"]
+
+
 def should_screen(
     now: datetime,
     last_trade_date: str,
@@ -93,20 +112,20 @@ def should_screen(
         return True, "manual force"
     if local_now.weekday() >= 5:
         return False, "weekend"
-    if local_now.strftime("%H:%M") < SCREENING_START:
-        # A scheduled evening job can start after midnight. Before the next
-        # opening, repair the latest completed session instead of reporting a
-        # green skip while its close snapshot is still stale.
-        if (
-            local_now.strftime("%H:%M") < "09:30"
-            and re.fullmatch(r"\d{4}-\d{2}-\d{2}", quote_trade_date or "")
-            and last_trade_date < quote_trade_date < today
-        ):
-            return True, f"catch up completed trading day {quote_trade_date}"
-        return False, f"before {SCREENING_START} Asia/Shanghai"
-    if last_trade_date == today:
+    hhmm = local_now.strftime("%H:%M")
+    if CATCHUP_BEFORE <= hhmm < SCREENING_START:
+        return False, f"outside close/recovery window before {SCREENING_START} Asia/Shanghai"
+    if last_trade_date >= today:
         return False, f"{today} already published"
-    if quote_trade_date and quote_trade_date != today:
+    if not valid_trade_date(quote_trade_date) or date.fromisoformat(quote_trade_date).weekday() >= 5:
+        return False, "no valid trading-day reference"
+    if hhmm < CATCHUP_BEFORE:
+        # After midnight only recover a completed session. cloud_daily.py
+        # rebuilds the baseline without backdating recommendations.
+        if last_trade_date < quote_trade_date < today:
+            return True, f"catch up completed trading day {quote_trade_date}"
+        return False, "no missing completed trading day"
+    if quote_trade_date != today:
         return False, f"market quote date is {quote_trade_date}, not {today}"
     return True, "new completed trading day"
 
@@ -125,16 +144,14 @@ def main() -> int:
     now = datetime.now(SHANGHAI)
     last_trade_date = read_last_trade_date()
     quote_trade_date = ""
+    hhmm = now.strftime("%H:%M")
     if (
         not args.force
         and now.weekday() < 5
-        and last_trade_date != now.strftime("%Y-%m-%d")
+        and last_trade_date < now.strftime("%Y-%m-%d")
+        and (hhmm < CATCHUP_BEFORE or hhmm >= SCREENING_START)
     ):
-        try:
-            quote_trade_date = fetch_tencent_trade_date()
-        except Exception as exc:
-            # 行情日期预检失败时仍运行完整扫描，避免因门禁接口短暂故障漏掉交易日。
-            print(f"Trade-date preflight unavailable: {type(exc).__name__}: {exc}")
+        quote_trade_date = fetch_completed_reference_date()
 
     run, reason = should_screen(
         now,

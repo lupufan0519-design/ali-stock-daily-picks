@@ -111,6 +111,42 @@ class DailyPricesTests(unittest.TestCase):
         self.assertIn("proxy.finance.qq.com", getter.call_args_list[0].args[0])
         self.assertIn("web.ifzq.gtimg.cn", getter.call_args_list[1].args[0])
 
+    def test_current_close_uses_open_end_and_stale_responses_are_retried(self):
+        from urllib.parse import parse_qs, urlsplit
+        old = payload(rows=[["2026-09-21", "4.31", "4.21", "4.33", "4.18", "123"]])
+        with patch.object(daily, "_get_json", side_effect=[old, payload()]) as getter, \
+             patch.object(daily.time, "sleep"):
+            data = daily.fetch_daily_prices("sz002132", 180, through_date="2026-09-22", latest_session=True)
+        self.assertEqual(data["bars_end_date"], "2026-09-22")
+        self.assertEqual(getter.call_count, 2)
+        urls = [call.args[0] for call in getter.call_args_list]
+        self.assertEqual(parse_qs(urlsplit(urls[0]).query)["param"], ["sz002132,day,,,180,qfq"])
+        self.assertNotEqual(urls[0], urls[1])
+
+    def test_newer_quotes_cannot_replace_previous_day_or_hide_missing_bar(self):
+        old = payload(rows=[["2026-09-21", "4.31", "4.21", "4.33", "4.18", "123"]])
+        with patch.object(daily, "_get_json", return_value=old), patch.object(daily.time, "sleep"), \
+             self.assertRaises(daily.StaleDailyData):
+            daily.fetch_daily_prices("sz002132", 180, through_date="2026-09-22", latest_session=True)
+        with patch.object(daily, "_get_json", return_value=payload()):
+            data = daily.fetch_daily_prices("sz002132", 180, through_date="2026-09-21", latest_session=True)
+        self.assertEqual([bar["date"] for bar in data["bars"]], ["2026-09-21"])
+
+    def test_confirmed_suspension_does_not_require_another_provider(self):
+        with patch.object(daily, "_get_json", return_value=payload(quote_date="20260923", volume="0")) as getter:
+            data = daily.fetch_daily_prices("sz002132", through_date="2026-09-23", latest_session=True)
+        self.assertEqual(getter.call_count, 1)
+        self.assertTrue(data["suspended"])
+
+    def test_backup_must_cover_same_symbol_date_and_adjustment(self):
+        data = daily.parse_daily_payload(payload(), "sz002132")
+        with patch.object(daily, "fetch_daily_prices", side_effect=daily.StaleDailyData("old")), \
+             patch("secondary_daily.fetch_secondary_daily", return_value=data):
+            self.assertIs(daily.fetch_session_prices("sz002132", 180, "2026-09-22", latest_session=True), data)
+            for change in ({"adjustment": "raw"}, {"symbol": "sh600000"}, {"bars_end_date": "2026-09-21"}):
+                with self.subTest(change=change), patch.dict(data, change), self.assertRaises(daily.DailyDataError):
+                    daily.fetch_session_prices("sz002132", 180, "2026-09-22", latest_session=True)
+
     def test_reconstruction_cache_rejects_intraday_and_wrong_adjustment(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -153,7 +189,7 @@ class ScreenerHttpRecoveryTests(unittest.TestCase):
 
     def test_source_outage_fast_fails_after_initial_12_not_all_5000(self):
         universe = [screener.Stock(0, f"{n:06d}", "示例") for n in range(50)]
-        with patch.object(daily, "fetch_daily_prices", side_effect=daily.DailyDataError("network unavailable")) as getter:
+        with patch.object(daily, "fetch_session_prices", side_effect=daily.DailyDataError("network unavailable")) as getter:
             results, errors = screener.scan_http_daily(universe, self.cfg)
         self.assertEqual(results, [])
         self.assertEqual(len(errors), 50)
