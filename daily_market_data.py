@@ -174,6 +174,17 @@ def fetch_session_prices(symbol: str, count: int, expected: str, *, latest_sessi
 
 
 def fetch_market_sessions(count: int = 240) -> dict:
+    try:
+        return _tencent_sessions(count)
+    except (DailyDataError, OSError) as primary:
+        from secondary_daily import fetch_secondary_sessions
+        try:
+            return fetch_secondary_sessions(count)
+        except (ValueError, OSError) as backup:
+            raise StaleDailyData(f"Index unavailable: {primary}; alternate: {backup}") from backup
+
+
+def _tencent_sessions(count: int) -> dict:
     data = fetch_daily_prices("sh000001", count)
     sessions = [row["date"] for row in data["bars"]]
     if not data["quote_date"] or data["quote_date"] != sessions[-1]:
@@ -313,13 +324,22 @@ def load_daily_cache(symbol: str, expected_date: str, cache_root: Path = CACHE_R
         complete = captured.date().isoformat() > expected_date or (
             captured.date().isoformat() == expected_date and captured.strftime("%H:%M") >= "15:05"
         )
-        if data.get("symbol") != symbol or data.get("adjustment") != "qfq" or not complete:
+        if (data.get("symbol") != symbol or data.get("adjustment") != "qfq" or not complete
+                or data.get("requested_end") not in (None, "", expected_date)):
             return None
+        previous = ""
+        for bar in data["bars"]:
+            day = _date(bar["date"])
+            op, cl, hi, lo, vol = (_number(bar[k]) for k in ("open", "close", "high", "low", "volume"))
+            if (not previous < day <= expected_date or not 0 < lo <= hi
+                    or lo > min(op, cl) + 0.011 or hi < max(op, cl) - 0.011 or vol < 0):
+                return None
+            previous = day
         if (data.get("exclusion_reason") == "st_excluded"
                 and "ST" in str(data.get("quote_name", "")).upper()
                 and data.get("quote_date", "") >= expected_date):
             return data
         validate_freshness(data, expected_date)
         return data
-    except (OSError, ValueError, KeyError, TypeError):
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
         return None

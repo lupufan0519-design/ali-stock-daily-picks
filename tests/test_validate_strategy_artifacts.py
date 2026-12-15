@@ -288,7 +288,7 @@ class ValidateStrategyArtifactsTests(unittest.TestCase):
         self.assertIn('"09:30" <= hhmm <= "11:30"', workflow)
         self.assertIn('"13:00" <= hhmm <= "15:00"', workflow)
         self.assertIn("Check that the exchange is trading today", workflow)
-        self.assertIn("fetch_tencent_trade_date", workflow)
+        self.assertIn("fetch_completed_reference_date()", workflow)
         self.assertIn("quote_date == today", workflow)
         self.assertIn("should_run = trading", workflow)
         self.assertNotIn("should_run = trading or", workflow)

@@ -1,4 +1,5 @@
 import unittest
+from datetime import datetime
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlparse
 
@@ -13,6 +14,21 @@ def payload(**overrides):
                    "2026-12-15,5.08,5.06,5.10,5.00,101493,51308724.01"],
         **overrides,
     }}
+
+
+def index_quote(**overrides):
+    return {"rc": 0, "data": {
+        "f57": "000001", "f58": "上证指数", "f107": 1, "f43": 362756,
+        "f86": int(datetime(2025, 12, 16, 15, 0, tzinfo=daily.CHINA).timestamp()),
+        **overrides,
+    }}
+
+
+def index_prices():
+    return payload(market=1, code="000001", name="上证指数", klines=[
+        "2025-12-15,3600,3620,3650,3580,125,450000",
+        "2025-12-16,3620,3627.56,3640,3600,150,540000",
+    ])
 
 
 class SecondaryDailyTests(unittest.TestCase):
@@ -79,6 +95,41 @@ class SecondaryDailyTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 backup.fetch_secondary_daily(*args)
         self.fetch.assert_not_called()
+
+    def test_index_dates_require_separate_quote_and_unclipped_history(self):
+        self.fetch.side_effect = [index_quote(), index_prices()]
+        result = backup.fetch_secondary_sessions(2)
+        self.assertEqual(result["sessions"], ["2025-12-15", "2025-12-16"])
+        self.assertEqual(result["latest_session"], "2025-12-16")
+        self.assertEqual(result["quote_date"], "2025-12-16")
+        self.assertEqual(self.fetch.call_count, 2)
+        first, second = [urlparse(call.args[0]) for call in self.fetch.call_args_list]
+        self.assertEqual(first.hostname, "push2.eastmoney.com")
+        self.assertEqual(second.hostname, "push2his.eastmoney.com")
+        self.assertEqual(parse_qs(first.query)["secid"], ["1.000001"])
+        self.assertEqual(parse_qs(second.query)["secid"], ["1.000001"])
+        self.assertNotIn("20251216", second.query)
+
+    def test_missing_or_mismatched_quote_cannot_fall_back_to_bar_date(self):
+        for invalid in (None, index_quote(f86=0), index_quote(f86=None), index_quote(f86="bad"),
+                        index_quote(f57="000002"), index_quote(f107=0), index_quote(f58="平安银行"),
+                        index_quote(f43=-1)):
+            with self.subTest(response=invalid), self.assertRaises(daily.DailyDataError):
+                self.fetch.return_value = invalid
+                backup.fetch_secondary_sessions(2)
+
+    def test_index_quote_and_candles_must_agree_in_both_directions(self):
+        for delta in (-86400, 86400):
+            with self.subTest(delta=delta), self.assertRaises(daily.DailyDataError):
+                quote = index_quote()
+                quote["data"]["f86"] += delta
+                self.fetch.side_effect = [quote, index_prices(), index_prices()]
+                backup.fetch_secondary_sessions(2)
+
+    def test_incomplete_index_cannot_supply_calendar(self):
+        self.fetch.side_effect = [index_quote(), index_prices()]
+        with self.assertRaises(daily.DailyDataError):
+            backup.fetch_secondary_sessions(3)
 
 
 if __name__ == "__main__":

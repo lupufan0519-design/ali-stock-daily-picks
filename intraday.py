@@ -908,9 +908,9 @@ def market_state(now: datetime) -> tuple[str, str]:
         return "休市", "周末休市，页面保留最近一次已验证行情"
     hhmm = now.strftime("%H:%M")
     if "09:15" <= hhmm < "09:30":
-        return "集合竞价", "主选与次选按最新行情预选；趋势状态实时判断，统计收盘结算"
+        return "集合竞价", "等待连续交易开始后更新三梯队名单"
     if "09:30" <= hhmm <= "11:30" or "13:00" <= hhmm <= "15:00":
-        return "盘中行情", "主选与次选约每 5 分钟重算；趋势状态实时判断，统计收盘结算"
+        return "盘中行情", "交易时段约每 5 分钟重算三梯队名单"
     if "11:30" < hhmm < "13:00":
         return "午间休市", "显示上午收盘行情，13:00 后继续刷新"
     if hhmm > "15:00":
@@ -1759,6 +1759,12 @@ def build_live_payload(
         if live_trade_date and live_trade_date > str(payload.get("trade_date", ""))
         else "close"
     )
+    if selection_status == "blocked":
+        note = selection_note
+    elif label == "已收盘" and close_trade_date == live_trade_date:
+        note = f"{close_trade_date} 已完成收盘扫描。" + (
+            selection_note if selection_status == "partial" else ""
+        )
     return {
         "generated_at": local_now.isoformat(timespec="seconds"),
         "generated_at_display": local_now.strftime("%Y-%m-%d %H:%M:%S"),

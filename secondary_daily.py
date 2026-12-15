@@ -11,6 +11,7 @@ import daily_market_data as daily
 
 
 _ENDPOINT = "https://push2his.eastmoney.com/api/qt/stock/kline/get"
+_INDEX_QUOTE = "https://push2.eastmoney.com/api/qt/stock/get?secid=1.000001&fields=f43,f57,f58,f86,f107"
 
 
 def _parse(payload: dict, symbol: str, market: int, count: int, expected: str) -> dict:
@@ -53,15 +54,11 @@ def _parse(payload: dict, symbol: str, market: int, count: int, expected: str) -
     }
 
 
-def fetch_secondary_daily(symbol: str, count: int, expected: str) -> dict:
-    """Request only forward-adjusted daily bars; never splice or use unadjusted prices."""
-    if not re.fullmatch(r"(?:sh|sz)[0-9]{6}", symbol) or not 1 <= count <= 640:
-        raise ValueError("Invalid Eastmoney security or daily history length")
-    expected = daily._date(expected)
+def _series(symbol: str, count: int, expected: str, end: str) -> dict:
     market = 1 if symbol.startswith("sh") else 0
     url = _ENDPOINT + "?" + urlencode({
         "secid": f"{market}.{symbol[2:]}", "klt": 101, "fqt": 1,
-        "end": expected.replace("-", ""), "lmt": count,
+        "end": end, "lmt": count,
         "fields1": "f1,f2,f3,f4,f5,f6", "fields2": "f51,f52,f53,f54,f55,f56,f57",
     })
     # Share the primary provider's global limiter, including the single retry.
@@ -74,3 +71,47 @@ def fetch_secondary_daily(symbol: str, count: int, expected: str) -> dict:
                     raise
                 raise daily.DailyDataError(f"{symbol} Eastmoney daily failed: {exc}") from exc
             time.sleep(0.4)
+
+
+def fetch_secondary_daily(symbol: str, count: int, expected: str) -> dict:
+    """Request only forward-adjusted daily bars; never splice or use unadjusted prices."""
+    if not re.fullmatch(r"(?:sh|sz)[0-9]{6}", symbol) or not 1 <= count <= 640:
+        raise ValueError("Invalid Eastmoney security or daily history length")
+    expected = daily._date(expected)
+    return _series(symbol, count, expected, expected.replace("-", ""))
+
+
+def _index_quote_date() -> str:
+    for attempt in range(2):
+        try:
+            payload = daily._get_json(_INDEX_QUOTE)
+            data = payload.get("data") if isinstance(payload, dict) and payload.get("rc") == 0 else None
+            if (not isinstance(data, dict) or data.get("f57") != "000001" or data.get("f107") != 1
+                    or data.get("f58") != "上证指数" or daily._number(data.get("f43")) <= 0):
+                raise daily.DailyDataError("Missing or mismatched Eastmoney Shanghai Composite quote")
+            stamp = str(data.get("f86", ""))
+            if not re.fullmatch(r"[1-9][0-9]{9}", stamp):
+                raise daily.DailyDataError("Missing Eastmoney index quote timestamp")
+            quote = datetime.fromtimestamp(int(stamp), daily.CHINA)
+            if quote.weekday() >= 5 or quote.date() > datetime.now(daily.CHINA).date():
+                raise daily.DailyDataError("Invalid Eastmoney index quote date")
+            return quote.date().isoformat()
+        except (OSError, HTTPException, ValueError) as exc:
+            if attempt:
+                raise daily.DailyDataError(f"Eastmoney index quote failed: {exc}") from exc
+            time.sleep(0.4)
+
+
+def fetch_secondary_sessions(count: int = 240) -> dict:
+    """Compare the Shanghai Composite real-time quote with its independent daily history."""
+    if not 1 <= count <= 640:
+        raise ValueError("Invalid Eastmoney index history length")
+    quote_date = _index_quote_date()
+    # An end tied to the quote date could hide newer candles when quotes lag.
+    data = _series("sh000001", count, quote_date, "20500101")
+    sessions = [bar["date"] for bar in data["bars"]]
+    if (data["quote_name"] != "上证指数" or len(sessions) != count
+            or any(datetime.fromisoformat(day).weekday() >= 5 for day in sessions)):
+        raise daily.DailyDataError("Invalid or incomplete Eastmoney Shanghai Composite history")
+    return {"sessions": sessions, "latest_session": sessions[-1], "quote_date": quote_date,
+            "fetched_at": data["fetched_at"], "source": "Eastmoney Shanghai Composite quote and daily sessions"}

@@ -76,17 +76,14 @@ jobs:
           from datetime import datetime
           from zoneinfo import ZoneInfo
 
-          from cloud_gate import fetch_tencent_trade_date
+          from cloud_gate import fetch_completed_reference_date
 
           today = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d")
-          try:
-              quote_date = fetch_tencent_trade_date()
-          except Exception as exc:
-              quote_date = ""
-              print(f"Trading-day check unavailable: {type(exc).__name__}: {exc}")
+          quote_date = fetch_completed_reference_date()
           should_run = quote_date == today
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"run={'true' if should_run else 'false'}\n")
+              output.write(f"trade_date={today}\n")
           print(f"today={today}; quote_date={quote_date or '-'}; run={should_run}")
           PY
 
@@ -129,3 +126,8 @@ jobs:
         if: steps.market.outputs.run == 'true' && steps.trading_day.outputs.run == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Check published selection status
+        if: steps.deployment.outcome == 'success'
+        env:
+          EXPECTED_DATE: ${{ steps.trading_day.outputs.trade_date }}
+        run: python selection_health.py --expected "$EXPECTED_DATE"

@@ -76,10 +76,62 @@ jobs:
           cache: pip
       - if: steps.gate.outputs.run == 'true'
         run: python -m pip install -r requirements.txt
+      - name: Limit daily cache to the trusted completed session
+        id: resume_scope
+        if: >-
+          steps.gate.outputs.run == 'true' && !inputs.ui_only &&
+          github.repository == 'lupufan0519-design/ali-stock-daily-picks' &&
+          github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          BOOTSTRAP_LIVE: ${{ inputs.bootstrap_live || false }}
+          BOOTSTRAP_DATE: ${{ inputs.as_of || '' }}
+          CLOSE_DATE: ${{ steps.gate.outputs.trade_date }}
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import date, datetime
+          from cloud_daily import read_bootstrap_trade_date
+          from cloud_gate import SCREENING_START, SHANGHAI, write_github_output
+          from signal_freshness import valid_trade_date
+
+          target = os.environ["CLOSE_DATE"]
+          if os.environ["BOOTSTRAP_LIVE"] == "true":
+              target = os.environ["BOOTSTRAP_DATE"] or read_bootstrap_trade_date()
+          day = valid_trade_date(target)
+          now = datetime.now(SHANGHAI)
+          today = now.date().isoformat()
+          if day and date.fromisoformat(day).weekday() < 5 and (
+              day < today or (day == today and now.strftime("%H:%M") >= SCREENING_START)
+          ):
+              write_github_output("day", day)
+          PY
+      - name: Restore partial daily bars for this session only
+        if: steps.resume_scope.outputs.day != ''
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        continue-on-error: true
+        timeout-minutes: 2
+        with:
+          path: cache/daily_bars/tencent_qfq/${{ steps.resume_scope.outputs.day }}/*.json
+          key: daily-qfq-v1-${{ steps.resume_scope.outputs.day }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: daily-qfq-v1-${{ steps.resume_scope.outputs.day }}-
+      - name: Count restored daily bars
+        if: steps.resume_scope.outputs.day != ''
+        id: restored
+        continue-on-error: true
+        env:
+          DAY: ${{ steps.resume_scope.outputs.day }}
+        run: |
+          shopt -s nullglob
+          files=(cache/daily_bars/tencent_qfq/"$DAY"/*.json)
+          echo "count=${#files[@]}" >> "$GITHUB_OUTPUT"
+          echo "Restored ${#files[@]} daily files for $DAY; each will be revalidated."
       - name: Run full-market close screening
         if: steps.gate.outputs.run == 'true'
         id: screening
+        timeout-minutes: 39
         env:
+          DAILY_CACHE_RESUME: ${{ steps.resume_scope.outputs.day != '' && '1' || '0' }}
           BOOTSTRAP_LIVE: ${{ inputs.bootstrap_live || false }}
           FORCE_RUN: ${{ inputs.force || false }}
           UI_ONLY: ${{ inputs.ui_only || false }}
@@ -101,6 +153,28 @@ jobs:
           if [ "$FORCE_RUN" = "true" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Check whether the failed scan made progress
+        id: cache_growth
+        if: failure() && steps.screening.outcome == 'failure' && steps.resume_scope.outputs.day != ''
+        continue-on-error: true
+        env:
+          DAY: ${{ steps.resume_scope.outputs.day }}
+          BEFORE: ${{ steps.restored.outputs.count || '0' }}
+        run: |
+          shopt -s nullglob
+          files=(cache/daily_bars/tencent_qfq/"$DAY"/*.json)
+          echo "Daily files for $DAY increased from $BEFORE to ${#files[@]}."
+          if (( ${#files[@]} > BEFORE )); then
+            echo "grew=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save completed daily files for a retry without publishing them
+        if: failure() && steps.cache_growth.outputs.grew == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        continue-on-error: true
+        timeout-minutes: 2
+        with:
+          path: cache/daily_bars/tencent_qfq/${{ steps.resume_scope.outputs.day }}/*.json
+          key: daily-qfq-v1-${{ steps.resume_scope.outputs.day }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Refresh closing quotes
         if: steps.screening.outputs.changed == 'true'
         run: python intraday.py --result cloud_snapshot.json
@@ -140,3 +214,8 @@ jobs:
         if: steps.screening.outputs.changed == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Check published selection status
+        if: steps.deployment.outcome == 'success'
+        env:
+          EXPECTED_DATE: ${{ !inputs.ui_only && steps.screening.outputs.trade_date || '' }}
+        run: python selection_health.py --expected "$EXPECTED_DATE"
