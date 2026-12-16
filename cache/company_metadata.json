@@ -2671,32 +2671,32 @@
       "company_intro": "为高新区产业生态圈构建和高质量发展提供有力支撑。",
       "concepts": [
         "工程建设",
-        "参股期货",
+        "期货概念",
         "成渝特区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-16",
       "financials": {
-        "adjusted_profit_yoy_pct": -3.747105537721,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 15.281106053774,
+        "as_of": "2026-12-16",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-24",
-        "operating_cash_flow": 83457202.66,
-        "operating_cash_to_parent_profit": 1.7194859966797993,
-        "parent_profit": 48536133.95,
-        "parent_profit_yoy_pct": -27.474630531107,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -34.401564258546,
+        "fetched_at": "2026-12-16T03:05:49+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": -67390185.39,
+        "operating_cash_to_parent_profit": -0.49546503676466214,
+        "parent_profit": 136014007.83,
+        "parent_profit_yoy_pct": 42.767475074304,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -25.4269777987,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000628&type=web",
         "stale": false
       },
       "industry": "房屋建设Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-13T05:50:43+00:00"
+      "updated_at": "2026-12-16T03:05:46+00:00"
     },
     "000629": {
       "company_intro": "总部坐落在被誉为“钒钛之都”的四川省攀枝花市。",
@@ -28069,16 +28069,35 @@
       "updated_at": "2026-10-13T05:10:47+00:00"
     },
     "300324": {
-      "company_intro": "主要提供计算机设备相关产品与服务。",
+      "company_intro": "力争成为领先的行业智能整体解决方案提供者。",
       "concepts": [
+        "互联网服务",
         "军工",
-        "新能源",
-        "新材料"
+        "新能源"
       ],
-      "customer_summary": "",
+      "customer_summary": "公司已与多家知名高新企业、科研院所、政府机构建立了长期的战略合作伙伴关系。",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": -9.247434963175,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-16T03:05:49+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": -131675830.73,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -189169722.67,
+        "parent_profit_yoy_pct": -9.106019029656,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -35.796227130814,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300324&type=web",
+        "stale": false
+      },
       "industry": "计算机设备",
       "market": 0,
-      "updated_at": "2026-08-25T01:40:39+00:00"
+      "updated_at": "2026-12-16T03:05:46+00:00"
     },
     "300327": {
       "company_intro": "主营业务为自主品牌的芯片设计及销售，并提供相应的系统解决方案和售后的技术支持服务。",
@@ -48654,6 +48673,37 @@
       "industry": "电力",
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
+    },
+    "600026": {
+      "company_intro": "主要提供航运港口相关产品与服务。",
+      "concepts": [
+        "海洋经济",
+        "央国企改革",
+        "一带一路"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": 192.809651954598,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-16T03:05:49+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 10367794524.22,
+        "operating_cash_to_parent_profit": 1.4031187454556677,
+        "parent_profit": 7389106985.99,
+        "parent_profit_yoy_pct": 171.897649708842,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 47.028417438302,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600026&type=web",
+        "stale": false
+      },
+      "industry": "航运港口",
+      "market": 1,
+      "updated_at": "2026-12-16T03:05:46+00:00"
     },
     "600029": {
       "company_intro": "为飞机“云端听诊”提供中国方案。",
@@ -85460,5 +85510,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-16T01:55:53+00:00"
+  "updated_at": "2026-12-16T03:05:46+00:00"
 }
