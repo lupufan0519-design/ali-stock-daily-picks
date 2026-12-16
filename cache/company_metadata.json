@@ -26335,9 +26335,28 @@
         "国产软件"
       ],
       "customer_summary": "",
-      "industry": "软件开发",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": 445.950791539147,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-16T01:55:56+00:00",
+        "notice_date": "2026-10-23",
+        "operating_cash_flow": 238180345.05,
+        "operating_cash_to_parent_profit": 0.8849809547317521,
+        "parent_profit": 269136125.22,
+        "parent_profit_yoy_pct": 472.130565787701,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1896.65793842348,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300209&type=web",
+        "stale": false
+      },
+      "industry": "互联网电商",
       "market": 0,
-      "updated_at": "2026-08-24T01:30:48+00:00"
+      "updated_at": "2026-12-16T01:55:53+00:00"
     },
     "300210": {
       "company_intro": "鞍山森远路桥股份有限公司(股票代码:300210)主营业务专注于公路筑养护新技术的研究和新型公路筑养护设备、道路桥梁激光检测设备、军工装。",
@@ -85441,5 +85460,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-16T01:40:57+00:00"
+  "updated_at": "2026-12-16T01:55:53+00:00"
 }
