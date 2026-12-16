@@ -9816,6 +9816,37 @@
       "market": 0,
       "updated_at": "2026-10-13T02:01:03+00:00"
     },
+    "002146": {
+      "company_intro": "“好”主要体现在三个方面:要确保公司运营安全、高效;要为客户提供一流的产品和服务;要努力打造一支优秀的团队。",
+      "concepts": [
+        "旅游酒店",
+        "通用航空",
+        "京津冀"
+      ],
+      "customer_summary": "截至2024年末，公司在环渤海、长江经济带、珠三角及中西部的重点城市储备了土地资源，因强烈报国使命感和卓越的运营效率，荣盛发展通过自身努力赢得了社会、客户、合作伙伴及同业的广泛认同和赞誉。",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": 12.989400889402,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-16T01:35:51+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": -75066414.44,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1603340955.51,
+        "parent_profit_yoy_pct": 48.248302319877,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -55.029882285439,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002146&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 0,
+      "updated_at": "2026-12-16T01:35:49+00:00"
+    },
     "002149": {
       "company_intro": "主要从事稀有金属材料的研发、生产和销售。",
       "concepts": [
@@ -85379,5 +85410,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-16T01:31:03+00:00"
+  "updated_at": "2026-12-16T01:35:49+00:00"
 }
