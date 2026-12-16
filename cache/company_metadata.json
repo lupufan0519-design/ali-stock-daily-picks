@@ -57442,13 +57442,13 @@
         "券商概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-15",
+      "financial_as_of": "2026-12-16",
       "financials": {
         "adjusted_profit_yoy_pct": 5.140560444012,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-15T15:56:32+00:00",
+        "fetched_at": "2026-12-16T03:20:53+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 7028405807.06,
         "operating_cash_to_parent_profit": 1.3067298188543697,
