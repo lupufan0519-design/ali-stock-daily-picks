@@ -18635,6 +18635,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "002774": {
+      "company_intro": "主要提供专用设备相关产品与服务。",
+      "concepts": [
+        "粤港自贸",
+        "一带一路",
+        "专精特新"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": -121.240559436206,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-16T03:10:58+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 41398517.35,
+        "operating_cash_to_parent_profit": 3.6170843063332785,
+        "parent_profit": 11445273.0,
+        "parent_profit_yoy_pct": -78.015898181686,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 0.056283430357,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002774&type=web",
+        "stale": false
+      },
+      "industry": "专用设备",
+      "market": 0,
+      "updated_at": "2026-12-16T03:10:52+00:00"
+    },
     "002778": {
       "company_intro": "润滑油板块主要从事各类润滑油产品的研发、生产和销售，年生产、销售润滑油脂达10万多吨。",
       "concepts": [
@@ -27568,28 +27599,28 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-16",
       "financials": {
-        "adjusted_profit_yoy_pct": 14.643833928229,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 89.632868098493,
+        "as_of": "2026-12-16",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -8078834.82,
+        "fetched_at": "2026-12-16T03:10:58+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -38452272.73,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -58812703.44,
-        "parent_profit_yoy_pct": 12.976064170296,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -39.566259865918,
+        "parent_profit": -14365942.54,
+        "parent_profit_yoy_pct": 85.777283052823,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -42.252757252054,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300287&type=web",
         "stale": false
       },
       "industry": "IT服务Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-09T05:10:43+00:00"
+      "updated_at": "2026-12-16T03:10:52+00:00"
     },
     "300291": {
       "company_intro": "致力于构建“内容”和“实业”双向赋能的IP运营模式。",
@@ -34764,32 +34795,32 @@
       "company_intro": "公司自成立之初就一直致力于二元醇醚及其羧酸酯类系列产品的技术研发和生产。",
       "concepts": [
         "锂电池概念",
-        "国产芯片",
+        "芯片概念",
         "新能源车"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-16",
       "financials": {
-        "adjusted_profit_yoy_pct": 147.367803918512,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 115.47791893543,
+        "as_of": "2026-12-16",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": 56405036.42,
-        "operating_cash_to_parent_profit": 1.8319417139966174,
-        "parent_profit": 30789754.93,
-        "parent_profit_yoy_pct": 148.885183831717,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 64.430230528029,
+        "fetched_at": "2026-12-16T03:10:58+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -8716679.47,
+        "operating_cash_to_parent_profit": -0.5850322666656361,
+        "parent_profit": 14899484.98,
+        "parent_profit_yoy_pct": 116.586732089267,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 52.106489158099,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300721&type=web",
         "stale": false
       },
       "industry": "化学制品",
       "market": 0,
-      "updated_at": "2026-10-08T01:56:25+00:00"
+      "updated_at": "2026-12-16T03:10:52+00:00"
     },
     "300723": {
       "company_intro": "致力于打造成为儿童药领域研发实力强、规模大的企业。",
@@ -59741,6 +59772,37 @@
       "industry": "通信设备",
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
+    },
+    "601872": {
+      "company_intro": "主要提供航运港口相关产品与服务。",
+      "concepts": [
+        "海洋经济",
+        "央国企改革",
+        "一带一路"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": 293.179662331948,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-16T03:10:58+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 13688705099.77,
+        "operating_cash_to_parent_profit": 1.1423057689371898,
+        "parent_profit": 11983398378.97,
+        "parent_profit_yoy_pct": 263.145604416639,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 67.903023188121,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601872&type=web",
+        "stale": false
+      },
+      "industry": "航运港口",
+      "market": 1,
+      "updated_at": "2026-12-16T03:10:52+00:00"
     },
     "601878": {
       "company_intro": "浙商证券始终致力于综合投融资服务，助力居民财富增长，积极服务实体经济发展。",
@@ -85510,5 +85572,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-16T03:05:46+00:00"
+  "updated_at": "2026-12-16T03:10:52+00:00"
 }
