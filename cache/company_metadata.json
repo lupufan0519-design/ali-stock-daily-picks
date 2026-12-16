@@ -26680,6 +26680,37 @@
       "market": 0,
       "updated_at": "2026-10-13T05:20:46+00:00"
     },
+    "300237": {
+      "company_intro": "公司秉持“科技+环保”经营方针与策略，经过多年潜心发展和经营，现已形成高端智能制造、高端品质人居环境和景观建设营造。",
+      "concepts": [
+        "军工",
+        "节能环保",
+        "生态农业"
+      ],
+      "customer_summary": "市场占有率全国第三、全省第一，是山东省制造业单项冠军企业，连续17年获“全国百佳汽车零部件供应商”称号。",
+      "financial_as_of": "2026-12-16",
+      "financials": {
+        "adjusted_profit_yoy_pct": 78.402951862298,
+        "as_of": "2026-12-16",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-16T01:41:03+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 214245924.7,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -32045721.26,
+        "parent_profit_yoy_pct": 82.783055776662,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 4.432150320134,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300237&type=web",
+        "stale": false
+      },
+      "industry": "汽车零部件",
+      "market": 0,
+      "updated_at": "2026-12-16T01:40:57+00:00"
+    },
     "300242": {
       "company_intro": "公司的主营业务仍集中在以OPPO、vivo、小米、华为、三星为代表的终端媒板块和以百度搜索、巨量引擎为代表的数字媒体板块。",
       "concepts": [
@@ -85410,5 +85441,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-16T01:35:49+00:00"
+  "updated_at": "2026-12-16T01:40:57+00:00"
 }
