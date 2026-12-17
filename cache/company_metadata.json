@@ -10839,35 +10839,35 @@
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
     "002197": {
-      "company_intro": "为客户提供“云+网+端”全方位综合解决方案。",
+      "company_intro": "深圳市证通电子股份有限公司长期专注于IDC云计算与金融科技两大核心业务。",
       "concepts": [
         "深圳特区",
         "移动支付",
         "云计算"
       ],
-      "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "customer_summary": "公司坚持稳健经营与长期发展并重，建立规范、透明的治理体系，持续提升企业实力与经营质量，以专业和可信赢得客户与合作伙伴的信赖。",
+      "financial_as_of": "2026-12-17",
       "financials": {
-        "adjusted_profit_yoy_pct": 104.708852475415,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 133.4578539366,
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 85425816.94,
-        "operating_cash_to_parent_profit": 14.935834205010355,
-        "parent_profit": 5719520.97,
-        "parent_profit_yoy_pct": 116.062962886617,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 18.376141572193,
+        "fetched_at": "2026-12-17T02:55:57+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 132870093.12,
+        "operating_cash_to_parent_profit": 16.43692698501334,
+        "parent_profit": 8083633.47,
+        "parent_profit_yoy_pct": 112.255523785723,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 18.445675925969,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002197&type=web",
         "stale": false
       },
-      "industry": "计算机设备",
+      "industry": "IT服务Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-20T01:46:40+00:00"
+      "updated_at": "2026-12-17T02:55:53+00:00"
     },
     "002199": {
       "company_intro": "浙江东晶电子股份有限公司(股票代码:002199)是一家专业从事谐振器、振荡器、车载晶体、热敏、差分、KHz、TCXO、VCXO等晶体系。",
@@ -86013,5 +86013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T01:55:45+00:00"
+  "updated_at": "2026-12-17T02:55:53+00:00"
 }
