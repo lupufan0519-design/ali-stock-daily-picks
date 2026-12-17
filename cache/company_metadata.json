@@ -9568,6 +9568,37 @@
       "market": 0,
       "updated_at": "2026-09-30T01:36:06+00:00"
     },
+    "002127": {
+      "company_intro": "公司的主营业务是品牌综合服务、经销商品牌授权服务、移动互联网营销业务及其他业务。",
+      "concepts": [
+        "创投",
+        "长江三角",
+        "婴童概念"
+      ],
+      "customer_summary": "品牌综合服务及经销商品牌授权服务即公司向授权供应商、经销商提供品牌授权及综合服务，分别收取品牌综合服务费、经销商品牌授权费;移动互联网营销业务即基于移动互联网端的广告营销业务，作为移动端流量媒。",
+      "financial_as_of": "2026-12-17",
+      "financials": {
+        "adjusted_profit_yoy_pct": 1278.09056106985,
+        "as_of": "2026-12-17",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-17T01:35:51+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": -303869535.53,
+        "operating_cash_to_parent_profit": -4.085197973444985,
+        "parent_profit": 74383062.34,
+        "parent_profit_yoy_pct": 73.82034844175,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -23.539674231762,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002127&type=web",
+        "stale": false
+      },
+      "industry": "互联网电商",
+      "market": 0,
+      "updated_at": "2026-12-17T01:35:47+00:00"
+    },
     "002130": {
       "company_intro": "沃尔核材产品包括:热缩套管、热缩母排、热缩电缆附件、冷缩电缆附件、电缆分支箱、环网柜、高低压开关柜、WQFB全绝缘封闭母线、环保高温硅胶。",
       "concepts": [
@@ -43223,31 +43254,32 @@
       "company_intro": "为客户提供产品及服务解决方案。",
       "concepts": [
         "光刻机",
-        "光刻胶"
+        "光刻胶",
+        "染料"
       ],
       "customer_summary": "龙口联合化学股份有限公司位于山东省龙口市，主要生产各种高性能有机颜料，是国内外颇具影响力的有机颜料供应商，龙口联合以产品和服务贏得客户的好评。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-17",
       "financials": {
-        "adjusted_profit_yoy_pct": -89.528658257484,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -104.154377225295,
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 934234.92,
-        "operating_cash_to_parent_profit": 0.16019016341075012,
-        "parent_profit": 5832036.75,
-        "parent_profit_yoy_pct": -82.723487901766,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -2.572533611446,
+        "fetched_at": "2026-12-17T01:35:51+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": 11662181.26,
+        "operating_cash_to_parent_profit": 17.12978236202132,
+        "parent_profit": 680813.16,
+        "parent_profit_yoy_pct": -98.564153321896,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 0.589539385293,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301209&type=web",
         "stale": false
       },
       "industry": "化学制品",
       "market": 0,
-      "updated_at": "2026-10-20T01:46:40+00:00"
+      "updated_at": "2026-12-17T01:35:47+00:00"
     },
     "301216": {
       "company_intro": "致力于为社会提供健康、安全、环保、优质的聚酯材料，地处中国经济最活跃的长三角地带—海宁市尖山新区。",
@@ -85981,5 +86013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T01:30:59+00:00"
+  "updated_at": "2026-12-17T01:35:47+00:00"
 }
