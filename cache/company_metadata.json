@@ -11315,6 +11315,37 @@
       "market": 0,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "002226": {
+      "company_intro": "江南化工民爆板块主要从事民爆产品生产和工程爆破一体化服务。",
+      "concepts": [
+        "新能源",
+        "创投",
+        "光伏概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-17",
+      "financials": {
+        "adjusted_profit_yoy_pct": -39.451932339694,
+        "as_of": "2026-12-17",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-17T03:10:57+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 763659903.33,
+        "operating_cash_to_parent_profit": 2.0687560491114425,
+        "parent_profit": 369139659.39,
+        "parent_profit_yoy_pct": -47.300332080447,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.618398265472,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002226&type=web",
+        "stale": false
+      },
+      "industry": "化学制品",
+      "market": 0,
+      "updated_at": "2026-12-17T03:10:54+00:00"
+    },
     "002229": {
       "company_intro": "公司以安全印务为主营业务，是经国家保密局认定的秘密载体复制许可单位，拥有丰富的涉密产品生产管理经验。",
       "concepts": [
@@ -86013,5 +86044,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T02:55:53+00:00"
+  "updated_at": "2026-12-17T03:10:54+00:00"
 }
