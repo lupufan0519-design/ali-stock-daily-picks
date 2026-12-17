@@ -2,7 +2,7 @@
   "schema_version": 1,
   "strategy_version": "three_tier_confirmed_bottom4_v6",
   "started_on": "2026-08-06",
-  "updated_at": "2026-12-17T15:00:56+08:00",
+  "updated_at": "2026-12-17T16:03:03+08:00",
   "dates": [
     {
       "trade_date": "2026-08-06",
@@ -492806,6 +492806,6 @@
     }
   },
   "visible_bottom_migration_version": 1,
-  "last_close_trade_date": "2026-12-16",
+  "last_close_trade_date": "2026-12-17",
   "signal_integrity_version": 1
 }
