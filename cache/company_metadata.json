@@ -9886,13 +9886,13 @@
         "京津冀"
       ],
       "customer_summary": "截至2024年末，公司在环渤海、长江经济带、珠三角及中西部的重点城市储备了土地资源，因强烈报国使命感和卓越的运营效率，荣盛发展通过自身努力赢得了社会、客户、合作伙伴及同业的广泛认同和赞誉。",
-      "financial_as_of": "2026-12-16",
+      "financial_as_of": "2026-12-17",
       "financials": {
         "adjusted_profit_yoy_pct": 12.989400889402,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-16T01:35:51+00:00",
+        "fetched_at": "2026-12-17T05:01:32+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -75066414.44,
         "operating_cash_to_parent_profit": null,
