@@ -45006,28 +45006,28 @@
         "半导体概念"
       ],
       "customer_summary": "公司目前拥有电动旅游观光车、高尔夫观光车、电动仿古车、电动巡逻车、电动老爷车、电动货车、电动特种车、商用洗地机、商用扫地机等多个系列产品，广泛应用于国内景区、高尔夫球场、工厂、楼盘、大专院校、。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-17",
       "financials": {
-        "adjusted_profit_yoy_pct": -145.7003070793,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -121.544891787101,
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
-        "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": -74862268.05,
-        "operating_cash_to_parent_profit": null,
-        "parent_profit": -4404656.3,
-        "parent_profit_yoy_pct": -109.533895247723,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 47.48118568301,
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-17T01:41:12+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -150888852.13,
+        "operating_cash_to_parent_profit": -24.84226656334462,
+        "parent_profit": 6073876.22,
+        "parent_profit_yoy_pct": -91.320087684312,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 48.183236615553,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301322&type=web",
         "stale": false
       },
-      "industry": "摩托车及其他",
+      "industry": "其他交运设备",
       "market": 0,
-      "updated_at": "2026-10-13T03:30:54+00:00"
+      "updated_at": "2026-12-17T01:40:52+00:00"
     },
     "301323": {
       "company_intro": "专注以磁性材料和电子陶瓷材料为代表的新型功能材料研发与生产。",
@@ -86013,5 +86013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T01:35:47+00:00"
+  "updated_at": "2026-12-17T01:40:52+00:00"
 }
