@@ -76631,31 +76631,31 @@
       "concepts": [
         "阿里概念",
         "人工智能",
-        "国产芯片"
+        "边缘计算"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-17",
       "financials": {
-        "adjusted_profit_yoy_pct": 137.303797028459,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 148.302978162813,
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-08",
-        "operating_cash_flow": 311314642.46,
-        "operating_cash_to_parent_profit": 0.13471505260189043,
-        "parent_profit": 2310912080.33,
-        "parent_profit_yoy_pct": 122.613513635372,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 108.133136911294,
+        "fetched_at": "2026-12-17T01:46:11+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": 227636767.5,
+        "operating_cash_to_parent_profit": 0.06128291094715397,
+        "parent_profit": 3714522759.8,
+        "parent_profit_yoy_pct": 131.485533391685,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 106.761981583188,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688256&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-17T01:46:08+00:00"
     },
     "688257": {
       "company_intro": "主营产品有牙轮钻头、潜孔钻具、顶锤式钻具、硬质合金(矿用工具合金、切削工具合金、耐磨工具合金)等。",
@@ -86013,5 +86013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T01:40:52+00:00"
+  "updated_at": "2026-12-17T01:46:08+00:00"
 }
