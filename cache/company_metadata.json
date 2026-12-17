@@ -59001,35 +59001,35 @@
       "updated_at": "2026-10-13T02:40:47+00:00"
     },
     "601211": {
-      "company_intro": "主要提供证券Ⅱ相关产品与服务。",
+      "company_intro": "为科创企业提供全链条全生命周期金融服务，助力新质生产力发展，累计构建近700亿元科创主题基金矩阵。",
       "concepts": [
         "长江三角",
         "互联网金融",
         "券商概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-17",
       "financials": {
-        "adjusted_profit_yoy_pct": 168.015932621088,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 46.874142102896,
+        "as_of": "2026-12-17",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-19",
-        "operating_cash_flow": 67921371666.0,
-        "operating_cash_to_parent_profit": 3.3525646579628443,
-        "parent_profit": 20259526242.0,
-        "parent_profit_yoy_pct": 28.736487658757,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 97.562879433644,
+        "fetched_at": "2026-12-17T01:55:48+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 109440823029.0,
+        "operating_cash_to_parent_profit": 4.397875093329048,
+        "parent_profit": 24884932088.0,
+        "parent_profit_yoy_pct": 12.732951118011,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 28.511630763445,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601211&type=web",
         "stale": false
       },
       "industry": "证券Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-17T01:55:45+00:00"
     },
     "601212": {
       "company_intro": "公司主要产品铅锭、锌锭、银锭在LME注册，“红鹭”牌产品在国内外市场具有较高的知名度。",
@@ -86013,5 +86013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-17T01:46:08+00:00"
+  "updated_at": "2026-12-17T01:55:45+00:00"
 }
