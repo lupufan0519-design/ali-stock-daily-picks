@@ -54684,13 +54684,13 @@
         "智能驾驶"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": -185.96557125328,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-17T06:16:02+00:00",
+        "fetched_at": "2026-12-18T01:51:09+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 2304610444.79,
         "operating_cash_to_parent_profit": null,
