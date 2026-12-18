@@ -61418,13 +61418,13 @@
       "updated_at": "2026-10-20T01:35:39+00:00"
     },
     "603030": {
-      "company_intro": "主要提供装修装饰Ⅱ相关产品与服务。",
+      "company_intro": "面向政府、运营商、企业等提供数字原生架构体系和端到端数字化解决方案。",
       "concepts": [
         "物联网",
         "智能家居",
         "一带一路"
       ],
-      "customer_summary": "",
+      "customer_summary": "坚持以科技创新为核心竞争力，拥有市场、设计、建造、生产、运营、服务于一体的整体解决方案。",
       "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": 81.248559730225,
@@ -61445,10 +61445,8 @@
         "stale": false
       },
       "industry": "装修装饰Ⅱ",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-18T03:41:01+00:00",
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-18T05:01:32+00:00"
     },
     "603031": {
       "company_intro": "安徽安孚电池科技股份有限公司通过重组转型为专注从事多化学系统的小电池和消费的投资、研发、生产和销售的企业。",
@@ -86506,5 +86504,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-18T01:41:01+00:00"
+  "updated_at": "2026-12-18T05:01:32+00:00"
 }
