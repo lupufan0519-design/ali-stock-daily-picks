@@ -11446,13 +11446,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": -39.451932339694,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-17T03:10:57+00:00",
+        "fetched_at": "2026-12-18T01:46:01+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 763659903.33,
         "operating_cash_to_parent_profit": 2.0687560491114425,
