@@ -652,13 +652,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-15",
+      "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": -37687.098420604,
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-15T15:56:32+00:00",
+        "fetched_at": "2026-12-18T01:35:48+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 273753042.64,
         "operating_cash_to_parent_profit": null,
@@ -1551,6 +1551,37 @@
       "industry": "旅游及景区",
       "market": 0,
       "updated_at": "2026-10-20T01:35:39+00:00"
+    },
+    "000530": {
+      "company_intro": "主要提供通用设备相关产品与服务。",
+      "concepts": [
+        "军工",
+        "参股券商",
+        "物联网"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-18",
+      "financials": {
+        "adjusted_profit_yoy_pct": -50.992918195723,
+        "as_of": "2026-12-18",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-18T01:35:48+00:00",
+        "notice_date": "2026-10-22",
+        "operating_cash_flow": 70910195.43,
+        "operating_cash_to_parent_profit": 1.1565209711554845,
+        "parent_profit": 61313367.59,
+        "parent_profit_yoy_pct": -32.383214380731,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.981032445638,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000530&type=web",
+        "stale": false
+      },
+      "industry": "通用设备",
+      "market": 0,
+      "updated_at": "2026-12-18T01:35:45+00:00"
     },
     "000531": {
       "company_intro": "恒运集团为区域营造良好营商环境和促进经济发展提供了重要的能源保障，为世界500强在内的众多企业提供优质的能源服务。",
@@ -3799,6 +3830,36 @@
       "industry": "一般零售",
       "market": 0,
       "updated_at": "2026-10-20T01:30:50+00:00"
+    },
+    "000761": {
+      "company_intro": "为产品品质保证和企业科学发展提供了坚实基础。",
+      "concepts": [
+        "央国企改革",
+        "并购重组概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-18",
+      "financials": {
+        "adjusted_profit_yoy_pct": -48.78998557414,
+        "as_of": "2026-12-18",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-18T01:35:48+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 1064015262.73,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -3350535943.22,
+        "parent_profit_yoy_pct": -51.211893512538,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -3.014815703131,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000761&type=web",
+        "stale": false
+      },
+      "industry": "普钢",
+      "market": 0,
+      "updated_at": "2026-12-18T01:35:45+00:00"
     },
     "000762": {
       "company_intro": "主要产品为铬铁矿石、铬铁合金、铜、铬盐产品以及锂盐产品，主要应用于特种钢材、铜制品和金属锂的加工。",
@@ -72107,13 +72168,13 @@
         "人工智能"
       ],
       "customer_summary": "拥有出版、印刷、发行完整产业链条，是集图书、报纸、期刊编印发等传统经营业务，音像制品、电子产品、数字教育产品等数字产品业务，电子商务、短视频、直播带货等在线业务以及数字媒体、技术服务、物资供应。",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": 0.111939142343,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-17T01:31:28+00:00",
+        "fetched_at": "2026-12-18T01:35:48+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 189067095.74,
         "operating_cash_to_parent_profit": 0.7123582460848686,
@@ -86412,5 +86473,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-18T01:31:05+00:00"
+  "updated_at": "2026-12-18T01:35:45+00:00"
 }
