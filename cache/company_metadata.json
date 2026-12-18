@@ -1345,28 +1345,28 @@
         "建筑节能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-18",
       "financials": {
-        "adjusted_profit_yoy_pct": -1227.01114866581,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -89.406949377227,
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 1074814907.24,
+        "fetched_at": "2026-12-18T01:41:20+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 1451544024.83,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -156625964.32,
-        "parent_profit_yoy_pct": -529.691590070777,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -73.464894993091,
+        "parent_profit": -226020477.06,
+        "parent_profit_yoy_pct": -251.848505668661,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -63.322900440426,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000517&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 0,
-      "updated_at": "2026-10-14T02:30:55+00:00"
+      "updated_at": "2026-12-18T01:41:01+00:00"
     },
     "000518": {
       "company_intro": "1993年4月26日，经国家体改委体改生(1992)87号文和江苏省人民政府苏政复(1992)62号文批准。",
@@ -5573,13 +5573,13 @@
         "雄安新区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-18",
       "financials": {
         "adjusted_profit_yoy_pct": 4.499144904805,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-17T01:31:28+00:00",
+        "fetched_at": "2026-12-18T01:41:20+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 1862877495.5,
         "operating_cash_to_parent_profit": 4.426966585990868,
@@ -17407,6 +17407,37 @@
       "industry": "管材",
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
+    },
+    "002642": {
+      "company_intro": "简称“荣联科技集团”)是专业数字化服务提供商，面向行业客户提供企业数字化转型和IT基础设施建设全方位解决方案。",
+      "concepts": [
+        "互联网服务",
+        "物联网",
+        "云计算"
+      ],
+      "customer_summary": "20多年来，公司紧跟IT技术发展趋势，建立了覆盖全国的营销和服务网络，服务于数万家行业客户，成为客户数字化建设的优秀合作伙伴。",
+      "financial_as_of": "2026-12-18",
+      "financials": {
+        "adjusted_profit_yoy_pct": -9.284437415055,
+        "as_of": "2026-12-18",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-18T01:41:20+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -438637815.6,
+        "operating_cash_to_parent_profit": -96.67082877384875,
+        "parent_profit": 4537437.21,
+        "parent_profit_yoy_pct": -29.150414223405,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.926631735546,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002642&type=web",
+        "stale": false
+      },
+      "industry": "IT服务Ⅱ",
+      "market": 0,
+      "updated_at": "2026-12-18T01:41:01+00:00"
     },
     "002643": {
       "company_intro": "目前公司主要从事环保材料产业、电子信息材料产业、新能源材料产业以及生命科学与医药产业四个领域产品的研发、生产和销售。",
@@ -61394,27 +61425,29 @@
         "一带一路"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-18",
       "financials": {
-        "adjusted_profit_yoy_pct": 91.655384659821,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 81.248559730225,
+        "as_of": "2026-12-18",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": -49325618.59,
+        "fetched_at": "2026-12-18T01:41:20+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -53730835.16,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -3250944.47,
-        "parent_profit_yoy_pct": 95.321756923116,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 15.648575468881,
+        "parent_profit": -13095682.37,
+        "parent_profit_yoy_pct": 85.448061542188,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 28.259538812685,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603030&type=web",
         "stale": false
       },
       "industry": "装修装饰Ⅱ",
+      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
+      "retry_after": "2026-12-18T03:41:01+00:00",
       "updated_at": "2026-10-20T01:35:39+00:00"
     },
     "603031": {
@@ -86473,5 +86506,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-18T01:35:45+00:00"
+  "updated_at": "2026-12-18T01:41:01+00:00"
 }
