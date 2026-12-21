@@ -37213,28 +37213,28 @@
         "石墨烯"
       ],
       "customer_summary": "公司凭借强大的研发、生产及快速市场响应能力，为客户提供高质量、高性能的精密涂层材料产品和技术解决方案，与富士康、特斯拉、Facebook、领益、伯恩等国际知名企业建立长期稳定的合作伙伴关系。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-21",
       "financials": {
-        "adjusted_profit_yoy_pct": 178.745477878628,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 98.638933087208,
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": -72777624.0,
-        "operating_cash_to_parent_profit": -1.5817153896867038,
-        "parent_profit": 46011832.77,
-        "parent_profit_yoy_pct": 82.382970984866,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 14.110826078937,
+        "fetched_at": "2026-12-21T01:46:19+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -74838960.79,
+        "operating_cash_to_parent_profit": -1.1180370786722742,
+        "parent_profit": 66937816.48,
+        "parent_profit_yoy_pct": 47.864097052346,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 10.895944014968,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300806&type=web",
         "stale": false
       },
       "industry": "塑料",
       "market": 0,
-      "updated_at": "2026-10-13T05:20:46+00:00"
+      "updated_at": "2026-12-21T01:46:15+00:00"
     },
     "300807": {
       "company_intro": "郑州天迈科技股份有限公司(股票代码:300807)是智慧交通和智慧充电综合解决方案提供商。",
@@ -45658,13 +45658,13 @@
         "半导体概念"
       ],
       "customer_summary": "公司目前拥有电动旅游观光车、高尔夫观光车、电动仿古车、电动巡逻车、电动老爷车、电动货车、电动特种车、商用洗地机、商用扫地机等多个系列产品，广泛应用于国内景区、高尔夫球场、工厂、楼盘、大专院校、。",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": -121.544891787101,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-18T01:31:37+00:00",
+        "fetched_at": "2026-12-21T01:46:19+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -150888852.13,
         "operating_cash_to_parent_profit": -24.84226656334462,
@@ -60085,6 +60085,37 @@
       "industry": "炼化及贸易",
       "market": 1,
       "updated_at": "2026-09-30T01:36:06+00:00"
+    },
+    "601238": {
+      "company_intro": "主营业务涵盖研发、整车、零部件、能源及生态、国际化、商贸与出行、投资与金融等七大板块。",
+      "concepts": [
+        "锂电池概念",
+        "石墨烯",
+        "燃料电池概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -80.16659246123,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T01:46:19+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -9461567494.0,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -6986871143.0,
+        "parent_profit_yoy_pct": -62.03931453564,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 12.292109221617,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601238&type=web",
+        "stale": false
+      },
+      "industry": "乘用车",
+      "market": 1,
+      "updated_at": "2026-12-21T01:46:15+00:00"
     },
     "601311": {
       "company_intro": "主要产品包括汽车低压铅酸电池和汽车低压锂电池两大类别，涵盖400多个品种与规格。",
@@ -82398,28 +82429,28 @@
         "华为概念"
       ],
       "customer_summary": "公司服务国家战略，以前瞻眼光，专注AMOLED技术，重点发展中大尺寸显示屏产品，秉承勇敢、诚实、智慧、谦和的企业精神，勇于创新、自主研发，已成为国际领先的AMOLED半导体显示面板供应商。",
-      "financial_as_of": "2026-09-22",
+      "financial_as_of": "2026-12-21",
       "financials": {
-        "adjusted_profit_yoy_pct": -7.04742637425,
-        "as_of": "2026-09-22",
+        "adjusted_profit_yoy_pct": -1.96466276961,
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-09-23T03:37:11+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 603646920.59,
+        "fetched_at": "2026-12-21T01:46:19+00:00",
+        "notice_date": "2026-10-23",
+        "operating_cash_flow": 764709294.53,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -897530451.69,
-        "parent_profit_yoy_pct": -6.882677970299,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -2.953271382982,
+        "parent_profit": -1393097255.81,
+        "parent_profit_yoy_pct": -1.717774907774,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.567532745064,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688538&type=web",
         "stale": false
       },
       "industry": "光学光电子",
       "market": 1,
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-21T01:46:15+00:00"
     },
     "688539": {
       "company_intro": "公司主要产品涵盖各类压力、加速度、温湿度、位移等传感器，以及通过软件算法将上述传感器集成为传感器网络系统。",
@@ -87007,5 +87038,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T01:40:57+00:00"
+  "updated_at": "2026-12-21T01:46:15+00:00"
 }
