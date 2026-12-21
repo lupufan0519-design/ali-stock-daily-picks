@@ -4336,6 +4336,37 @@
       "market": 0,
       "updated_at": "2026-09-23T03:36:04+00:00"
     },
+    "000797": {
+      "company_intro": "武夷物业提供的“周到、热情、尊重、暖心”的服务品质，赢得了广大业主的信赖。",
+      "concepts": [
+        "土地流转",
+        "央国企改革",
+        "京津冀"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -457.186287343578,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T06:21:12+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 265801542.11,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -849845954.17,
+        "parent_profit_yoy_pct": -475.571033857506,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 28.928546890286,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000797&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 0,
+      "updated_at": "2026-12-21T06:20:53+00:00"
+    },
     "000798": {
       "company_intro": "产品包括多种水产品及其制品，其中金枪鱼、鱿鱼、虾类及其制品是公司的主打明星产品。",
       "concepts": [
@@ -87344,5 +87375,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T06:01:07+00:00"
+  "updated_at": "2026-12-21T06:20:53+00:00"
 }
