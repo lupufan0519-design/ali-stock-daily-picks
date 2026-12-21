@@ -1345,13 +1345,13 @@
         "建筑节能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": -89.406949377227,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-18T01:41:20+00:00",
+        "fetched_at": "2026-12-21T02:16:00+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1451544024.83,
         "operating_cash_to_parent_profit": null,
@@ -54744,6 +54744,37 @@
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "600533": {
+      "company_intro": "南京栖霞建设股份有限公司是国家一级资质房地产开发企业、核准制下中国房地产行业的首家上市企业、全国房地产企业中首个设立国家级博士后工作站的。",
+      "concepts": [
+        "参股银行",
+        "长江三角",
+        "互联网金融"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -8299.58724584134,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T02:16:00+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -35679145.83,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -711002149.1,
+        "parent_profit_yoy_pct": -6858.64842284388,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -76.315407999661,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600533&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 1,
+      "updated_at": "2026-12-21T02:15:57+00:00"
+    },
     "600536": {
       "company_intro": "为关键行业领域提供新型行业数智化解决方案。",
       "concepts": [
@@ -61042,6 +61073,36 @@
       "industry": "汽车零部件",
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
+    },
+    "601828": {
+      "company_intro": "主要提供一般零售相关产品与服务。",
+      "concepts": [
+        "央国企改革",
+        "新零售"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": 104.80409372222,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-21T02:16:00+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 1576949595.93,
+        "operating_cash_to_parent_profit": 16.9482033958642,
+        "parent_profit": 93045236.66,
+        "parent_profit_yoy_pct": 102.960777683879,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -7.886974321501,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601828&type=web",
+        "stale": false
+      },
+      "industry": "一般零售",
+      "market": 1,
+      "updated_at": "2026-12-21T02:15:57+00:00"
     },
     "601858": {
       "company_intro": "中国科技出版传媒股份有限公司是由中国科学院编译局与1930年创建的龙门联合书局于1954年8月合并成立的;作为中央文化体制改革试点单位。",
@@ -87069,5 +87130,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T01:51:02+00:00"
+  "updated_at": "2026-12-21T02:15:57+00:00"
 }
