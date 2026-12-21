@@ -24845,6 +24845,37 @@
       "market": 0,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "300070": {
+      "company_intro": "持续为城乡生态环境建设提供整体解决方案。",
+      "concepts": [
+        "节能环保",
+        "海洋经济",
+        "央国企改革"
+      ],
+      "customer_summary": "作为世界一流的膜技术企业之一，公司坚定科技创新和高质量发展两条主线，凭借集膜材料研发、膜装备制造、膜工艺应用于一体和数字化水务运营两大优势，已发展为中国环保行业、水务行业标杆企业、全球领先的膜。",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": 74.289566808106,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T01:51:04+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 706524806.33,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -2503658.91,
+        "parent_profit_yoy_pct": 96.856103171755,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -9.759176926629,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300070&type=web",
+        "stale": false
+      },
+      "industry": "环境治理",
+      "market": 0,
+      "updated_at": "2026-12-21T01:51:02+00:00"
+    },
     "300071": {
       "company_intro": "主要提供广告营销相关产品与服务。",
       "concepts": [
@@ -58889,13 +58920,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": -403.80532764165,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-18T01:31:37+00:00",
+        "fetched_at": "2026-12-21T01:51:04+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -1300953352.68,
         "operating_cash_to_parent_profit": null,
@@ -87038,5 +87069,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T01:46:15+00:00"
+  "updated_at": "2026-12-21T01:51:02+00:00"
 }
