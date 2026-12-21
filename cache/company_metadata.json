@@ -55240,6 +55240,36 @@
       "market": 1,
       "updated_at": "2026-12-17T06:15:50+00:00"
     },
+    "600569": {
+      "company_intro": "公司是装备大型化、工艺现代化、产品专业化的千万吨级钢铁联合企业，河南省重要的精品板材和优质建材生产基地。",
+      "concepts": [
+        "煤化工概念",
+        "央国企改革"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -7556.98260099617,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T05:01:40+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -1722429003.99,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1978505711.46,
+        "parent_profit_yoy_pct": -3491.67458334114,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -4.714966995589,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600569&type=web",
+        "stale": false
+      },
+      "industry": "普钢",
+      "market": 1,
+      "updated_at": "2026-12-21T05:01:36+00:00"
+    },
     "600570": {
       "company_intro": "主要提供软件开发相关产品与服务。",
       "concepts": [
@@ -87223,5 +87253,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T03:05:56+00:00"
+  "updated_at": "2026-12-21T05:01:36+00:00"
 }
