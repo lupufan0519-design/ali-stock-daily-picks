@@ -214,6 +214,37 @@
       "market": 0,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "000031": {
+      "company_intro": "为科技、大健康等国家重点战略行业提供优质保障;依托独有的3C智慧运营体系。",
+      "concepts": [
+        "深圳特区",
+        "央国企改革",
+        "首发经济"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -115.151017778185,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T02:35:57+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 797899416.79,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1095849372.76,
+        "parent_profit_yoy_pct": -105.607896662201,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -21.023757824758,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000031&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 0,
+      "updated_at": "2026-12-21T02:35:54+00:00"
+    },
     "000032": {
       "company_intro": "桑达股份致力成为国内一流的云计算服务商、国内领先的数据创新产品与服务提供商、国内领先的现代数字城市运营服务商和世界一流的高科技产业工程服。",
       "concepts": [
@@ -68347,28 +68378,28 @@
         "小米概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-21",
       "financials": {
-        "adjusted_profit_yoy_pct": -1334.31482601869,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -3849.04050401188,
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 38471351.71,
+        "fetched_at": "2026-12-21T02:35:57+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -105611512.93,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -79482498.22,
-        "parent_profit_yoy_pct": -1177.19366882109,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 11.931425701419,
+        "parent_profit": -118589633.72,
+        "parent_profit_yoy_pct": -2553.48773627536,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 26.632616988865,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603657&type=web",
         "stale": false
       },
-      "industry": "其他家电",
+      "industry": "家电零部件Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-21T02:35:54+00:00"
     },
     "603659": {
       "company_intro": "致力于成为全球领先的新能源电池关键材料及自动化设备的综合解决方案提供商。",
@@ -87161,5 +87192,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T02:31:02+00:00"
+  "updated_at": "2026-12-21T02:35:54+00:00"
 }
