@@ -86388,6 +86388,37 @@
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "688781": {
+      "company_intro": "视涯科技致力于打造OLEDoS显示应用生态链，为客户提供端到端微显示相关解决方案。",
+      "concepts": [
+        "次新股",
+        "OLED",
+        "抖音概念(字节概念)"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": 110.949803526192,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-21T03:05:59+00:00",
+        "notice_date": "2026-10-22",
+        "operating_cash_flow": -200812013.59,
+        "operating_cash_to_parent_profit": -6.462961469589181,
+        "parent_profit": 31071206.99,
+        "parent_profit_yoy_pct": 118.657896782603,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 346.729282444285,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688781&type=web",
+        "stale": false
+      },
+      "industry": "光学光电子",
+      "market": 1,
+      "updated_at": "2026-12-21T03:05:56+00:00"
+    },
     "688783": {
       "company_intro": "西安奕斯伟材料科技股份有限公司(简称“奕斯伟材料”)是一家12英寸电子级硅片产品及服务提供商。",
       "concepts": [
@@ -87192,5 +87223,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T02:35:54+00:00"
+  "updated_at": "2026-12-21T03:05:56+00:00"
 }
