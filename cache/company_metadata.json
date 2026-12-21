@@ -50546,6 +50546,37 @@
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "600117": {
+      "company_intro": "经过多年的发展，通过传统产业升级改造和优势产业发展壮大，已形成年产焦炭75万吨、钢210万吨、钢材200万吨的综合生产能力。",
+      "concepts": [
+        "军工",
+        "参股银行",
+        "西部大开发"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -33.364411888625,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T06:26:13+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -223563506.58,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -649907667.43,
+        "parent_profit_yoy_pct": -15.65833068673,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 0.000534660274,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600117&type=web",
+        "stale": false
+      },
+      "industry": "特钢Ⅱ",
+      "market": 1,
+      "updated_at": "2026-12-21T06:25:53+00:00"
+    },
     "600118": {
       "company_intro": "可为用户提供卫星通信、卫星导航、卫星遥感、云计算与信息安全、智慧城市、智慧医疗等多个领域的产品与服务。",
       "concepts": [
@@ -87375,5 +87406,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T06:20:53+00:00"
+  "updated_at": "2026-12-21T06:25:53+00:00"
 }
