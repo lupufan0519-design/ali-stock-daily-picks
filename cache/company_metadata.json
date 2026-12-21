@@ -58817,6 +58817,37 @@
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "600935": {
+      "company_intro": "主要提供化学原料相关产品与服务。",
+      "concepts": [
+        "央国企改革",
+        "氢能源",
+        "降解塑料"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -131.541308995912,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-21T05:35:54+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 217991857.93,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -305808076.72,
+        "parent_profit_yoy_pct": -155.063743634952,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -9.9252964973,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600935&type=web",
+        "stale": false
+      },
+      "industry": "化学原料",
+      "market": 1,
+      "updated_at": "2026-12-21T05:35:50+00:00"
+    },
     "600936": {
       "company_intro": "为客户提供覆盖全过程的综合解决方案，市场范围遍及全国多个省区，并拓展至菲律宾、越南、柬埔寨等东盟国家。",
       "concepts": [
@@ -87282,5 +87313,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T05:05:55+00:00"
+  "updated_at": "2026-12-21T05:35:50+00:00"
 }
