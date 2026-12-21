@@ -4138,6 +4138,37 @@
       "market": 0,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "000785": {
+      "company_intro": "为消费者提供全生命周期装修和家居服务解决方案，因首倡“先行赔付”、“无理由退换”而成为家居行业服务标杆。",
+      "concepts": [
+        "智能家居",
+        "阿里概念",
+        "AI智能体"
+      ],
+      "customer_summary": "公司的业务范围涵盖设计和装修、家具建材销售、物流配送、家政服务、购物中心和生活超市等商业业态，为消费者提供全生命周期装修和家居服务解决方案，因首倡“先行赔付”、“无理由退换”而成为家居行业服务。",
+      "financial_as_of": "2026-12-21",
+      "financials": {
+        "adjusted_profit_yoy_pct": -13.496397469166,
+        "as_of": "2026-12-21",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-21T02:31:05+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 1259802444.95,
+        "operating_cash_to_parent_profit": 5.313318445649198,
+        "parent_profit": 237102755.62,
+        "parent_profit_yoy_pct": -40.46244503827,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -15.293005401811,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000785&type=web",
+        "stale": false
+      },
+      "industry": "一般零售",
+      "market": 0,
+      "updated_at": "2026-12-21T02:31:02+00:00"
+    },
     "000786": {
       "company_intro": "北新集团建材股份有限公司(简称北新建材)是世界500强中国建材集团绿色建筑新材料产业平台。",
       "concepts": [
@@ -11309,13 +11340,13 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": 88.379970796876,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-17T01:31:28+00:00",
+        "fetched_at": "2026-12-21T02:31:05+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 86488871.53,
         "operating_cash_to_parent_profit": 3.3662568261477976,
@@ -87130,5 +87161,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T02:15:57+00:00"
+  "updated_at": "2026-12-21T02:31:02+00:00"
 }
