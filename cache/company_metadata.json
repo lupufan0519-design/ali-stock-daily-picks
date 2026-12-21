@@ -2736,13 +2736,13 @@
         "成渝特区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": 15.281106053774,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-18T01:31:37+00:00",
+        "fetched_at": "2026-12-21T01:41:10+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -67390185.39,
         "operating_cash_to_parent_profit": -0.49546503676466214,
@@ -27471,13 +27471,13 @@
         "生态农业"
       ],
       "customer_summary": "市场占有率全国第三、全省第一，是山东省制造业单项冠军企业，连续17年获“全国百佳汽车零部件供应商”称号。",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-21",
       "financials": {
         "adjusted_profit_yoy_pct": 78.402951862298,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-18T01:31:37+00:00",
+        "fetched_at": "2026-12-21T01:41:10+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 214245924.7,
         "operating_cash_to_parent_profit": null,
@@ -56830,28 +56830,28 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-21",
       "financials": {
-        "adjusted_profit_yoy_pct": 14.668038171816,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 15.690081623918,
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -1750160461.0,
+        "fetched_at": "2026-12-21T01:41:10+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -6768643482.58,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -1938348961.59,
-        "parent_profit_yoy_pct": 16.022398571956,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 21.856289813648,
+        "parent_profit": -2860306312.47,
+        "parent_profit_yoy_pct": 16.504050821933,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 19.330915141525,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600733&type=web",
         "stale": false
       },
       "industry": "乘用车",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-21T01:40:57+00:00"
     },
     "600737": {
       "company_intro": "食糖产业是公司的主营业务，也是中粮集团的核心主业之一;同时公司还经营番茄加工业务。",
@@ -57543,31 +57543,32 @@
       "company_intro": "马鞍山钢铁股份有限公司是中国宝武钢铁集团有限公司控股子公司，拥有A+H股上市公司1家。",
       "concepts": [
         "铁路基建",
-        "央国企改革"
+        "央国企改革",
+        "高铁"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-21",
       "financials": {
-        "adjusted_profit_yoy_pct": -105.819832019199,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -709.864076215858,
+        "as_of": "2026-12-21",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 3715856893.0,
+        "fetched_at": "2026-12-21T01:41:10+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 3769775600.0,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -69898789.0,
-        "parent_profit_yoy_pct": 6.527823444876,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -2.23497016796,
+        "parent_profit": -178234215.0,
+        "parent_profit_yoy_pct": -313.125130442338,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -5.326241416609,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600808&type=web",
         "stale": false
       },
       "industry": "普钢",
       "market": 1,
-      "updated_at": "2026-10-14T02:05:44+00:00"
+      "updated_at": "2026-12-21T01:40:57+00:00"
     },
     "600815": {
       "company_intro": "能够为新品研发提供高精尖技术支持，有力确保产品品质。",
@@ -87006,5 +87007,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-21T01:35:50+00:00"
+  "updated_at": "2026-12-21T01:40:57+00:00"
 }
