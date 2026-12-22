@@ -53456,33 +53456,31 @@
     "600383": {
       "company_intro": "公司已发展成为全国性的综合不动产开发与运营服务提供商，业务遍及国内外200余座城市。",
       "concepts": [
-        "深圳特区",
-        "标准普尔",
-        "长期破净"
+        "深圳特区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-22",
       "financials": {
-        "adjusted_profit_yoy_pct": 11.924786655887,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 7.744299257608,
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-19T17:12:34+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 786830378.62,
+        "fetched_at": "2026-12-22T03:25:51+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 1333198744.4,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -2752069258.68,
-        "parent_profit_yoy_pct": 25.649670515651,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -20.008466816293,
+        "parent_profit": -3457886765.16,
+        "parent_profit_yoy_pct": 22.916066246309,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.491943900476,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600383&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-22T03:25:47+00:00"
     },
     "600388": {
       "company_intro": "公司五十多年来始终专注于环保、节能领域研发及应用，致力于提供生态环境综合治理系统解决方案和新能源综合服务。",
@@ -87530,5 +87528,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-22T03:21:05+00:00"
+  "updated_at": "2026-12-22T03:25:47+00:00"
 }
