@@ -644,6 +644,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "000069": {
+      "company_intro": "主要产品形态包括:①主题公园(主题游乐类、水公园类、主题文化类、生态田园类、摩天轮类等);②酒店;③文商旅综合体;④自然人文景区及其他。",
+      "concepts": [
+        "深圳特区",
+        "婴童概念",
+        "电商概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-22",
+      "financials": {
+        "adjusted_profit_yoy_pct": -9.021541088309,
+        "as_of": "2026-12-22",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-22T01:46:00+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -983375987.11,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -4707369632.98,
+        "parent_profit_yoy_pct": -7.799486672392,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.958453537849,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000069&type=web",
+        "stale": false
+      },
+      "industry": "旅游及景区",
+      "market": 0,
+      "updated_at": "2026-12-22T01:45:57+00:00"
+    },
     "000070": {
       "company_intro": "公司融合板块主要从事研发和生产各类融合领域智能终端、软件、大数据平台等业务。",
       "concepts": [
@@ -87468,5 +87499,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-22T01:41:00+00:00"
+  "updated_at": "2026-12-22T01:45:57+00:00"
 }
