@@ -3551,6 +3551,37 @@
       "market": 0,
       "updated_at": "2026-10-20T01:35:39+00:00"
     },
+    "000718": {
+      "company_intro": "公司以房地产开发为主营业务，同时涉足生物医药、医疗美容等多元化产业。",
+      "concepts": [
+        "医美概念",
+        "新消费",
+        "民营医院"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-22",
+      "financials": {
+        "adjusted_profit_yoy_pct": -89.10020322148,
+        "as_of": "2026-12-22",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 168715836.63,
+        "operating_cash_to_parent_profit": 15.351995426346448,
+        "parent_profit": 10989831.09,
+        "parent_profit_yoy_pct": -89.030534252985,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -17.611069918028,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000718&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 0,
+      "updated_at": "2026-12-22T01:41:00+00:00"
+    },
     "000720": {
       "company_intro": "2016年初，华能能源交通产业控股有限公司成为公司第一大股东。",
       "concepts": [
@@ -37428,13 +37459,13 @@
         "石墨烯"
       ],
       "customer_summary": "公司凭借强大的研发、生产及快速市场响应能力，为客户提供高质量、高性能的精密涂层材料产品和技术解决方案，与富士康、特斯拉、Facebook、领益、伯恩等国际知名企业建立长期稳定的合作伙伴关系。",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": 98.638933087208,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-21T01:46:19+00:00",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -74838960.79,
         "operating_cash_to_parent_profit": -1.1180370786722742,
@@ -51916,28 +51947,28 @@
         "京津冀"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-22",
       "financials": {
-        "adjusted_profit_yoy_pct": -191.325603237592,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": -183.182140480056,
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -217220029.39,
+        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -399101511.48,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -214297593.88,
-        "parent_profit_yoy_pct": -664.227184557798,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 22.49429099207,
+        "parent_profit": -315448786.36,
+        "parent_profit_yoy_pct": -1493.15683391713,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 38.674745275131,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600246&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 1,
-      "updated_at": "2026-10-13T05:00:51+00:00"
+      "updated_at": "2026-12-22T01:41:00+00:00"
     },
     "600248": {
       "company_intro": "主要提供房屋建设Ⅱ相关产品与服务。",
@@ -57137,13 +57168,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": 15.690081623918,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T01:41:10+00:00",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -6768643482.58,
         "operating_cash_to_parent_profit": null,
@@ -68592,13 +68623,13 @@
         "小米概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": -3849.04050401188,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T02:35:57+00:00",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -105611512.93,
         "operating_cash_to_parent_profit": null,
@@ -78027,13 +78058,13 @@
         "边缘计算"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": 148.302978162813,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-21T01:36:16+00:00",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 227636767.5,
         "operating_cash_to_parent_profit": 0.06128291094715397,
@@ -80321,13 +80352,13 @@
         "汽车芯片"
       ],
       "customer_summary": "伟测科技坚持“以中高端晶圆及成品测试为核心，积极拓展工业级、车规级及高算力产品测试”的发展策略，聚焦高算力芯片(CPU、GPU、AI、FPGA)、先进架构及先进封装芯片(SoC、Chiplet。",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": 50.34128575234,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-21T01:31:49+00:00",
+        "fetched_at": "2026-12-22T01:41:03+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 835653151.36,
         "operating_cash_to_parent_profit": 3.3852261335652636,
@@ -87351,28 +87382,28 @@
         "先进封装"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-22",
       "financials": {
-        "adjusted_profit_yoy_pct": 3.314918645861,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": null,
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-20",
-        "operating_cash_flow": 1473511282.85,
-        "operating_cash_to_parent_profit": 3.2791372212805436,
-        "parent_profit": 449359445.31,
-        "parent_profit_yoy_pct": 3.326089767472,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 7.200613329349,
+        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 2075621340.47,
+        "operating_cash_to_parent_profit": 3.2644992613965096,
+        "parent_profit": 635816146.45,
+        "parent_profit_yoy_pct": -18.476583279956,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.449795694427,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688820&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-09T05:25:41+00:00"
+      "updated_at": "2026-12-22T01:41:00+00:00"
     },
     "688981": {
       "company_intro": "中芯国际还在美国、欧洲、日本和中国台湾设立营销办事处、提供客户服务。",
@@ -87437,5 +87468,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-22T01:31:07+00:00"
+  "updated_at": "2026-12-22T01:41:00+00:00"
 }
