@@ -56673,6 +56673,37 @@
       "market": 1,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "600675": {
+      "company_intro": "主要提供房地产开发相关产品与服务。",
+      "concepts": [
+        "参股券商",
+        "长江三角",
+        "土地流转"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-22",
+      "financials": {
+        "adjusted_profit_yoy_pct": -236.163974791311,
+        "as_of": "2026-12-22",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-22T03:21:08+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -776814703.8,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -436719047.16,
+        "parent_profit_yoy_pct": -223.993471257051,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -38.205349150441,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600675&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 1,
+      "updated_at": "2026-12-22T03:21:05+00:00"
+    },
     "600676": {
       "company_intro": "是创新高效、智慧发展、实力领先的现代交通集成服务提供商。",
       "concepts": [
@@ -87499,5 +87530,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-22T01:45:57+00:00"
+  "updated_at": "2026-12-22T03:21:05+00:00"
 }
