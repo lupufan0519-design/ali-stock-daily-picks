@@ -1438,13 +1438,13 @@
         "建筑节能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-22",
       "financials": {
         "adjusted_profit_yoy_pct": -89.406949377227,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T02:16:00+00:00",
+        "fetched_at": "2026-12-22T01:50:58+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1451544024.83,
         "operating_cash_to_parent_profit": null,
