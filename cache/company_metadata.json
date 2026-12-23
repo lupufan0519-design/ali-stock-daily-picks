@@ -714,13 +714,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": -37687.098420604,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T01:46:20+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 273753042.64,
         "operating_cash_to_parent_profit": null,
@@ -16913,6 +16913,37 @@
       "industry": "综合Ⅱ",
       "market": 0,
       "updated_at": "2026-10-20T01:35:39+00:00"
+    },
+    "002578": {
+      "company_intro": "主要产品通过产品质量认证、绿色产品认证。",
+      "concepts": [
+        "光伏概念",
+        "央国企改革",
+        "新能源车"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-23",
+      "financials": {
+        "adjusted_profit_yoy_pct": 17.956470328778,
+        "as_of": "2026-12-23",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-23T01:46:20+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -95508505.21,
+        "operating_cash_to_parent_profit": -35.629617694597904,
+        "parent_profit": 2680593.04,
+        "parent_profit_yoy_pct": 133.039006247118,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 22.42738785,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002578&type=web",
+        "stale": false
+      },
+      "industry": "工业金属",
+      "market": 0,
+      "updated_at": "2026-12-23T01:46:16+00:00"
     },
     "002579": {
       "company_intro": "致力于在全球范围内持续为客户提供高品质的产品和服务，致力于成为全球领先的PCB电子信息产品与服务供应商。",
@@ -45956,13 +45987,13 @@
         "车联网(车路云)"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": -24.564514940942,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T01:46:20+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -95124709.91,
         "operating_cash_to_parent_profit": null,
@@ -79681,13 +79712,13 @@
         "华为概念"
       ],
       "customer_summary": "布局AI算力，牢筑数字经济新基石当AI成为数字经济的创新驱动力、算力成为社会发展必不可少的关键生产力之时，青云科技抢先布局，成立子公司——青云智算，全面开展AI算力云服务、AI智算平台等业务。",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 14.171819159097,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T01:46:20+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 411235.93,
         "operating_cash_to_parent_profit": null,
@@ -87903,5 +87934,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T01:41:01+00:00"
+  "updated_at": "2026-12-23T01:46:16+00:00"
 }
