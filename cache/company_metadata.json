@@ -31704,28 +31704,28 @@
         "存储芯片"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 2163.51390319432,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 1385.33970151766,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 5731320390.38,
-        "operating_cash_to_parent_profit": 1.573885850205558,
-        "parent_profit": 3641509573.03,
-        "parent_profit_yoy_pct": 2207.2013305447,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 251.596189823218,
+        "fetched_at": "2026-12-23T02:16:24+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 5438215680.82,
+        "operating_cash_to_parent_profit": 1.0183472404111924,
+        "parent_profit": 5340237067.49,
+        "parent_profit_yoy_pct": 1386.13267973896,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 303.135493438598,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300475&type=web",
         "stale": false
       },
       "industry": "其他电子Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-13T05:10:47+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "300476": {
       "company_intro": "专注于高阶HDI、高多层PCB的研发、生产和销售，产品广泛应用于人工智能、新能源汽车、高速网络通信等高增长领域。",
@@ -33285,28 +33285,28 @@
         "医疗器械概念"
       ],
       "customer_summary": "神宇通信科技股份公司于2003年在江苏省江阴市成立，专业从事射频同轴电缆的研发、生产和销售的上市企业(证券代码:300563神宇股份)，致力于成为国内一流、国际知名的射频同轴电缆行业的领先企业。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": -43.453768371066,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -41.800493591213,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": 48915967.68,
-        "operating_cash_to_parent_profit": 2.274202893916075,
-        "parent_profit": 21509060.52,
-        "parent_profit_yoy_pct": -35.688975997758,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 9.027884964023,
+        "fetched_at": "2026-12-23T02:16:24+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 67164219.67,
+        "operating_cash_to_parent_profit": 1.9364281457735273,
+        "parent_profit": 34684591.74,
+        "parent_profit_yoy_pct": -34.939101917758,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 4.484691919842,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300563&type=web",
         "stale": false
       },
       "industry": "通信设备",
       "market": 0,
-      "updated_at": "2026-10-13T05:10:47+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "300566": {
       "company_intro": "公司主营光学扩散膜、光学增亮膜、量子点膜、太阳能背板膜、窗膜等，广泛应用于显示行业、光伏行业、汽车行业以及电池行业。",
@@ -45908,33 +45908,33 @@
     "301308": {
       "company_intro": "为全球客户提供高端、灵活、高效的全栈定制服务。",
       "concepts": [
-        "国产芯片",
+        "芯片概念",
         "半导体概念",
         "机器人概念"
       ],
       "customer_summary": "集研发设计、封装测试、生产制造及销售服务于一体的创新存储解决方案制造商。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 31096.3302660149,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 2867.95381880192,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-11",
-        "operating_cash_flow": -3151429914.77,
-        "operating_cash_to_parent_profit": -0.297954705311308,
-        "parent_profit": 10576875808.95,
-        "parent_profit_yoy_pct": 71528.6610087717,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 136.261058365894,
+        "fetched_at": "2026-12-23T02:16:24+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -2274022802.87,
+        "operating_cash_to_parent_profit": -0.15878208220705917,
+        "parent_profit": 14321658787.07,
+        "parent_profit_yoy_pct": 1909.68208034585,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 131.370047676822,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301308&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 0,
-      "updated_at": "2026-10-13T05:10:47+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "301310": {
       "company_intro": "专注为能量与数据传输场景，提供高效可靠的特种线缆及电联系统解决方案，以技术赋能产业链创新升级。",
@@ -46076,32 +46076,32 @@
       "company_intro": "公司产品覆盖锡膏、锡条、锡线、助焊剂、清洗剂、预成型焊片、三防漆、导热材料、胶粘剂等。",
       "concepts": [
         "深圳特区",
-        "华为概念",
-        "CPO概念"
+        "光伏概念",
+        "华为概念"
       ],
       "customer_summary": "深圳市唯特偶新材料股份有限公司(股票代码:301319)，成立于1998年，集电子焊接材料研发、生产、销售、服务于一体，是国家第一批重点高新技术企业，并拥有广东省认定的工程中心;是微电子焊接材。",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 35.402939471858,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 33.898610965784,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-14T05:25:43+00:00",
-        "notice_date": "2026-08-06",
-        "operating_cash_flow": -239032883.64,
-        "operating_cash_to_parent_profit": -4.589330909619858,
-        "parent_profit": 52084473.39,
-        "parent_profit_yoy_pct": 23.473371662571,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 40.619659514607,
+        "fetched_at": "2026-12-23T02:16:24+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": -231687492.0,
+        "operating_cash_to_parent_profit": -2.6957828132252755,
+        "parent_profit": 85944420.62,
+        "parent_profit_yoy_pct": 23.599740533051,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 37.226301762468,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301319&type=web",
         "stale": false
       },
       "industry": "电子化学品Ⅱ",
       "market": 0,
-      "updated_at": "2026-09-30T01:50:50+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "301321": {
       "company_intro": "可为系统厂、整机厂等客户提供车载显示产品一站式综合解决方案。",
@@ -51758,18 +51758,18 @@
     "600206": {
       "company_intro": "有研新材主要从事稀土材料、微光电子用薄膜材料、生物医用材料、稀有金属及贵金属、红外光学及光电材料等新材料的研发与生产。",
       "concepts": [
+        "军工",
         "新能源",
-        "新材料",
-        "稀土永磁"
+        "新材料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 33.195212592995,
-        "as_of": "2026-10-20",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
+        "fetched_at": "2026-12-23T02:16:24+00:00",
         "notice_date": "2026-10-13",
         "operating_cash_flow": -585529878.58,
         "operating_cash_to_parent_profit": -2.2238573135783004,
@@ -51784,7 +51784,7 @@
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-09T01:40:46+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "600207": {
       "company_intro": "公司始终专注于高端玻璃的研发创新和生产制造，业务涵盖光伏、光热、燃气、药玻、高端电子玻璃、智能制造等业务板块。",
@@ -59587,13 +59587,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": -403.80532764165,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T01:51:04+00:00",
+        "fetched_at": "2026-12-23T02:16:24+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -1300953352.68,
         "operating_cash_to_parent_profit": null,
@@ -76262,28 +76262,28 @@
         "智能穿戴"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 293.249192384996,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 1867.08287663093,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 148139712.35,
-        "operating_cash_to_parent_profit": 9.635138925190919,
-        "parent_profit": 15374943.06,
-        "parent_profit_yoy_pct": 317.742811899365,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 25.451551289342,
+        "fetched_at": "2026-12-23T02:16:24+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 238177306.06,
+        "operating_cash_to_parent_profit": 6.750446480070428,
+        "parent_profit": 35283193.01,
+        "parent_profit_yoy_pct": 4574.90359380767,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 24.839935944865,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688135&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-14T02:01:01+00:00"
+      "updated_at": "2026-12-23T02:16:03+00:00"
     },
     "688136": {
       "company_intro": "实现梯队化、系列化、递进式的产品布局，短期围绕重组蛋白药物的新剂型、新适应症、长效化进行深度开发;中长期围绕肿瘤、自免、退行性疾病等领域。",
@@ -87934,5 +87934,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T02:11:00+00:00"
+  "updated_at": "2026-12-23T02:16:03+00:00"
 }
