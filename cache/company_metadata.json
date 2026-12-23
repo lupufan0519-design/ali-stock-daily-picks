@@ -5217,13 +5217,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": -119.300282196381,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T05:05:58+00:00",
+        "fetched_at": "2026-12-23T02:20:59+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 250388570.12,
         "operating_cash_to_parent_profit": null,
@@ -15936,13 +15936,13 @@
         "氢能源"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 0.279453059817,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T02:20:59+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": -19024643.33,
         "operating_cash_to_parent_profit": -2.9288710612721474,
