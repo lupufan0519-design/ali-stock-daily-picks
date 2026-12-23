@@ -27202,8 +27202,12 @@
       "updated_at": "2026-09-23T03:36:04+00:00"
     },
     "300192": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "company_intro": "公司主营业务包括职业教育和油墨两大版块，其中教育版块包括中等职业学校、全日制学校和职业技能培训等。",
+      "concepts": [
+        "节能环保",
+        "新材料",
+        "在线教育"
+      ],
       "customer_summary": "",
       "financial_as_of": "2026-12-23",
       "financials": {
@@ -27224,10 +27228,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300192&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "教育",
       "market": 0,
-      "retry_after": "2026-12-23T03:31:28+00:00"
+      "updated_at": "2026-12-23T05:01:17+00:00"
     },
     "300196": {
       "company_intro": "主要提供玻璃玻纤相关产品与服务。",
@@ -87934,5 +87937,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T02:41:03+00:00"
+  "updated_at": "2026-12-23T05:01:17+00:00"
 }
