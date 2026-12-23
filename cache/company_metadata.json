@@ -49508,28 +49508,28 @@
         "光刻胶"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 76.516237780899,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 108.799706888069,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 66483447.75,
-        "operating_cash_to_parent_profit": 0.5589042279537654,
-        "parent_profit": 118953202.4,
-        "parent_profit_yoy_pct": 79.56862105191,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 32.489789008735,
+        "fetched_at": "2026-12-23T02:11:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 135910557.43,
+        "operating_cash_to_parent_profit": 0.6238467756366419,
+        "parent_profit": 217858876.15,
+        "parent_profit_yoy_pct": 112.1219924253,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 41.845190848634,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301630&type=web",
         "stale": false
       },
       "industry": "电子化学品Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-13T03:30:54+00:00"
+      "updated_at": "2026-12-23T02:11:00+00:00"
     },
     "301631": {
       "company_intro": "是一家集研发、设计、生产、销售、服务于一体的电连接组件产品及解决方案提供商。",
@@ -84861,13 +84861,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 135.929671430836,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T02:11:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 482581634.48,
         "operating_cash_to_parent_profit": 1.0463511557939535,
@@ -87934,5 +87934,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T02:05:53+00:00"
+  "updated_at": "2026-12-23T02:11:00+00:00"
 }
