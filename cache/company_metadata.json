@@ -19553,13 +19553,13 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 32.067339963467,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T05:51:08+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 7045467.58,
         "operating_cash_to_parent_profit": null,
