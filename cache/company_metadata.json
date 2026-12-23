@@ -66434,6 +66434,37 @@
       "market": 1,
       "updated_at": "2026-10-13T03:30:54+00:00"
     },
+    "603313": {
+      "company_intro": "主要从事记忆绵床垫、记忆绵枕头、沙发、电动床及其他家居制品的研发、生产和销售。",
+      "concepts": [
+        "智能家居",
+        "贬值受益",
+        "独角兽"
+      ],
+      "customer_summary": "凭借良好的产品质量及售后服务，公司成为全球重要的记忆绵家居制品供应商。",
+      "financial_as_of": "2026-12-23",
+      "financials": {
+        "adjusted_profit_yoy_pct": -124.206274054687,
+        "as_of": "2026-12-23",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-23T05:10:58+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 954172560.41,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -375085376.77,
+        "parent_profit_yoy_pct": -333.114239971065,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 7.469559362805,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603313&type=web",
+        "stale": false
+      },
+      "industry": "家居用品",
+      "market": 1,
+      "updated_at": "2026-12-23T05:10:55+00:00"
+    },
     "603315": {
       "company_intro": "可为同行业客户提供检验、认证、咨询及审核的专业服务。",
       "concepts": [
@@ -87937,5 +87968,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T05:01:17+00:00"
+  "updated_at": "2026-12-23T05:10:55+00:00"
 }
