@@ -7661,28 +7661,28 @@
         "中俄贸易概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": -37.155861139172,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -34.185466331838,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 38317635.68,
-        "operating_cash_to_parent_profit": 1.3102298140564097,
-        "parent_profit": 29244973.11,
-        "parent_profit_yoy_pct": -28.805812797062,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 13.261801010045,
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-23",
+        "operating_cash_flow": -29981463.05,
+        "operating_cash_to_parent_profit": -0.754634429524722,
+        "parent_profit": 39729784.22,
+        "parent_profit_yoy_pct": -29.404757808091,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.555634761493,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ001360&type=web",
         "stale": false
       },
       "industry": "专用设备",
       "market": 0,
-      "updated_at": "2026-10-13T05:05:41+00:00"
+      "updated_at": "2026-12-23T01:36:03+00:00"
     },
     "001365": {
       "company_intro": "为客户提供汽车电子电器系统解决方案。",
@@ -25347,13 +25347,13 @@
         "海工装备"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": -7.793923819096,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -229856456.82,
         "operating_cash_to_parent_profit": null,
@@ -49701,31 +49701,31 @@
       "concepts": [
         "次新股",
         "百度概念",
-        "国产芯片"
+        "芯片概念"
       ],
       "customer_summary": "公司曾荣获国家级专精特新重点“小巨人”企业、国家知识产权优势企业、广东省存储芯片及系统工程技术研究中心认定、中国专利优秀奖(2022年、2023年和2024年)、深圳市专利奖、StorageR。",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 468.126488290479,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 665.505559307838,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -870869962.73,
-        "operating_cash_to_parent_profit": -0.6528364129251988,
-        "parent_profit": 1333978842.92,
-        "parent_profit_yoy_pct": 477.083656706601,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 531.170184551375,
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -620393450.11,
+        "operating_cash_to_parent_profit": -0.2439254833741708,
+        "parent_profit": 2543372842.92,
+        "parent_profit_yoy_pct": 677.252901140192,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 678.13129430201,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301666&type=web",
         "stale": false
       },
       "industry": "计算机设备",
       "market": 0,
-      "updated_at": "2026-10-13T03:30:54+00:00"
+      "updated_at": "2026-12-23T01:36:03+00:00"
     },
     "301667": {
       "company_intro": "纳百川新能源股份有限公司专注从事新能源汽车动力电池热管理、燃油汽车动力系统热管理及储能电池热管理相关产品的研发、生产和销售。",
@@ -53842,6 +53842,37 @@
       "industry": "专用设备",
       "market": 1,
       "updated_at": "2026-09-30T01:40:45+00:00"
+    },
+    "600400": {
+      "company_intro": "形成红豆男装全域零售、红豆职业装定制两大主营业务。",
+      "concepts": [
+        "创投",
+        "参股银行",
+        "长江三角"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-23",
+      "financials": {
+        "adjusted_profit_yoy_pct": 19.062331075251,
+        "as_of": "2026-12-23",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 53273839.15,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -190915539.26,
+        "parent_profit_yoy_pct": 10.512260227263,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -11.269722090764,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600400&type=web",
+        "stale": false
+      },
+      "industry": "服装家纺",
+      "market": 1,
+      "updated_at": "2026-12-23T01:36:03+00:00"
     },
     "600405": {
       "company_intro": "致力于电力电子及信息技术相关产品在绿色能源、智慧能源领域的研发和应用。",
@@ -63790,35 +63821,35 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     },
     "603118": {
-      "company_intro": "主要提供通信设备相关产品与服务。",
+      "company_intro": "目前公司主营通信产品制造和先进移动通信设备及应用产品等研发制造和销售。",
       "concepts": [
         "深圳特区",
         "智能家居",
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 34.11028090634,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 67.39323968847,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-14T05:25:43+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": -177657769.71,
-        "operating_cash_to_parent_profit": -2.4460356172890565,
-        "parent_profit": 72630900.57,
-        "parent_profit_yoy_pct": 26.329681235365,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 16.086189314563,
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -721474545.68,
+        "operating_cash_to_parent_profit": -6.414026276794212,
+        "parent_profit": 112483877.45,
+        "parent_profit_yoy_pct": 30.358541178964,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 22.935149376674,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603118&type=web",
         "stale": false
       },
       "industry": "通信设备",
       "market": 1,
-      "updated_at": "2026-10-13T03:30:54+00:00"
+      "updated_at": "2026-12-23T01:36:03+00:00"
     },
     "603119": {
       "company_intro": "荣泰电工主要产品包括云母硬质材料、柔质材料、发热组件、热管理云母安全组件以及各类云母衍生产品。",
@@ -73883,6 +73914,35 @@
       "market": 1,
       "updated_at": "2026-10-12T19:34:11+00:00"
     },
+    "688016": {
+      "company_intro": "心脉医疗专注于主动脉、外周血管及肿瘤介入医疗器械的研发、生产、销售和服务。",
+      "concepts": [
+        "医疗器械概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-23",
+      "financials": {
+        "adjusted_profit_yoy_pct": 12.181331249843,
+        "as_of": "2026-12-23",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 271530268.57,
+        "operating_cash_to_parent_profit": 0.6053296710493901,
+        "parent_profit": 448565932.84,
+        "parent_profit_yoy_pct": 4.547201470942,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 10.263827859063,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688016&type=web",
+        "stale": false
+      },
+      "industry": "医疗器械",
+      "market": 1,
+      "updated_at": "2026-12-23T01:36:03+00:00"
+    },
     "688017": {
       "company_intro": "为客户提供“稳定可靠的产品”、“公道优惠的价格”、“热情周到的服务”、“专业高效的能力”。",
       "concepts": [
@@ -78340,13 +78400,13 @@
         "边缘计算"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 148.302978162813,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 227636767.5,
         "operating_cash_to_parent_profit": 0.06128291094715397,
@@ -80160,13 +80220,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": 325.21718892769,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-21T01:31:49+00:00",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
         "notice_date": "2026-11-06",
         "operating_cash_flow": 7377300392.02,
         "operating_cash_to_parent_profit": 4.601520039311758,
@@ -82955,28 +83015,28 @@
         "超导概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 741.612618902629,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 478.055800422379,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 53897279.37,
-        "operating_cash_to_parent_profit": 0.7762395700826776,
-        "parent_profit": 69433821.01,
-        "parent_profit_yoy_pct": 1097.78256013883,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 133.434337565217,
+        "fetched_at": "2026-12-23T01:36:09+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 4083288.79,
+        "operating_cash_to_parent_profit": 0.04440524238492742,
+        "parent_profit": 91955106.44,
+        "parent_profit_yoy_pct": 550.941812081645,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 101.409161128757,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688530&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-12T19:34:11+00:00"
+      "updated_at": "2026-12-23T01:36:03+00:00"
     },
     "688531": {
       "company_intro": "公司专注于工业X射线检测装备及核心部件X射线源的研发、生产与销售，其产品广泛应用于全球高端制造业的产品质量检测。",
@@ -87695,13 +87755,13 @@
         "先进封装"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-23",
       "financials": {
         "adjusted_profit_yoy_pct": null,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "fetched_at": "2026-12-23T01:36:09+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 2075621340.47,
         "operating_cash_to_parent_profit": 3.2644992613965096,
@@ -87781,5 +87841,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T01:31:28+00:00"
+  "updated_at": "2026-12-23T01:36:03+00:00"
 }
