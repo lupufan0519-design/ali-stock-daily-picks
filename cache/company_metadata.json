@@ -82895,28 +82895,28 @@
         "增强现实"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-23",
       "financials": {
-        "adjusted_profit_yoy_pct": 457.767777488416,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 898.479016481008,
+        "as_of": "2026-12-23",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-14T05:25:43+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -23636325.28,
-        "operating_cash_to_parent_profit": -0.051264558415132604,
-        "parent_profit": 461065617.47,
-        "parent_profit_yoy_pct": 428.804702350761,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 83.234444615275,
+        "fetched_at": "2026-12-23T02:05:56+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -100285615.17,
+        "operating_cash_to_parent_profit": -0.06911946763484896,
+        "parent_profit": 1450902598.09,
+        "parent_profit_yoy_pct": 817.720036153042,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 111.927504040539,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688519&type=web",
         "stale": false
       },
       "industry": "元件",
       "market": 1,
-      "updated_at": "2026-09-29T16:22:36+00:00"
+      "updated_at": "2026-12-23T02:05:53+00:00"
     },
     "688521": {
       "company_intro": "目前公司主营业务的应用领域广泛包括消费电子、汽车电子、计算机及周边、工业、数据处理、物联网等。",
@@ -87934,5 +87934,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-23T01:55:50+00:00"
+  "updated_at": "2026-12-23T02:05:53+00:00"
 }
