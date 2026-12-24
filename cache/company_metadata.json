@@ -60100,28 +60100,28 @@
         "稀缺资源"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -27.668299111292,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -180.446539777037,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T02:36:09+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": 93330260.99,
+        "fetched_at": "2026-12-24T05:35:55+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 232869980.39,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -248685305.85,
-        "parent_profit_yoy_pct": -52.146951555149,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 10.79598735516,
+        "parent_profit": -646529247.69,
+        "parent_profit_yoy_pct": -255.652760321429,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 6.214038687003,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600792&type=web",
         "stale": false
       },
       "industry": "焦炭Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-13T01:35:37+00:00"
+      "updated_at": "2026-12-24T05:35:52+00:00"
     },
     "600793": {
       "company_intro": "我们致力于通过技术创新和绿色生产，为客户提供优质环保的纸制品，同时推动造纸行业可持续发展。",
@@ -90868,5 +90868,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:31:06+00:00"
+  "updated_at": "2026-12-24T05:35:52+00:00"
 }
