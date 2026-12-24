@@ -4798,10 +4798,8 @@
         "stale": false
       },
       "industry": "通用设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-12T19:34:11+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "000813": {
       "company_intro": "主营心脑血管领域药品，同时涉及多肽应用、工业大麻应用、医康养等多个大健康业务领域。",
@@ -37496,10 +37494,8 @@
         "stale": false
       },
       "industry": "橡胶",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-08T01:56:25+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "300735": {
       "company_intro": "公司横跨4大洲，我们在中国大陆、中国香港、越南、印度、孟加拉、法国、墨西哥、突尼斯建有13个智造基地、3个研发中心、1个物流中心。",
@@ -48740,9 +48736,9 @@
     "301396": {
       "company_intro": "提供包括算力服务与智慧城市解决方案的前期咨询、方案设计、设备采购、软件开发、系统集成及运行维护等全流程的综合服务。",
       "concepts": [
+        "互联网服务",
         "物联网",
-        "云计算",
-        "智慧城市"
+        "云计算"
       ],
       "customer_summary": "",
       "financial_as_of": "2026-12-24",
@@ -48765,10 +48761,8 @@
         "stale": false
       },
       "industry": "IT服务Ⅱ",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "301397": {
       "company_intro": "为客户提供从结构设计到批量制造的一体化解决方案。",
@@ -61874,6 +61868,37 @@
       "market": 1,
       "updated_at": "2026-09-23T03:36:04+00:00"
     },
+    "601005": {
+      "company_intro": "公司主营黑色金属冶炼及压延加工，核心产品涵盖中厚板、热轧薄板、钢坯及煤化工、水渣等副产品。",
+      "concepts": [
+        "成渝特区",
+        "核能核电",
+        "西部大开发"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -43.093265162586,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:01:48+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 756931635.37,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -304240318.74,
+        "parent_profit_yoy_pct": -39.350888121457,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -7.752306184495,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601005&type=web",
+        "stale": false
+      },
+      "industry": "普钢",
+      "market": 1,
+      "updated_at": "2026-12-24T05:01:23+00:00"
+    },
     "601012": {
       "company_intro": "致力于打造全球最具价值的太阳能科技公司。",
       "concepts": [
@@ -68576,7 +68601,7 @@
     "603306": {
       "company_intro": "华懋科技是一家新材料科技企业，作为我国汽车被动安全行业龙头企业，产品涵盖汽车安全气囊、气囊布、安全带等。",
       "concepts": [
-        "国产芯片",
+        "芯片概念",
         "CPO概念",
         "光通信模块"
       ],
@@ -68601,10 +68626,8 @@
         "stale": false
       },
       "industry": "汽车零部件",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-13T03:25:43+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "603308": {
       "company_intro": "安徽应流机电股份有限公司是专用设备零部件生产领域内的领先企业，拥有以铸造为源头的专用设备零部件制造完整产业链。",
@@ -78237,7 +78260,7 @@
     "688110": {
       "company_intro": "是目前国内少数可以同时提供NAND/NOR/DRAM设计工艺和产品方案的存储芯片研发设计公司。",
       "concepts": [
-        "国产芯片",
+        "芯片概念",
         "半导体概念",
         "汽车芯片"
       ],
@@ -78262,10 +78285,8 @@
         "stale": false
       },
       "industry": "半导体",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-13T05:30:52+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "688111": {
       "company_intro": "金山办公旗下核心产品包括全新升级的WPSOffice、面向组织和企业的办公新质生产力平台WPS365。",
@@ -81206,6 +81227,7 @@
     "688257": {
       "company_intro": "主营产品有牙轮钻头、潜孔钻具、顶锤式钻具、硬质合金(矿用工具合金、切削工具合金、耐磨工具合金)等。",
       "concepts": [
+        "航天航空",
         "新材料",
         "PCB"
       ],
@@ -81230,10 +81252,8 @@
         "stale": false
       },
       "industry": "通用设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-13T05:20:46+00:00"
+      "updated_at": "2026-12-24T05:01:23+00:00"
     },
     "688258": {
       "company_intro": "主营业务:为CPU和计算设备厂商提供云计算设备核心固件(BIOS、BMC)产品和服务。",
@@ -90694,5 +90714,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T03:20:59+00:00"
+  "updated_at": "2026-12-24T05:01:23+00:00"
 }
