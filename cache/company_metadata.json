@@ -652,13 +652,13 @@
         "电商概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -9.021541088309,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:46:00+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -983375987.11,
         "operating_cash_to_parent_profit": null,
@@ -714,13 +714,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -37687.098420604,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T01:46:20+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 273753042.64,
         "operating_cash_to_parent_profit": null,
@@ -4047,6 +4047,37 @@
       "market": 0,
       "updated_at": "2026-10-20T01:46:40+00:00"
     },
+    "000750": {
+      "company_intro": "为个人、企业、机构及政府客户提供多元化金融服务。",
+      "concepts": [
+        "西部大开发",
+        "互联网金融",
+        "央国企改革"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -11.063821698472,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 10132160382.18,
+        "operating_cash_to_parent_profit": 16.203956536315125,
+        "parent_profit": 625289284.1,
+        "parent_profit_yoy_pct": -11.35134507731,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 9.839147348675,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000750&type=web",
+        "stale": false
+      },
+      "industry": "证券Ⅱ",
+      "market": 0,
+      "updated_at": "2026-12-24T05:20:58+00:00"
+    },
     "000751": {
       "company_intro": "公司主营业务是锌、铜和铅冶炼及产品深加工，镉、铟、硫酸、硫酸铜综合利用产品加工。",
       "concepts": [
@@ -5430,13 +5461,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -119.300282196381,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T02:20:59+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 250388570.12,
         "operating_cash_to_parent_profit": null,
@@ -6093,13 +6124,13 @@
         "雄安新区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": 4.499144904805,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-21T01:31:49+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 1862877495.5,
         "operating_cash_to_parent_profit": 4.426966585990868,
@@ -17836,28 +17867,28 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -80.322174873994,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -108.606719373221,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -155725713.01,
-        "operating_cash_to_parent_profit": -20.917750247286367,
-        "parent_profit": 7444668.34,
-        "parent_profit_yoy_pct": -10.604821480598,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -26.255592964605,
+        "fetched_at": "2026-12-24T05:21:02+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": -275881998.29,
+        "operating_cash_to_parent_profit": -14.890924693282706,
+        "parent_profit": 18526854.71,
+        "parent_profit_yoy_pct": -50.62729312815,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -21.101011955969,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002586&type=web",
         "stale": false
       },
       "industry": "基础建设",
       "market": 0,
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-24T05:20:58+00:00"
     },
     "002588": {
       "company_intro": "为用户提供测土施肥、植物检测等农业检测一体化服务。",
@@ -19098,6 +19129,37 @@
       "industry": "证券Ⅱ",
       "market": 0,
       "updated_at": "2026-08-20T01:35:34+00:00"
+    },
+    "002672": {
+      "company_intro": "可为企业和政府提供全方位的定制化的解决方案和提供一站式环保管家服务，立志成为各级政府、园区企业最优质的环境服务商。",
+      "concepts": [
+        "节能环保",
+        "黄金概念",
+        "深圳特区"
+      ],
+      "customer_summary": "目前，公司本部及所属企业56家单位，业务网络覆盖中国珠三角、长三角、京津冀、长江经济带及中西部市场等危废行业核心区域，服务客户2.5万余家。",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": 14.686602288906,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": 106597620.03,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -412269991.98,
+        "parent_profit_yoy_pct": 26.330391137993,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -7.903970671482,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002672&type=web",
+        "stale": false
+      },
+      "industry": "环境治理",
+      "market": 0,
+      "updated_at": "2026-12-24T05:20:58+00:00"
     },
     "002674": {
       "company_intro": "兴业皮革科技股份有限公司自成立以来，三十余年矢志不渝深耕牛头层皮中高端产品研发、生产与销售。",
@@ -26085,13 +26147,13 @@
         "央国企改革"
       ],
       "customer_summary": "作为世界一流的膜技术企业之一，公司坚定科技创新和高质量发展两条主线，凭借集膜材料研发、膜装备制造、膜工艺应用于一体和数字化水务运营两大优势，已发展为中国环保行业、水务行业标杆企业、全球领先的膜。",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": 74.289566808106,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T01:33:24+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 706524806.33,
         "operating_cash_to_parent_profit": null,
@@ -52411,13 +52473,13 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -33.364411888625,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T06:26:13+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -223563506.58,
         "operating_cash_to_parent_profit": null,
@@ -60502,28 +60564,28 @@
         "降解塑料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": 125.853984757679,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 96.359651603298,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
-        "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-07-18",
-        "operating_cash_flow": 26824672.91,
-        "operating_cash_to_parent_profit": 1.3140487063869921,
-        "parent_profit": 20413758.47,
-        "parent_profit_yoy_pct": 128.038012855339,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 1.063193526245,
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 58810366.08,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1083867.64,
+        "parent_profit_yoy_pct": 98.779461911601,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -0.592699325932,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600844&type=web",
         "stale": false
       },
       "industry": "化学原料",
       "market": 1,
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-24T05:20:58+00:00"
     },
     "600846": {
       "company_intro": "发挥公司主营业务积累的产业优势，搭建更市场化的产学研合作平台，砥砺奋进。",
@@ -61380,13 +61442,13 @@
         "降解塑料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -131.541308995912,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 217991857.93,
         "operating_cash_to_parent_profit": null,
@@ -63998,13 +64060,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": 104.80409372222,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-24T05:21:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 1576949595.93,
         "operating_cash_to_parent_profit": 16.9482033958642,
@@ -90774,5 +90836,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:15:57+00:00"
+  "updated_at": "2026-12-24T05:20:58+00:00"
 }
