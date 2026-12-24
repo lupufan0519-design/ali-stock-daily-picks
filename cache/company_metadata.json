@@ -35883,31 +35883,31 @@
       "concepts": [
         "在线教育",
         "人工智能",
-        "网红经济"
+        "AI智能体"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-09",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -698.284229470105,
-        "as_of": "2026-10-09",
+        "adjusted_profit_yoy_pct": -90.948119233078,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
-        "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-08T17:13:03+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 6755314.49,
-        "operating_cash_to_parent_profit": null,
-        "parent_profit": -154624.11,
-        "parent_profit_yoy_pct": -105.611252280205,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 0.405927782225,
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T03:11:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 11719391.64,
+        "operating_cash_to_parent_profit": 1.2525868988312072,
+        "parent_profit": 9356150.58,
+        "parent_profit_yoy_pct": -63.753002881334,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.366578920516,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300654&type=web",
         "stale": false
       },
       "industry": "出版",
       "market": 0,
-      "updated_at": "2026-09-29T16:22:36+00:00"
+      "updated_at": "2026-12-24T03:10:59+00:00"
     },
     "300655": {
       "company_intro": "主要产品包括超净高纯试剂、光刻胶、功能性材料、锂电池材料等。",
@@ -90574,5 +90574,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T03:01:17+00:00"
+  "updated_at": "2026-12-24T03:10:59+00:00"
 }
