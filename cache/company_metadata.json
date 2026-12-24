@@ -1531,28 +1531,28 @@
         "免疫治疗"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -135.589455904279,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -245.266417021099,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-21",
-        "operating_cash_flow": -17269343.61,
+        "fetched_at": "2026-12-24T05:11:05+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -24184986.74,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -25833217.42,
-        "parent_profit_yoy_pct": -155.801088933288,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -39.118046890761,
+        "parent_profit": -48509979.35,
+        "parent_profit_yoy_pct": -282.048050399857,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -20.559230339921,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000518&type=web",
         "stale": false
       },
       "industry": "生物制品",
       "market": 0,
-      "updated_at": "2026-10-13T01:35:37+00:00"
+      "updated_at": "2026-12-24T05:11:01+00:00"
     },
     "000519": {
       "company_intro": "中兵红箭股份有限公司(以下简称公司)是中国兵器工业集团有限公司所属豫西工业集团有限公司的控股上市公司。",
@@ -67736,8 +67736,8 @@
     "603248": {
       "company_intro": "主要从事大型高端装备专用部件的研发、制造与销售，产品结构以风电齿轮箱专用部件为主、注塑机厚大专用部件为辅。",
       "concepts": [
-        "次新股",
-        "风能"
+        "风能",
+        "高端装备"
       ],
       "customer_summary": "公司是南高齿、弗兰德、采埃孚等全球排名前三的风电齿轮箱制造商大型专用部件、全球大型注塑机龙头海天塑机厚大专用部件的长期主力供应伙伴，大部分主要客户与公司合作十年以上。",
       "financial_as_of": "2026-12-24",
@@ -67760,10 +67760,8 @@
         "stale": false
       },
       "industry": "风电设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-24T04:06:10+00:00",
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-24T05:11:01+00:00"
     },
     "603255": {
       "company_intro": "主营聚丙烯催化剂、聚乙烯催化剂、给电子体、抗氧剂、复合抗氧剂及其他聚烯烃用助剂。",
@@ -90714,5 +90712,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:01:23+00:00"
+  "updated_at": "2026-12-24T05:11:01+00:00"
 }
