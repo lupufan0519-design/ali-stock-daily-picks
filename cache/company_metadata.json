@@ -1555,33 +1555,33 @@
       "updated_at": "2026-10-13T03:30:54+00:00"
     },
     "000520": {
-      "company_intro": "主要提供航运港口相关产品与服务。",
+      "company_intro": "主要从事沿海、远洋、长江、运河散货运输，特种大件物流运输、船员劳务派遣服务、船货代理业务等等。",
       "concepts": [
         "一带一路"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": 3200.73377371159,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 525.057650650976,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T03:25:48+00:00",
-        "notice_date": "2026-08-20",
-        "operating_cash_flow": 29732028.99,
-        "operating_cash_to_parent_profit": 0.9947172389446534,
-        "parent_profit": 29889930.35,
-        "parent_profit_yoy_pct": 2329.68692781004,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 95.699413097074,
+        "fetched_at": "2026-12-24T03:01:21+00:00",
+        "notice_date": "2026-10-26",
+        "operating_cash_flow": 39379176.04,
+        "operating_cash_to_parent_profit": 0.8297774497078796,
+        "parent_profit": 47457515.33,
+        "parent_profit_yoy_pct": 185.32894963643,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 82.772665373133,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000520&type=web",
         "stale": false
       },
       "industry": "航运港口",
       "market": 0,
-      "updated_at": "2026-10-20T03:25:44+00:00"
+      "updated_at": "2026-12-24T03:01:17+00:00"
     },
     "000521": {
       "company_intro": "致力于为全球亿万家庭提供美好生活解决方案。",
@@ -56162,32 +56162,31 @@
       "company_intro": "持续为国内外客户提供优质的产品和高效的服务。",
       "concepts": [
         "央国企改革",
-        "贬值受益",
-        "基金减仓"
+        "贬值受益"
       ],
       "customer_summary": "是柳工、龙工、厦工等国内工程机械车辆生产厂家的战略供应商，是VOLVO等全球建筑设备企业轮胎配套产品供应商。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": 14.545066946231,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -62.429378220261,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -52584850.09,
-        "operating_cash_to_parent_profit": -0.4944609529234626,
-        "parent_profit": 106347831.47,
-        "parent_profit_yoy_pct": 3.303699599358,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 8.021818693508,
+        "fetched_at": "2026-12-24T03:01:21+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -148063395.3,
+        "operating_cash_to_parent_profit": -1.8058927851440036,
+        "parent_profit": 81989028.65,
+        "parent_profit_yoy_pct": -63.340988017385,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 2.323741564838,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600469&type=web",
         "stale": false
       },
       "industry": "汽车零部件",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-24T03:01:17+00:00"
     },
     "600470": {
       "company_intro": "公司秉承“视客户如员工、视员工如客户”的经营理念和“提供优质‘六国’牌产品。",
@@ -57869,28 +57868,28 @@
         "独家药品"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -181.53856903519,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -92.440516278959,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-21",
-        "operating_cash_flow": 64141514.35,
+        "fetched_at": "2026-12-24T03:01:21+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 80367514.79,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -80337813.1,
-        "parent_profit_yoy_pct": -303.665865886985,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -30.583893428241,
+        "parent_profit": -151250491.81,
+        "parent_profit_yoy_pct": -74.729564195655,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -31.569991717982,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600594&type=web",
         "stale": false
       },
       "industry": "中药Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-24T03:01:17+00:00"
     },
     "600595": {
       "company_intro": "公司主要产品包括易拉罐罐体料、罐盖料、拉环料、新能源电池铝塑膜用铝箔、新能源电池集流体用铝箔、新能源电池极耳铝箔、高档双零铝箔毛料、3C。",
@@ -60066,6 +60065,37 @@
       "industry": "普钢",
       "market": 1,
       "updated_at": "2026-12-21T01:40:57+00:00"
+    },
+    "600812": {
+      "company_intro": "主要产品涉及化学制药、现代生物技术药物、维生素及营养保健品、现代中药、生物农兽药等领域近千个品规。",
+      "concepts": [
+        "生物疫苗",
+        "央国企改革",
+        "雄安新区"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -72.519281122644,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T03:01:21+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 719589174.55,
+        "operating_cash_to_parent_profit": 11.089077065597746,
+        "parent_profit": 64891710.13,
+        "parent_profit_yoy_pct": -59.059895993962,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.710387732701,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600812&type=web",
+        "stale": false
+      },
+      "industry": "化学制药",
+      "market": 1,
+      "updated_at": "2026-12-24T03:01:17+00:00"
     },
     "600815": {
       "company_intro": "能够为新品研发提供高精尖技术支持，有力确保产品品质。",
@@ -90544,5 +90574,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T02:55:52+00:00"
+  "updated_at": "2026-12-24T03:01:17+00:00"
 }
