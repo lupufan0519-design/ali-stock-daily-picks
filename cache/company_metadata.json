@@ -60432,6 +60432,37 @@
       "market": 1,
       "updated_at": "2026-09-30T01:40:45+00:00"
     },
+    "600825": {
+      "company_intro": "上海新华传媒股份有限公司是横跨图书发行和报刊经营两大领域、国内第一家实现上市的文化传媒企业。",
+      "concepts": [
+        "创投",
+        "长江三角",
+        "电商概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": 139.92539938984,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T06:41:11+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 44379431.64,
+        "operating_cash_to_parent_profit": 2.573717412125896,
+        "parent_profit": 17243319.5,
+        "parent_profit_yoy_pct": 36.843580972977,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.184195486182,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600825&type=web",
+        "stale": false
+      },
+      "industry": "出版",
+      "market": 1,
+      "updated_at": "2026-12-24T06:41:07+00:00"
+    },
     "600828": {
       "company_intro": "致力于成为全国性的百货零售标杆企业。",
       "concepts": [
@@ -90929,5 +90960,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T06:35:52+00:00"
+  "updated_at": "2026-12-24T06:41:07+00:00"
 }
