@@ -4530,13 +4530,13 @@
         "京津冀"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -457.186287343578,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-24T02:55:56+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 265801542.11,
         "operating_cash_to_parent_profit": null,
@@ -53133,35 +53133,35 @@
       "updated_at": "2026-10-20T01:35:39+00:00"
     },
     "600186": {
-      "company_intro": "主要提供调味发酵品Ⅱ相关产品与服务。",
+      "company_intro": "是一家以调味品和健康食品研发、生产和销售为主营业务的上市企业，至今已为千家万户的健康美味生活服务了40余年。",
       "concepts": [
         "电商概念",
         "AI智能体",
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": 25.516919064026,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 19.67580695141,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": -136817561.97,
-        "operating_cash_to_parent_profit": -0.561649669740741,
-        "parent_profit": 243599470.17,
-        "parent_profit_yoy_pct": 50.977942945288,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 18.101326115948,
+        "fetched_at": "2026-12-24T02:55:56+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 1063157642.41,
+        "operating_cash_to_parent_profit": 3.213561579256573,
+        "parent_profit": 330834687.99,
+        "parent_profit_yoy_pct": 30.865553178219,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 16.273474686461,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600186&type=web",
         "stale": false
       },
       "industry": "调味发酵品Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-13T03:25:43+00:00"
+      "updated_at": "2026-12-24T02:55:52+00:00"
     },
     "600188": {
       "company_intro": "公司秉持“创造绿色动能、引领能源变革”的企业使命，主动融入国家“双碳”战略。",
@@ -55837,16 +55837,35 @@
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
     "600418": {
-      "company_intro": "江汽集团致力于为消费者打造高性价比车型，努力创造人、车、环境和谐共生的美好未来。",
+      "company_intro": "持续为用户提供更安全、更自由、更愉悦的移动出行解决方案。",
       "concepts": [
+        "交运设备",
         "央国企改革",
-        "智能驾驶",
-        "独角兽"
+        "智能驾驶"
       ],
       "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": 16.841135955706,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T02:55:56+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -4877612350.61,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1140720258.05,
+        "parent_profit_yoy_pct": 20.463595012193,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 11.362130906619,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600418&type=web",
+        "stale": false
+      },
       "industry": "商用车",
       "market": 1,
-      "updated_at": "2026-08-20T01:35:34+00:00"
+      "updated_at": "2026-12-24T02:55:52+00:00"
     },
     "600426": {
       "company_intro": "同时提供发展规划、工程设计、项目管理、装备制造等产业化服务。",
@@ -90525,5 +90544,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T02:51:01+00:00"
+  "updated_at": "2026-12-24T02:55:52+00:00"
 }
