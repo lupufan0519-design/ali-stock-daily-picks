@@ -923,6 +923,37 @@
       "market": 0,
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
+    "000401": {
+      "company_intro": "致力于建设国际一流的科技型、环保型、服务型建材产业集团，为建材行业高质量发展和经济社会建设做出新的更大贡献。",
+      "concepts": [
+        "水利建设",
+        "央国企改革",
+        "京津冀"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -1478.04076511033,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T03:16:06+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 398288383.38,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1455901611.09,
+        "parent_profit_yoy_pct": -4271.32807385305,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -11.521915992382,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000401&type=web",
+        "stale": false
+      },
+      "industry": "水泥",
+      "market": 0,
+      "updated_at": "2026-12-24T03:16:00+00:00"
+    },
     "000402": {
       "company_intro": "金融街控股股份有限公司(股票代码:000402)，2000年在深交所成功上市。",
       "concepts": [
@@ -55867,6 +55898,37 @@
       "market": 1,
       "updated_at": "2026-12-24T02:55:52+00:00"
     },
+    "600420": {
+      "company_intro": "致力于成为创新驱动型、中国领先、国际一流的制药企业，做有活力、有实力、有影响力的行业引领者。",
+      "concepts": [
+        "生物疫苗",
+        "长江三角",
+        "中药概念"
+      ],
+      "customer_summary": "国药现代全面服务于“健康中国”国家战略，以实现创新驱动、可持续发展、做强做优做大国有资本为发展目标，以高质量打造“化学制药为主体、生物制药和大健康为两翼”的战略格局为重点任务，秉持国药集团“护。",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -62.633818271812,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T03:16:06+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 67277127.62,
+        "operating_cash_to_parent_profit": 0.2163382853690105,
+        "parent_profit": 310981144.67,
+        "parent_profit_yoy_pct": -61.184201001301,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.291933154814,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600420&type=web",
+        "stale": false
+      },
+      "industry": "化学制药",
+      "market": 1,
+      "updated_at": "2026-12-24T03:16:00+00:00"
+    },
     "600426": {
       "company_intro": "同时提供发展规划、工程设计、项目管理、装备制造等产业化服务。",
       "concepts": [
@@ -63039,6 +63101,33 @@
       "industry": "软件开发",
       "market": 1,
       "updated_at": "2026-12-24T02:20:56+00:00"
+    },
+    "601566": {
+      "company_intro": "九牧王股份有限公司是中国领先的商务休闲男装品牌企业，公司核心产品九牧王男裤等系列产品多年来深受消费者的喜爱和好评。",
+      "concepts": [],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": 54.581412080765,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T03:16:06+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 169965722.06,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -35143963.34,
+        "parent_profit_yoy_pct": -111.330090264349,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 4.1715311285,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601566&type=web",
+        "stale": false
+      },
+      "industry": "服装",
+      "market": 1,
+      "updated_at": "2026-12-24T03:16:00+00:00"
     },
     "601567": {
       "company_intro": "宁波三星医疗电气股份有限公司(601567.SH)是智能用配电整体解决方案提供商。",
@@ -90574,5 +90663,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T03:10:59+00:00"
+  "updated_at": "2026-12-24T03:16:00+00:00"
 }
