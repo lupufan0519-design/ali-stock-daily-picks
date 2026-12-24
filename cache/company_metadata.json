@@ -11795,32 +11795,31 @@
       "company_intro": "浙江东晶电子股份有限公司(股票代码:002199)是一家专业从事谐振器、振荡器、车载晶体、热敏、差分、KHz、TCXO、VCXO等晶体系。",
       "concepts": [
         "长江三角",
-        "被动元件概念",
-        "近期摘帽"
+        "被动元件概念"
       ],
       "customer_summary": "公司将秉承“共创、共赢、共荣”的企业使命，与协力厂商共同努力将公司打造成为全球领先的石英晶体元器件供应商。",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": 32.972148738923,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 43.179432240333,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-14T05:25:43+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -30420251.78,
+        "fetched_at": "2026-12-24T06:31:05+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -21657489.07,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -15819198.7,
-        "parent_profit_yoy_pct": 49.504085579055,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 182.631457893797,
+        "parent_profit": -25052628.08,
+        "parent_profit_yoy_pct": 35.98066495692,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 195.8223854657,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002199&type=web",
         "stale": false
       },
       "industry": "元件",
       "market": 0,
-      "updated_at": "2026-09-29T16:22:36+00:00"
+      "updated_at": "2026-12-24T06:31:02+00:00"
     },
     "002201": {
       "company_intro": "公司主要产品包括玻璃纤维深加工制品、玻璃纤维复合材科、高性能玻璃纤维及增强基材。",
@@ -90899,5 +90898,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:50:56+00:00"
+  "updated_at": "2026-12-24T06:31:02+00:00"
 }
