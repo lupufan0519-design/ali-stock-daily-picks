@@ -72533,6 +72533,37 @@
       "market": 1,
       "updated_at": "2026-10-13T05:25:41+00:00"
     },
+    "603759": {
+      "company_intro": "致力于成为\"中国的海天，世界的海天\"，为美丽中国建设贡献更多海天智慧和海天方案。",
+      "concepts": [
+        "新能源",
+        "节能环保",
+        "新材料"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -75.057391081982,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-24T05:25:57+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -110582133.23,
+        "operating_cash_to_parent_profit": -1.8067114337639933,
+        "parent_profit": 61206306.2,
+        "parent_profit_yoy_pct": -41.116897973277,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 103.289643222175,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603759&type=web",
+        "stale": false
+      },
+      "industry": "环境治理",
+      "market": 1,
+      "updated_at": "2026-12-24T05:25:54+00:00"
+    },
     "603773": {
       "company_intro": "为显示面板、半导体先进封装及5G/6G通信行业提供高性能的玻璃基线路板解决方案。",
       "concepts": [
@@ -90836,5 +90867,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:20:58+00:00"
+  "updated_at": "2026-12-24T05:25:54+00:00"
 }
