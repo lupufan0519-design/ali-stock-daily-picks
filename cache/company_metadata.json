@@ -222,13 +222,13 @@
         "首发经济"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -115.151017778185,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T02:41:07+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 797899416.79,
         "operating_cash_to_parent_profit": null,
@@ -3714,13 +3714,13 @@
         "民营医院"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -89.10020322148,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:41:03+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 168715836.63,
         "operating_cash_to_parent_profit": 15.351995426346448,
@@ -4116,13 +4116,13 @@
         "并购重组概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -48.78998557414,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-18T01:35:48+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1064015262.73,
         "operating_cash_to_parent_profit": null,
@@ -13724,13 +13724,13 @@
         "海洋经济"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -471.652401948386,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 2870998941.93,
         "operating_cash_to_parent_profit": null,
@@ -16602,13 +16602,13 @@
         "氢能源"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": 0.279453059817,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-23T02:20:59+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": -19024643.33,
         "operating_cash_to_parent_profit": -2.9288710612721474,
@@ -54447,6 +54447,37 @@
       "market": 1,
       "updated_at": "2026-12-24T02:06:10+00:00"
     },
+    "600307": {
+      "company_intro": "主要产品有碳钢系列的中厚板、热轧卷板、冷轧板、镀锌板、合金镀层板以及不锈钢系列的热轧卷板、冷轧薄板、中厚板等400多个品种。",
+      "concepts": [
+        "核能核电",
+        "西部大开发",
+        "央国企改革"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -46.859344935401,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -477566916.82,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -1030057438.28,
+        "parent_profit_yoy_pct": -44.951668760392,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.212668416106,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600307&type=web",
+        "stale": false
+      },
+      "industry": "普钢",
+      "market": 1,
+      "updated_at": "2026-12-24T05:15:57+00:00"
+    },
     "600308": {
       "company_intro": "公司主要产品有高档新闻纸、高档铜版纸、双胶纸、轻胶纸、新型教材纸、超级压光纸、静电复印纸、生活用纸等100多个规格纸种及液氯、烧碱、双氧。",
       "concepts": [
@@ -57614,13 +57645,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-21",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -7556.98260099617,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-21T05:01:40+00:00",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -1722429003.99,
         "operating_cash_to_parent_profit": null,
@@ -59527,6 +59558,37 @@
       "industry": "电力",
       "market": 1,
       "updated_at": "2026-09-30T01:36:06+00:00"
+    },
+    "600748": {
+      "company_intro": "上海实业发展股份有限公司(股票代码:600748.SH。",
+      "concepts": [
+        "长江三角",
+        "土地流转",
+        "上海自贸"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": 51.439564108928,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:16:16+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -539925555.13,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -298000792.42,
+        "parent_profit_yoy_pct": 51.107300841226,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -24.213342468125,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600748&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 1,
+      "updated_at": "2026-12-24T05:15:57+00:00"
     },
     "600749": {
       "company_intro": "公司主要从事旅游景区运营、旅游服务和旅游商业运营业务，是区内拥有多家A级景区的行业领军企业。",
@@ -90712,5 +90774,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:11:01+00:00"
+  "updated_at": "2026-12-24T05:15:57+00:00"
 }
