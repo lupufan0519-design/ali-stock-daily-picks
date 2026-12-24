@@ -32971,28 +32971,28 @@
         "中药概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -69.957902736165,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 142.31378569914,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-24",
-        "operating_cash_flow": 11404304.24,
+        "fetched_at": "2026-12-24T07:01:25+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 20698246.74,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -143672969.55,
-        "parent_profit_yoy_pct": -400.657660505236,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -8.168650138578,
+        "parent_profit": -129445882.78,
+        "parent_profit_yoy_pct": -349.608532542224,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -14.95372261023,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300485&type=web",
         "stale": false
       },
       "industry": "生物制品",
       "market": 0,
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-24T07:01:21+00:00"
     },
     "300486": {
       "company_intro": "公司主要产品包括智能物流仓储系统、智能物流输送系统、智能涂装系统和智能立体停车系统。",
@@ -90960,5 +90960,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T06:41:07+00:00"
+  "updated_at": "2026-12-24T07:01:21+00:00"
 }
