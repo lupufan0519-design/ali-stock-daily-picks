@@ -48735,13 +48735,13 @@
         "智能驾驶"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": 124.484875303092,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-23T01:33:24+00:00",
+        "fetched_at": "2026-12-24T05:50:58+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -55408043.26,
         "operating_cash_to_parent_profit": -1.250715485367637,
@@ -51976,6 +51976,37 @@
       "industry": "电网设备",
       "market": 1,
       "updated_at": "2026-12-24T02:51:01+00:00"
+    },
+    "600075": {
+      "company_intro": "新疆天业股份有限公司组建于1996年7月，是新疆生产建设兵团第八师的大型国有企业。",
+      "concepts": [
+        "煤化工概念",
+        "西部大开发",
+        "央国企改革"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-24",
+      "financials": {
+        "adjusted_profit_yoy_pct": -867.003119370395,
+        "as_of": "2026-12-24",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-24T05:50:58+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 894059023.09,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -222129259.39,
+        "parent_profit_yoy_pct": -3191.69702461229,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -4.517155519184,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600075&type=web",
+        "stale": false
+      },
+      "industry": "化学原料",
+      "market": 1,
+      "updated_at": "2026-12-24T05:50:56+00:00"
     },
     "600076": {
       "company_intro": "到目前形成了以集装箱地板生产为主营业务，同时加强林地经济，装配式木结构建筑。",
@@ -90868,5 +90899,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:35:52+00:00"
+  "updated_at": "2026-12-24T05:50:56+00:00"
 }
