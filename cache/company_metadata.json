@@ -32658,32 +32658,32 @@
       "company_intro": "主营业务为向网游等互联网实时交互应用提供网络加速服务以及基于移动互联网应用软件的流量广告服务业务。",
       "concepts": [
         "创投",
-        "网络游戏",
+        "游戏概念",
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -29.024325242535,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -69.482540088547,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:32:20+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 1745939.91,
-        "operating_cash_to_parent_profit": 0.17678151248303647,
-        "parent_profit": 9876258.47,
-        "parent_profit_yoy_pct": -15.670641171722,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 1.910920950422,
+        "fetched_at": "2026-12-24T05:31:12+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -21690043.47,
+        "operating_cash_to_parent_profit": -2.5420486491443426,
+        "parent_profit": 8532505.26,
+        "parent_profit_yoy_pct": -51.698979822625,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.358536094165,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300467&type=web",
         "stale": false
       },
       "industry": "游戏Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-20T01:30:50+00:00"
+      "updated_at": "2026-12-24T05:31:06+00:00"
     },
     "300468": {
       "company_intro": "公司成立二十多年来始终专注于以产品和技术赋能境内外金融机构，目前公司可为商业银行提供全流程、全渠道、智能化业务解决方案。",
@@ -45559,31 +45559,32 @@
       "company_intro": "山东力诺医药包装股份有限公司始于1995年，是玻璃新材料高新技术企业。",
       "concepts": [
         "医疗器械概念",
-        "玻璃基板"
+        "玻璃基板",
+        "社保新进"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -13.091806030674,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": -11.259952493291,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -68294553.24,
-        "operating_cash_to_parent_profit": -2.1919210060124557,
-        "parent_profit": 31157397.12,
-        "parent_profit_yoy_pct": -23.945997893456,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 34.929311966117,
+        "fetched_at": "2026-12-24T05:31:12+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": -51869335.9,
+        "operating_cash_to_parent_profit": -1.2589046323162258,
+        "parent_profit": 41201958.09,
+        "parent_profit_yoy_pct": -19.025024164904,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 38.783940085777,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301188&type=web",
         "stale": false
       },
       "industry": "医疗器械",
       "market": 0,
-      "updated_at": "2026-10-13T05:10:47+00:00"
+      "updated_at": "2026-12-24T05:31:06+00:00"
     },
     "301189": {
       "company_intro": "以“行业领先的智能终端解决方案商与提供商”定位为基石，顺应万物智联和AI终端群体智能化的科技发展趋势。",
@@ -57336,13 +57337,13 @@
         "人工智能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -118.149107339896,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-24T05:31:12+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -14726871.12,
         "operating_cash_to_parent_profit": null,
@@ -58802,13 +58803,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-24",
       "financials": {
         "adjusted_profit_yoy_pct": -204.525704335759,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T01:33:24+00:00",
+        "fetched_at": "2026-12-24T05:31:12+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -119851459.66,
         "operating_cash_to_parent_profit": null,
@@ -60316,28 +60317,28 @@
         "中俄贸易概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-24",
       "financials": {
-        "adjusted_profit_yoy_pct": -147.432462310428,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -112.73411336366,
+        "as_of": "2026-12-24",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:32:20+00:00",
-        "notice_date": "2026-08-31",
-        "operating_cash_flow": -203282517.2,
+        "fetched_at": "2026-12-24T05:31:12+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -198856012.58,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -51207713.83,
-        "parent_profit_yoy_pct": -1622.50195058273,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 14.746939783422,
+        "parent_profit": -82837670.78,
+        "parent_profit_yoy_pct": -1217.96948160629,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 16.289911515731,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600815&type=web",
         "stale": false
       },
       "industry": "工程机械",
       "market": 1,
-      "updated_at": "2026-10-20T01:30:50+00:00"
+      "updated_at": "2026-12-24T05:31:06+00:00"
     },
     "600821": {
       "company_intro": "上市公司主营业务变更为新能源电力的开发、投资、建设及运营。",
@@ -90867,5 +90868,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-24T05:25:54+00:00"
+  "updated_at": "2026-12-24T05:31:06+00:00"
 }
