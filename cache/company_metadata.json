@@ -81139,28 +81139,28 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-25",
       "financials": {
-        "adjusted_profit_yoy_pct": -38.263272901865,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -57.407422759351,
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -224223809.79,
+        "fetched_at": "2026-12-25T02:06:00+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -205149762.41,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -434566672.33,
-        "parent_profit_yoy_pct": -440.555244615064,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 48.498778341723,
+        "parent_profit": -705016085.57,
+        "parent_profit_yoy_pct": -5161.14419535381,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 39.266920121792,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688172&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-14T02:01:01+00:00"
+      "updated_at": "2026-12-25T02:05:57+00:00"
     },
     "688173": {
       "company_intro": "公司以DC/DC芯片、超级快充芯片等为代表的主要产品，具备了与国内外龙头厂商相竞争的性能。",
@@ -92332,5 +92332,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T01:50:55+00:00"
+  "updated_at": "2026-12-25T02:05:57+00:00"
 }
