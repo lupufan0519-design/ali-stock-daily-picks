@@ -54585,6 +54585,37 @@
       "market": 1,
       "updated_at": "2026-10-13T02:01:03+00:00"
     },
+    "600241": {
+      "company_intro": "主营出口各种服装、服装面料、服饰品和其它梭织、针织制品，年均进出口额2亿美元左右。",
+      "concepts": [
+        "锂电池概念",
+        "央国企改革",
+        "微盘股"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-25",
+      "financials": {
+        "adjusted_profit_yoy_pct": -8512.56383085445,
+        "as_of": "2026-12-25",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-25T03:16:05+00:00",
+        "notice_date": "2026-10-21",
+        "operating_cash_flow": -118725602.45,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -11332003.11,
+        "parent_profit_yoy_pct": -775.272224403839,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 45.048367023612,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600241&type=web",
+        "stale": false
+      },
+      "industry": "电池",
+      "market": 1,
+      "updated_at": "2026-12-25T03:16:01+00:00"
+    },
     "600246": {
       "company_intro": "北京万通新发展集团股份有限公司是中国城市规划建设的先驱探索者和贡献者。",
       "concepts": [
@@ -92332,5 +92363,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T02:05:57+00:00"
+  "updated_at": "2026-12-25T03:16:01+00:00"
 }
