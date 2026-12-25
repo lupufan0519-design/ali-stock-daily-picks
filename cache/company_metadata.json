@@ -6831,32 +6831,32 @@
       "company_intro": "为中国纯电动汽车的发展提供了参考和借鉴。",
       "concepts": [
         "一带一路",
-        "智能驾驶",
-        "百度概念"
+        "百度概念",
+        "氢能源"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-25",
       "financials": {
-        "adjusted_profit_yoy_pct": -40.305690928969,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -41.675404877021,
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:32:20+00:00",
-        "notice_date": "2026-08-29",
-        "operating_cash_flow": 89166968.52,
-        "operating_cash_to_parent_profit": 1.1091894560476028,
-        "parent_profit": 80389304.13,
-        "parent_profit_yoy_pct": 154.362885789261,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -32.08433541463,
+        "fetched_at": "2026-12-25T05:16:04+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 40365431.42,
+        "operating_cash_to_parent_profit": 2.400800285092002,
+        "parent_profit": 16813323.32,
+        "parent_profit_yoy_pct": 107.55191475576,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -29.314749803266,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000980&type=web",
         "stale": false
       },
-      "industry": "汽车零部件",
+      "industry": "乘用车",
       "market": 0,
-      "updated_at": "2026-10-20T01:30:50+00:00"
+      "updated_at": "2026-12-25T05:16:01+00:00"
     },
     "000981": {
       "company_intro": "整车制造作为公司的主营业务，下辖子公司安徽知道新能源科技有限公司以“打造新能源城市物流车新物种”为目标。",
@@ -92363,5 +92363,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T05:01:21+00:00"
+  "updated_at": "2026-12-25T05:16:01+00:00"
 }
