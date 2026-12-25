@@ -81263,13 +81263,13 @@
         "定增预案"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": 128.907911490148,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-24T02:52:29+00:00",
+        "fetched_at": "2026-12-25T06:05:51+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 37016051.99,
         "operating_cash_to_parent_profit": 3.170847201023284,
