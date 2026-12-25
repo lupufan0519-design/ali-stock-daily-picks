@@ -59622,13 +59622,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": -204.525704335759,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-24T05:31:12+00:00",
+        "fetched_at": "2026-12-25T01:46:14+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -119851459.66,
         "operating_cash_to_parent_profit": null,
@@ -62727,28 +62727,28 @@
         "标准普尔"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-25",
       "financials": {
-        "adjusted_profit_yoy_pct": -1850.4302404613,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -5245.4703640064,
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-31",
-        "operating_cash_flow": -346255131.28,
+        "fetched_at": "2026-12-25T01:46:14+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -606881743.28,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -736116498.79,
-        "parent_profit_yoy_pct": -1727.3363225612,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -23.177178683681,
+        "parent_profit": -1304944711.51,
+        "parent_profit_yoy_pct": -9810.35093032436,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.919936851832,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600975&type=web",
         "stale": false
       },
       "industry": "养殖业",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-25T01:45:54+00:00"
     },
     "600977": {
       "company_intro": "公司主营业务包括创作、发行、放映、科技、服务、创新六大板块，涵盖电影剧集制片。",
@@ -77859,13 +77859,13 @@
         "国产软件"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": -117.65533589074,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-24T02:31:32+00:00",
+        "fetched_at": "2026-12-25T01:46:14+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -44362783.54,
         "operating_cash_to_parent_profit": null,
@@ -92332,5 +92332,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T01:40:57+00:00"
+  "updated_at": "2026-12-25T01:45:54+00:00"
 }
