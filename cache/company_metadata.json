@@ -3867,13 +3867,13 @@
         "民营医院"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": -89.10020322148,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-24T05:16:16+00:00",
+        "fetched_at": "2026-12-25T02:20:58+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 168715836.63,
         "operating_cash_to_parent_profit": 15.351995426346448,
@@ -5614,13 +5614,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": -119.300282196381,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-24T05:21:02+00:00",
+        "fetched_at": "2026-12-25T02:20:58+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 250388570.12,
         "operating_cash_to_parent_profit": null,
