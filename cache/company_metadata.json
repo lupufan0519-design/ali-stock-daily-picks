@@ -17705,7 +17705,7 @@
       "concepts": [
         "节能环保",
         "氢能源",
-        "尾气治理"
+        "光刻机"
       ],
       "customer_summary": "公司已与多家下游企业建立了长期、稳定的合作关系，目前公司食品级液体二氧化碳产品已通过可口可乐和百事可乐的认证，被可口可乐和百事可乐等公司确认为在中国的策略供应商。",
       "financial_as_of": "2026-12-25",
@@ -17727,11 +17727,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002549&type=web",
         "stale": false
       },
-      "industry": "化学制品",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "环境治理",
       "market": 0,
-      "retry_after": "2026-12-25T03:31:13+00:00",
-      "updated_at": "2026-10-08T01:56:25+00:00"
+      "updated_at": "2026-12-25T03:31:16+00:00"
     },
     "002552": {
       "company_intro": "宝鼎科技股份有限公司(简称“宝鼎科技”)为一家主要从事有色金属采选和电子铜箔、覆铜板研发生产销售的国有控股企业。",
@@ -40191,8 +40189,12 @@
       "updated_at": "2026-09-29T16:22:36+00:00"
     },
     "300845": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "company_intro": "为各领域提供“仿真开发-场景构建-数据治理-智能交互”一体化解决方案。",
+      "concepts": [
+        "军工",
+        "铁路基建",
+        "国产软件"
+      ],
       "customer_summary": "",
       "financial_as_of": "2026-12-25",
       "financials": {
@@ -40213,10 +40215,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300845&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "计算机设备",
       "market": 0,
-      "retry_after": "2026-12-25T03:31:13+00:00"
+      "updated_at": "2026-12-25T03:31:16+00:00"
     },
     "300846": {
       "company_intro": "面向全球客户提供优质的云计算、大数据、人工智能等技术产品与服务，打造贴近客户业务场景的行业解决方案。",
@@ -69200,9 +69201,11 @@
       "updated_at": "2026-08-20T01:35:34+00:00"
     },
     "603235": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
-      "customer_summary": "",
+      "company_intro": "产品包括维生素B6、维生素B1、叶酸、维生素D3、生物素和抗坏血酸棕榈酸酯等。",
+      "concepts": [
+        "维生素"
+      ],
+      "customer_summary": "历经近二十年的发展，公司已成长为全球维生素市场的重要供应商之一，并于2022年7月12日在上交所主板成功首发上市(股票简称:天新药业;股票代码:603235)。",
       "financial_as_of": "2026-12-25",
       "financials": {
         "adjusted_profit_yoy_pct": -9.849478699268,
@@ -69222,10 +69225,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603235&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "化学制品",
       "market": 1,
-      "retry_after": "2026-12-25T03:31:13+00:00"
+      "updated_at": "2026-12-25T03:31:16+00:00"
     },
     "603236": {
       "company_intro": "为世界各地客户提供高效、专业的本地化服务。",
@@ -92363,5 +92365,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T03:16:01+00:00"
+  "updated_at": "2026-12-25T03:31:16+00:00"
 }
