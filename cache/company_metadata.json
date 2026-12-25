@@ -59386,6 +59386,37 @@
       "market": 1,
       "updated_at": "2026-10-09T01:30:51+00:00"
     },
+    "600638": {
+      "company_intro": "主要提供房地产开发相关产品与服务。",
+      "concepts": [
+        "期货概念",
+        "长江三角",
+        "央国企改革"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-25",
+      "financials": {
+        "adjusted_profit_yoy_pct": -133.43386865789,
+        "as_of": "2026-12-25",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-25T06:10:57+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 3100078433.69,
+        "operating_cash_to_parent_profit": 17.117201578176726,
+        "parent_profit": 181108951.69,
+        "parent_profit_yoy_pct": 32.330519325077,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -6.866673159941,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600638&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 1,
+      "updated_at": "2026-12-25T06:10:55+00:00"
+    },
     "600641": {
       "company_intro": "为半导体、新能源、生物医药等高科技产业提供核心材料支持。",
       "concepts": [
@@ -92363,5 +92394,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-25T05:16:01+00:00"
+  "updated_at": "2026-12-25T06:10:55+00:00"
 }
