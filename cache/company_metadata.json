@@ -21397,6 +21397,36 @@
       "market": 0,
       "updated_at": "2026-12-24T02:06:10+00:00"
     },
+    "002656": {
+      "company_intro": "集团主营业务聚焦三大领域:服饰箱包、护肤美妆、珠宝配饰。",
+      "concepts": [
+        "微盘股",
+        "电网概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-28",
+      "financials": {
+        "adjusted_profit_yoy_pct": 51.432717456516,
+        "as_of": "2026-12-28",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-28T06:56:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -70550462.71,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -21895349.56,
+        "parent_profit_yoy_pct": 36.716045120406,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 37.956604285681,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002656&type=web",
+        "stale": false
+      },
+      "industry": "服装家纺",
+      "market": 0,
+      "updated_at": "2026-12-28T06:55:51+00:00"
+    },
     "002658": {
       "company_intro": "北京雪迪龙科技股份有限公司，创立于2001年，2012年在深交所上市。",
       "concepts": [
@@ -99167,5 +99197,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T06:46:15+00:00"
+  "updated_at": "2026-12-28T06:55:51+00:00"
 }
