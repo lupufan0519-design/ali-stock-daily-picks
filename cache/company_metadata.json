@@ -12183,28 +12183,28 @@
         "移动支付"
       ],
       "customer_summary": "秉承“遵循标准、科技创新、持续改进，向全球客户提供优异的产品和完善的服务”的经营理念，凭借先进的管理体系、雄厚的开发能力、优异的产品质量和完善的服务，顺络已成为众多国内知名企业的电子元件供应商。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-28",
       "financials": {
-        "adjusted_profit_yoy_pct": -6.212139069787,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 6.284366143358,
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-19T17:12:34+00:00",
-        "notice_date": "2026-07-31",
-        "operating_cash_flow": 626396173.18,
-        "operating_cash_to_parent_profit": 1.4009955802284442,
-        "parent_profit": 447107886.72,
-        "parent_profit_yoy_pct": -7.979673020336,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 19.672439097788,
+        "fetched_at": "2026-12-28T03:11:00+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 1368247046.19,
+        "operating_cash_to_parent_profit": 1.7141848668259314,
+        "parent_profit": 798191066.01,
+        "parent_profit_yoy_pct": 3.785051614418,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 25.874456277861,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002138&type=web",
         "stale": false
       },
       "industry": "元件",
       "market": 0,
-      "updated_at": "2026-10-13T05:00:51+00:00"
+      "updated_at": "2026-12-28T03:10:56+00:00"
     },
     "002141": {
       "company_intro": "2014年，公司实际控制人和控股股东发生变更。",
@@ -87107,13 +87107,13 @@
         "小米概念"
       ],
       "customer_summary": "杰华特微电子股份有限公司成立于2013年，是一家快速成长的高性能模拟和数模混合半导体供应商。",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-28",
       "financials": {
         "adjusted_profit_yoy_pct": -48.516326958295,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-25T01:41:24+00:00",
+        "fetched_at": "2026-12-28T03:11:00+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -1306295319.44,
         "operating_cash_to_parent_profit": null,
@@ -91408,31 +91408,31 @@
       "concepts": [
         "央国企改革",
         "OLED",
-        "国产芯片"
+        "芯片概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-28",
       "financials": {
-        "adjusted_profit_yoy_pct": -130.556679634527,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": -81.366345581474,
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-15",
-        "operating_cash_flow": 7139950.38,
+        "fetched_at": "2026-12-28T03:11:00+00:00",
+        "notice_date": "2026-10-22",
+        "operating_cash_flow": 185926227.61,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -303449852.9,
-        "parent_profit_yoy_pct": -405.923543329195,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -3.458059483542,
+        "parent_profit": -154829097.94,
+        "parent_profit_yoy_pct": -183.899943428929,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -5.610905772712,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688352&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 1,
-      "updated_at": "2026-10-13T05:10:47+00:00"
+      "updated_at": "2026-12-28T03:10:56+00:00"
     },
     "688353": {
       "company_intro": "为公司市场竞争力和业绩增长提供强有力的保障，逐步实现未来持续、稳健、快速的发展。",
@@ -99081,5 +99081,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T02:35:55+00:00"
+  "updated_at": "2026-12-28T03:10:56+00:00"
 }
