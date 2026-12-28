@@ -34191,10 +34191,8 @@
         "stale": false
       },
       "industry": "光伏设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-28T03:31:21+00:00",
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "300346": {
       "company_intro": "二十多年来，公司一直紧跟国家发展战略，围绕前驱体材料(包含MO源)、电子特气和光刻胶三项核心电子材料进行奋斗。",
@@ -36627,11 +36625,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300480&type=web",
         "stale": false
       },
-      "industry": "专用设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "半导体",
       "market": 0,
-      "retry_after": "2026-12-28T04:01:27+00:00",
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "300481": {
       "company_intro": "为用户提供一流的产品和服务，为客户、股东、员工和利益相关者创造价值，为社会和谐做出贡献。",
@@ -60956,8 +60952,12 @@
       "updated_at": "2026-08-26T01:30:45+00:00"
     },
     "600382": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "company_intro": "广东明珠集团股份有限公司(以下简称“公司”、“本公司”或“广东明珠”)于1993年9月18日经广东省经济体制改革委员会“粤股审[1993。",
+      "concepts": [
+        "参股银行",
+        "小金属概念",
+        "PPP模式"
+      ],
       "customer_summary": "",
       "financial_as_of": "2026-12-28",
       "financials": {
@@ -60978,10 +60978,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600382&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "冶钢原料",
       "market": 1,
-      "retry_after": "2026-12-28T03:31:21+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "600383": {
       "company_intro": "公司已发展成为全国性的综合不动产开发与运营服务提供商，业务遍及国内外200余座城市。",
@@ -61226,10 +61225,8 @@
         "stale": false
       },
       "industry": "电力",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-28T03:51:00+00:00",
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "600397": {
       "company_intro": "煤炭业务主要产品有冶炼精煤、洗动力煤、混煤、筛混煤、洗末煤、块煤等，煤种主要包括主焦煤、1/3焦煤、无烟煤、贫瘦煤、烟煤等。",
@@ -65372,10 +65369,8 @@
         "stale": false
       },
       "industry": "化学原料",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-28T03:31:21+00:00",
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "600724": {
       "company_intro": "致力于成为管理科学、业绩卓越、具备核心竞争能力和持续发展动力的优秀上市公司。",
@@ -98395,10 +98390,8 @@
         "stale": false
       },
       "industry": "IT服务Ⅱ",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-28T03:31:21+00:00",
-      "updated_at": "2026-10-09T05:35:41+00:00"
+      "updated_at": "2026-12-28T05:01:37+00:00"
     },
     "688788": {
       "company_intro": "提供全栈式智能系统解决方案，获评“广东省专精特新企业”、“广东省智能无线通信工程技术研究中心”。",
@@ -99112,5 +99105,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T03:16:03+00:00"
+  "updated_at": "2026-12-28T05:01:37+00:00"
 }
