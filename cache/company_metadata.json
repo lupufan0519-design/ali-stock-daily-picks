@@ -69331,6 +69331,37 @@
       "market": 1,
       "updated_at": "2026-12-15T15:56:03+00:00"
     },
+    "601162": {
+      "company_intro": "天风证券始终致力于打造管理规范、业绩优良、服务辐射能力的新型券商。",
+      "concepts": [
+        "互联网金融",
+        "央国企改革",
+        "券商概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-28",
+      "financials": {
+        "adjusted_profit_yoy_pct": -91.169617929834,
+        "as_of": "2026-12-28",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-28T06:21:01+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -4143798221.79,
+        "operating_cash_to_parent_profit": -280.19973142765105,
+        "parent_profit": 14788730.17,
+        "parent_profit_yoy_pct": -90.342219568152,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -18.582975909302,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601162&type=web",
+        "stale": false
+      },
+      "industry": "证券Ⅱ",
+      "market": 1,
+      "updated_at": "2026-12-28T06:20:58+00:00"
+    },
     "601168": {
       "company_intro": "公司主要从事铜、铅、锌、铁、镍、钒、钼等基本有色金属、黑色金属的采选、冶炼、贸易等业务。",
       "concepts": [
@@ -99105,5 +99136,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T05:01:37+00:00"
+  "updated_at": "2026-12-28T06:20:58+00:00"
 }
