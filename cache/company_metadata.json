@@ -34600,28 +34600,28 @@
         "5G概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-28",
       "financials": {
-        "adjusted_profit_yoy_pct": 29.582588772224,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 37.934915785037,
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": 498965560.81,
-        "operating_cash_to_parent_profit": 0.6473143321649194,
-        "parent_profit": 770824213.24,
-        "parent_profit_yoy_pct": 28.183323265047,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 30.688243011782,
+        "fetched_at": "2026-12-28T03:16:07+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 868539726.7,
+        "operating_cash_to_parent_profit": 0.7042657596867624,
+        "parent_profit": 1233255649.24,
+        "parent_profit_yoy_pct": 26.66894937444,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 34.311904534098,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300373&type=web",
         "stale": false
       },
       "industry": "半导体",
       "market": 0,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-28T03:16:03+00:00"
     },
     "300374": {
       "company_intro": "公司是集设计咨询、产品研发、智能制造、智慧建造、投资开发、运营维管于一体的建筑工业化科创集团。",
@@ -50043,6 +50043,37 @@
       "industry": "IT服务Ⅱ",
       "market": 0,
       "updated_at": "2026-12-24T02:25:51+00:00"
+    },
+    "301181": {
+      "company_intro": "公司长期致力于汽车尼龙管路制造，为细分行业内具有较强技术优势和产品优势的专业汽车流体管路制造商。",
+      "concepts": [
+        "燃料电池概念",
+        "新能源车",
+        "汽车热管理"
+      ],
+      "customer_summary": "经过多年的技术积累和市场开拓，公司已发展成为少数可广泛配套于大众、奥迪等知名品牌供应商体系的内资尼龙管路及连接件制造企业之一，并与诸多优秀汽车零部件制造企业建立了良好的长期合作关系。",
+      "financial_as_of": "2026-12-28",
+      "financials": {
+        "adjusted_profit_yoy_pct": -32.613400506928,
+        "as_of": "2026-12-28",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-28T03:16:07+00:00",
+        "notice_date": "2026-10-26",
+        "operating_cash_flow": 49414142.17,
+        "operating_cash_to_parent_profit": 0.781479898877627,
+        "parent_profit": 63231494.81,
+        "parent_profit_yoy_pct": -30.092468698078,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -11.968079896303,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301181&type=web",
+        "stale": false
+      },
+      "industry": "汽车零部件",
+      "market": 0,
+      "updated_at": "2026-12-28T03:16:03+00:00"
     },
     "301182": {
       "company_intro": "河南凯旺电子科技股份有限公司是一家专注于精密线缆电子连接组件的研发、生产及销售的高新技术企业。",
@@ -99081,5 +99112,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T03:10:56+00:00"
+  "updated_at": "2026-12-28T03:16:03+00:00"
 }
