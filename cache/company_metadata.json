@@ -23719,6 +23719,37 @@
       "market": 0,
       "updated_at": "2026-10-08T01:56:25+00:00"
     },
+    "002813": {
+      "company_intro": "公司主要从事汽车智能化相关产品的开发、生产、销售及服务，涵盖了汽车智能座舱、智能辅助驾驶、智能联网等产品。",
+      "concepts": [
+        "深圳特区",
+        "卫星导航",
+        "阿里概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-28",
+      "financials": {
+        "adjusted_profit_yoy_pct": 54.939647623732,
+        "as_of": "2026-12-28",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-28T06:31:14+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -27314129.63,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -31898176.35,
+        "parent_profit_yoy_pct": 54.114991287456,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -5.349099294001,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002813&type=web",
+        "stale": false
+      },
+      "industry": "汽车零部件",
+      "market": 0,
+      "updated_at": "2026-12-28T06:31:10+00:00"
+    },
     "002815": {
       "company_intro": "为客户提供有竞争力的电路板和解决方案，持续为客户创造最大价值的使命，秉承成就客户、开放创新、诚信互助、自我批判的价值观。",
       "concepts": [
@@ -99136,5 +99167,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T06:20:58+00:00"
+  "updated_at": "2026-12-28T06:31:10+00:00"
 }
