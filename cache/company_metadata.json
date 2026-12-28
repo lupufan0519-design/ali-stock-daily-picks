@@ -36885,28 +36885,28 @@
         "职业教育"
       ],
       "customer_summary": "2008年，成立了北京山鼎和西安山鼎两家子公司，近距离服务于西北和华北客户。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-28",
       "financials": {
-        "adjusted_profit_yoy_pct": -57.98578495317,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -99.776989675659,
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
-        "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 197691178.94,
-        "operating_cash_to_parent_profit": 6.073978504993896,
-        "parent_profit": 32547230.58,
-        "parent_profit_yoy_pct": -84.713112897504,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -10.491751179637,
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-28T06:46:19+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 377343870.4,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -115995817.03,
+        "parent_profit_yoy_pct": -146.562130851786,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -11.905557025284,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300492&type=web",
         "stale": false
       },
       "industry": "教育",
       "market": 0,
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-28T06:46:15+00:00"
     },
     "300493": {
       "company_intro": "为客户提供更为专业高效的服务。",
@@ -99167,5 +99167,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T06:31:10+00:00"
+  "updated_at": "2026-12-28T06:46:15+00:00"
 }
