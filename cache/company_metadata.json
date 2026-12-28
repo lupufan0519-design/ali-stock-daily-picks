@@ -26094,13 +26094,13 @@
         "云计算"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-28",
       "financials": {
         "adjusted_profit_yoy_pct": -110.76817863388,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-24T02:41:02+00:00",
+        "fetched_at": "2026-12-28T06:15:50+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -209369204.07,
         "operating_cash_to_parent_profit": -6.951026863179577,
