@@ -68047,13 +68047,13 @@
         "标准普尔"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-28",
       "financials": {
         "adjusted_profit_yoy_pct": -5245.4703640064,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-25T01:46:14+00:00",
+        "fetched_at": "2026-12-28T02:36:09+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -606881743.28,
         "operating_cash_to_parent_profit": null,
@@ -70045,31 +70045,31 @@
       "concepts": [
         "军工",
         "央国企改革",
-        "军民融合"
+        "新能源车"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-28",
       "financials": {
-        "adjusted_profit_yoy_pct": -178.893376985861,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -317.448474349277,
+        "as_of": "2026-12-28",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-21",
-        "operating_cash_flow": 27137705.66,
+        "fetched_at": "2026-12-28T02:36:09+00:00",
+        "notice_date": "2026-10-21",
+        "operating_cash_flow": -156754530.83,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -96449960.71,
-        "parent_profit_yoy_pct": -251.995961248154,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -32.886976797382,
+        "parent_profit": -118365813.2,
+        "parent_profit_yoy_pct": -566.211779012065,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -16.982744579517,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601606&type=web",
         "stale": false
       },
       "industry": "地面兵装Ⅱ",
       "market": 1,
-      "updated_at": "2026-10-08T02:05:44+00:00"
+      "updated_at": "2026-12-28T02:35:55+00:00"
     },
     "601609": {
       "company_intro": "专注铜产品及先进材料制造。",
@@ -90159,6 +90159,37 @@
       "market": 1,
       "updated_at": "2026-08-25T01:35:37+00:00"
     },
+    "688298": {
+      "company_intro": "目前主营产品POCT即时诊断试剂。",
+      "concepts": [
+        "医疗器械概念",
+        "基因测序",
+        "农药兽药"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-28",
+      "financials": {
+        "adjusted_profit_yoy_pct": -35.780466284935,
+        "as_of": "2026-12-28",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-28T02:36:09+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -85479528.83,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -297299261.66,
+        "parent_profit_yoy_pct": -39.818599135064,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 6.805041700959,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688298&type=web",
+        "stale": false
+      },
+      "industry": "医疗器械",
+      "market": 1,
+      "updated_at": "2026-12-28T02:35:55+00:00"
+    },
     "688299": {
       "company_intro": "公司先后在宁波、合肥建立产业基地。",
       "concepts": [
@@ -99050,5 +99081,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-28T02:31:31+00:00"
+  "updated_at": "2026-12-28T02:35:55+00:00"
 }
