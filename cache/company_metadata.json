@@ -1602,35 +1602,35 @@
       "updated_at": "2026-12-28T01:35:52+00:00"
     },
     "000430": {
-      "company_intro": "主要提供旅游及景区相关产品与服务。",
+      "company_intro": "致力于国际旅游精品线路营建和民族文化神韵展现，以期吸引更广大的中外游客。",
       "concepts": [
-        "旅游酒店",
-        "参股期货",
-        "央国企改革"
+        "期货概念",
+        "央国企改革",
+        "旅游概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": 40.728854245388,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 76.950034123603,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-18",
-        "operating_cash_flow": 4417851.85,
-        "operating_cash_to_parent_profit": 0.014326969350446141,
-        "parent_profit": 308359133.18,
-        "parent_profit_yoy_pct": 1026.80077668696,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 9.336168862115,
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-23",
+        "operating_cash_flow": 96724636.26,
+        "operating_cash_to_parent_profit": 0.29550559133401266,
+        "parent_profit": 327319140.81,
+        "parent_profit_yoy_pct": 1561.4749530147,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 27.338638065713,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000430&type=web",
         "stale": false
       },
       "industry": "旅游及景区",
       "market": 0,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "000503": {
       "company_intro": "致力于打造\"三医\"领域领先的平台型可信数据运营企业，践行\"让人人享有公平公正的健康保障服务\"的企业使命。",
@@ -1795,13 +1795,13 @@
         "小金属概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -52.093781617831,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 44677106.76,
         "operating_cash_to_parent_profit": null,
@@ -2542,33 +2542,33 @@
     "000558": {
       "company_intro": "致力于打造一个由若干企业集群组成的融合发展的体育产业生态圈。",
       "concepts": [
-        "旅游酒店",
         "创投",
-        "西部大开发"
+        "西部大开发",
+        "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -435.053222753079,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": -70.782697013598,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": -61795330.1,
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -139795219.96,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -21066025.28,
-        "parent_profit_yoy_pct": -383.25951379102,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -31.107907367179,
+        "parent_profit": -28898009.6,
+        "parent_profit_yoy_pct": -56.647019844018,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.312979390706,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000558&type=web",
         "stale": false
       },
       "industry": "旅游及景区",
       "market": 0,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "000559": {
       "company_intro": "专门致力于汽车零部件的研发及制造，并为汽车零部件模块化提供系统化、协同化的解决方案。",
@@ -2671,13 +2671,13 @@
         "生物疫苗"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -43.544274849541,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -32444373.21,
         "operating_cash_to_parent_profit": null,
@@ -3860,9 +3860,28 @@
         "新能源车"
       ],
       "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 5.704051562438,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 40087832.05,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -26173972.22,
+        "parent_profit_yoy_pct": 2.545697229855,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -4.217945967348,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000678&type=web",
+        "stale": false
+      },
       "industry": "汽车零部件",
       "market": 0,
-      "updated_at": "2026-08-25T01:35:37+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "000680": {
       "company_intro": "主要提供工程机械相关产品与服务。",
@@ -5520,13 +5539,13 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 163.448842711764,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 14130533722.66,
         "operating_cash_to_parent_profit": 1.2169322002622271,
@@ -6637,13 +6656,13 @@
         "一带一路"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 152.262926132031,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:06:24+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 2167020601.18,
         "operating_cash_to_parent_profit": 4.296863846394554,
@@ -7292,6 +7311,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "000952": {
+      "company_intro": "广济药业主要生产维生素B2、B6、B12、异VC钠、乳酸及乳酸盐系列产品、葡萄糖酸系列产品、淀粉系列产品以及医药制剂产品。",
+      "concepts": [
+        "央国企改革",
+        "维生素",
+        "流感"
+      ],
+      "customer_summary": "广济药业主要生产维生素B2、B6、B12、异VC钠、乳酸及乳酸盐系列产品、葡萄糖酸系列产品、淀粉系列产品以及医药制剂产品，是全球主要的维生素B2产品供应商，高新技术企业，湖北省支柱产业细分领域。",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 14.168313599114,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 113508045.45,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -59905882.98,
+        "parent_profit_yoy_pct": 38.43090414258,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.439994546148,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000952&type=web",
+        "stale": false
+      },
+      "industry": "化学制药",
+      "market": 0,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "000953": {
       "company_intro": "主要提供化学制药相关产品与服务。",
       "concepts": [
@@ -7331,13 +7381,13 @@
         "医疗器械概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -145.998396497829,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 11042920.76,
         "operating_cash_to_parent_profit": null,
@@ -8102,13 +8152,13 @@
         "贬值受益"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -37.543202437243,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 148984095.3,
         "operating_cash_to_parent_profit": 1.0502139810428266,
@@ -10525,13 +10575,13 @@
         "贬值受益"
       ],
       "customer_summary": "华孚时尚股份有限公司是中国A股首家色纺行业上市公司，全球色纺产业领导品牌、新型纱线供应商和制造商，把握产业互联网与柔性供应链发展的新机遇，致力于成为全球纺织服装产业的时尚运营商。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 123.67461049435,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 1459546574.35,
         "operating_cash_to_parent_profit": 7.054725992898603,
@@ -10587,13 +10637,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -54.477028247841,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -281885817.22,
         "operating_cash_to_parent_profit": -3.347256968247992,
@@ -10835,13 +10885,13 @@
         "旅游概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -41.40810298595,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 154627.42,
         "operating_cash_to_parent_profit": null,
@@ -12291,13 +12341,13 @@
         "移动支付"
       ],
       "customer_summary": "秉承“遵循标准、科技创新、持续改进，向全球客户提供优异的产品和完善的服务”的经营理念，凭借先进的管理体系、雄厚的开发能力、优异的产品质量和完善的服务，顺络已成为众多国内知名企业的电子元件供应商。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 6.284366143358,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T03:11:00+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1368247046.19,
         "operating_cash_to_parent_profit": 1.7141848668259314,
@@ -13589,13 +13639,13 @@
         "水利建设"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -491.458518401236,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 26517044.9,
         "operating_cash_to_parent_profit": null,
@@ -15669,13 +15719,13 @@
         "大数据"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 116.248885605417,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:32:09+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": -288143981.8,
         "operating_cash_to_parent_profit": -15.814717277904196,
@@ -16258,13 +16308,13 @@
         "影视概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -13.381397872731,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -13773667.29,
         "operating_cash_to_parent_profit": null,
@@ -16909,13 +16959,13 @@
         "区块链"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -93.87546417722,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-24T02:52:29+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 299763744.86,
         "operating_cash_to_parent_profit": null,
@@ -17281,13 +17331,13 @@
         "智能家居"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 29.288429842012,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:56:06+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 100453089.7,
         "operating_cash_to_parent_profit": 2.7360458683695374,
@@ -20647,32 +20697,32 @@
       "company_intro": "上海姚记科技股份有限公司前身为上海姚记扑克股份有限公司，公司创建于1994年。",
       "concepts": [
         "创投",
-        "网络游戏",
+        "游戏概念",
         "免疫治疗"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -12.203518155514,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": -19.068806537519,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-13T17:24:45+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 133033903.33,
-        "operating_cash_to_parent_profit": 0.6155162022349006,
-        "parent_profit": 216133877.3,
-        "parent_profit_yoy_pct": -15.512283360085,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -8.070018987135,
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 259319491.46,
+        "operating_cash_to_parent_profit": 0.8591973921668601,
+        "parent_profit": 301815966.65,
+        "parent_profit_yoy_pct": -22.642550664533,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.757242926701,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002605&type=web",
         "stale": false
       },
       "industry": "游戏Ⅱ",
       "market": 0,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "002606": {
       "company_intro": "为客户提供优质、稳定的产品与服务，深受国家电网、南方电网等海内外电网客户的青睐。",
@@ -21484,13 +21534,13 @@
         "雄安新区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 56.398299804141,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -14449060.99,
         "operating_cash_to_parent_profit": null,
@@ -21577,13 +21627,13 @@
         "智能家居"
       ],
       "customer_summary": "公司驻极体传感器中高端市场出货量全球第一，车载麦克风及组件出货量全球第一，声学传感器出货量位居全球前列，是国内外众多知名企业的长期战略合作伙伴。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -83.660910546456,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-20",
         "operating_cash_flow": 605547.61,
         "operating_cash_to_parent_profit": 0.0594270013062814,
@@ -22014,13 +22064,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 9.701894777636,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": -104715793.11,
         "operating_cash_to_parent_profit": null,
@@ -22282,6 +22332,37 @@
       "industry": "电网设备",
       "market": 0,
       "updated_at": "2026-12-28T01:35:52+00:00"
+    },
+    "002695": {
+      "company_intro": "公司在全国分布有8大现代化的食品生产加工基地，开发出6大系列，100多个产品。",
+      "concepts": [
+        "冷链物流",
+        "地摊经济",
+        "拼多多概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 2.962003775522,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 233970606.96,
+        "operating_cash_to_parent_profit": 2.265874820974261,
+        "parent_profit": 103258399.27,
+        "parent_profit_yoy_pct": 2.207947350686,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 18.363177226154,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002695&type=web",
+        "stale": false
+      },
+      "industry": "休闲食品",
+      "market": 0,
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "002698": {
       "company_intro": "并围绕系列产品提供智能工厂整体解决方案的高新技术企业。",
@@ -23375,13 +23456,13 @@
         "PPP模式"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -10.268881727367,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 52544436.86,
         "operating_cash_to_parent_profit": null,
@@ -25138,13 +25219,13 @@
         "天然气"
       ],
       "customer_summary": "无锡智能自控工程股份有限公司成立于2001年，位于无锡国家高新技术开发区，是工业过程控制领域从事全系列智能控制阀研发、制造、销售、服务于一体的专业企业，并于2017年在深交所挂牌上市(智能自控。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 16.64670337426,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -44838072.65,
         "operating_cash_to_parent_profit": -2.494222963871212,
@@ -26389,13 +26470,13 @@
         "虚拟现实"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -15.712910582009,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-25T01:41:24+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 635047961.24,
         "operating_cash_to_parent_profit": 1.8145751827433916,
@@ -26642,16 +26723,20 @@
       "updated_at": "2026-10-20T01:35:39+00:00"
     },
     "002963": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "company_intro": "豪尔赛科技集团股份有限公司(股票代码:002963)创立于2000年。",
+      "concepts": [
+        "智慧城市",
+        "芯片概念",
+        "换电概念"
+      ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 4.215328299886,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -3813437.94,
         "operating_cash_to_parent_profit": null,
@@ -26664,10 +26749,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002963&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "装修装饰Ⅱ",
       "market": 0,
-      "retry_after": "2026-12-28T03:31:21+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "002965": {
       "company_intro": "主营业务涵盖汽车、新能源，储能光伏、通信等领域。",
@@ -26871,13 +26955,13 @@
         "阿里概念"
       ],
       "customer_summary": "公司业务涵盖消费电子、大数据云服务、新能源汽车、半导体、被动元器件等众多行业领域，主要客户以世界500强企业为主，包括META、微软、思科、谷歌、亚马逊、高通等全球著名高科技公司，以及比亚迪、。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 475.393525957143,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:21:12+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 135781938.88,
         "operating_cash_to_parent_profit": 0.3891198762967279,
@@ -28445,13 +28529,13 @@
         "中药概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 17.640438002985,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:32:09+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 1741541.04,
         "operating_cash_to_parent_profit": null,
@@ -28510,6 +28594,37 @@
       "industry": "生物制品",
       "market": 0,
       "updated_at": "2026-09-01T01:40:41+00:00"
+    },
+    "300013": {
+      "company_intro": "为客户提供更加智能、高效的物流服务。",
+      "concepts": [
+        "物联网",
+        "长江三角",
+        "卫星导航"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 105.891290074982,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -137594192.37,
+        "operating_cash_to_parent_profit": -3.7077040223094833,
+        "parent_profit": 37110349.57,
+        "parent_profit_yoy_pct": 833.357029441527,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 303.24492525852,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300013&type=web",
+        "stale": false
+      },
+      "industry": "物流",
+      "market": 0,
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "300015": {
       "company_intro": "主要提供医疗服务相关产品与服务。",
@@ -28767,13 +28882,13 @@
         "病毒防治"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -60.480061205264,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 73688869.34,
         "operating_cash_to_parent_profit": 3.905676346028303,
@@ -33312,13 +33427,13 @@
         "虚拟现实"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -54.46100954926,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 68545981.65,
         "operating_cash_to_parent_profit": null,
@@ -34992,13 +35107,13 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -292.206454331984,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -126365446.95,
         "operating_cash_to_parent_profit": null,
@@ -38401,13 +38516,13 @@
         "中药概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -99.739997344248,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:46:36+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 18182489.37,
         "operating_cash_to_parent_profit": 6.111902415303899,
@@ -39023,13 +39138,13 @@
         "国产软件"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -647.296096047386,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-23T01:41:19+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -20140231.67,
         "operating_cash_to_parent_profit": null,
@@ -39798,13 +39913,13 @@
         "降解塑料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -106.561097544332,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-25T01:32:26+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -26164320.42,
         "operating_cash_to_parent_profit": null,
@@ -40759,28 +40874,28 @@
         "LED概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": 212.082274359321,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 4.964351762162,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
-        "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:47:54+00:00",
-        "notice_date": "2026-08-08",
-        "operating_cash_flow": -36565514.91,
-        "operating_cash_to_parent_profit": -2.110609724692377,
-        "parent_profit": 17324621.64,
-        "parent_profit_yoy_pct": 53.200056560309,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 33.721219814235,
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -39046.84,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -3089871.62,
+        "parent_profit_yoy_pct": -241.321734651382,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 50.658642851631,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300647&type=web",
         "stale": false
       },
       "industry": "消费电子",
       "market": 0,
-      "updated_at": "2026-10-20T01:46:40+00:00"
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "300648": {
       "company_intro": "星云股份可为客户提供多元化的产品线。",
@@ -43025,13 +43140,13 @@
         "虚拟现实"
       ],
       "customer_summary": "经过多年的传承积累与创新发展，公司建立起业界领先的研发体系、制造体系和营销运营体系，自主掌握了达到国内领先、国际先进水平的主要核心技术，创造出滑行类、飞行塔类、观览车类等13大类大型游乐设施产。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -60.740217153841,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 67146467.16,
         "operating_cash_to_parent_profit": 1.8319286413991434,
@@ -45092,13 +45207,13 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 348.99056740786,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 1412991037.51,
         "operating_cash_to_parent_profit": 0.46140676342584963,
@@ -45495,13 +45610,13 @@
         "一带一路"
       ],
       "customer_summary": "公司业务网络覆盖中国主要制造业集群，并拓展至东南亚、欧洲、北美等海外市场，服务客户包括消费电子、新能源汽车、半导体、高端装备等领域的全球知名企业。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -29.590242962032,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:21:12+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": 297941411.24,
         "operating_cash_to_parent_profit": 5.177961013199064,
@@ -46101,13 +46216,13 @@
         "无人机"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 276.596110304582,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-17",
         "operating_cash_flow": -26341767.96,
         "operating_cash_to_parent_profit": -0.10786683691757297,
@@ -52169,13 +52284,13 @@
         "商业航天"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 106.520309946555,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -24728001.48,
         "operating_cash_to_parent_profit": -8.131141025971452,
@@ -54095,13 +54210,13 @@
         "近期解禁"
       ],
       "customer_summary": "公司已通过ISO22000:2018食品安全管理体系、ISO9001:2015质量管理体系、ISO14001:2015环境管理体系、ISO45001职业健康安全管理体系、FSC-COC认证以及。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -450.239032413387,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 59575970.42,
         "operating_cash_to_parent_profit": null,
@@ -55162,13 +55277,13 @@
         "粤港自贸"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 12.230249365005,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 127740244.7,
         "operating_cash_to_parent_profit": 1.0082279583330829,
@@ -56441,13 +56556,13 @@
         "先进封装"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": null,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:46:36+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -99656928.9,
         "operating_cash_to_parent_profit": -4.800147126008805,
@@ -56627,13 +56742,13 @@
         "风能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -11.194842586656,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 16335987.47,
         "operating_cash_to_parent_profit": 0.3298811399700312,
@@ -58408,13 +58523,13 @@
         "沪企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -152.909355669492,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:32:09+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 127698488.5,
         "operating_cash_to_parent_profit": null,
@@ -64502,6 +64617,36 @@
       "market": 1,
       "updated_at": "2026-09-30T01:36:06+00:00"
     },
+    "600561": {
+      "company_intro": "主要从事道路客运、客运站点建设及维护运营、物流、汽车租赁和物业管理等业务。",
+      "concepts": [
+        "央国企改革",
+        "微盘股"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 13.690290168971,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 210101363.94,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -8171210.19,
+        "parent_profit_yoy_pct": 47.119710547925,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -15.261992236285,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600561&type=web",
+        "stale": false
+      },
+      "industry": "铁路公路",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "600563": {
       "company_intro": "一直专注于薄膜电容器的研发和制造，在技术、质量、管理等方面全方位打造并形成了自己的核心竞争力。",
       "concepts": [
@@ -64726,13 +64871,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 99.174377105335,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:21:12+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": 4299927196.79,
         "operating_cash_to_parent_profit": 2.6586477977466325,
@@ -65036,13 +65181,13 @@
         "5G概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 282.461233178846,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:06:24+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 1165825098.26,
         "operating_cash_to_parent_profit": 0.980281953272001,
@@ -65594,13 +65739,13 @@
         "新材料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -523.997471450989,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -1170424586.37,
         "operating_cash_to_parent_profit": -597.9474527776908,
@@ -66895,13 +67040,13 @@
         "连续亏损"
       ],
       "customer_summary": "秉承华远集团“来源于社会，服务于社会”的宗旨，公司始终将产品品质与企业责任视为发展的根基，始终将国有资产的保值增值、股东权益最大化视为己任。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 30.201339002101,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:16:49+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 10550621.76,
         "operating_cash_to_parent_profit": null,
@@ -67644,13 +67789,13 @@
         "央国企改革"
       ],
       "customer_summary": "福建水泥股份有限公司(简称:福建水泥，股票代码:600802)是福建能化集团旗下建材业务板块核心企业，为福建省工业龙头企业(第四批名单)，现为福建省水泥生产企业与供应商，拥有7个水泥熟料生产基。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -570.097716309525,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -28865158.12,
         "operating_cash_to_parent_profit": null,
@@ -71445,6 +71590,37 @@
       "market": 1,
       "updated_at": "2026-12-24T02:06:10+00:00"
     },
+    "601595": {
+      "company_intro": "其主营业务涵盖电影发行及放映、版权运营销售、院线和影院经营、线上票务与会员服务等。",
+      "concepts": [
+        "央国企改革",
+        "影视概念",
+        "AI语料"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -107.939452603899,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -163065879.5,
+        "operating_cash_to_parent_profit": -8.807725207874928,
+        "parent_profit": 18513960.83,
+        "parent_profit_yoy_pct": -86.721131430059,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -30.961561495757,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601595&type=web",
+        "stale": false
+      },
+      "industry": "影视院线",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "601599": {
       "company_intro": "公司专注于SINFONIA、ARMONIA、REGAL精纺纱、半精纺纱、粗纺纱、花式纱等各类针织纱线、高档精纺呢绒面料以及LANIFIC。",
       "concepts": [
@@ -73158,6 +73334,37 @@
       "market": 1,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "603023": {
+      "company_intro": "致力于打造一流的中国汽车电子企业。",
+      "concepts": [
+        "央国企改革",
+        "智能驾驶",
+        "车联网(车路云)"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -11796.4680589445,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -37425450.51,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -27153895.59,
+        "parent_profit_yoy_pct": -3947.08207747311,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 14.354157057612,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603023&type=web",
+        "stale": false
+      },
+      "industry": "汽车零部件",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "603025": {
       "company_intro": "大豪科技还将主营业务拓展至金融服务领域，为缝制针织行业客户量身定制融资租赁解决方案。",
       "concepts": [
@@ -73568,13 +73775,13 @@
         "黄金概念"
       ],
       "customer_summary": "公司主营低压电器“心脏部件”电接触材料，包括触头材料、复层触头、触头组件三大系列产品，主要客户有德国西门子、瑞士ABB、法国施耐德，日本富士、三菱、欧姆龙，美国GE、ASCO，国内正泰、宏发等。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 661.85058187158,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -348641612.09,
         "operating_cash_to_parent_profit": -1.1172007603083334,
@@ -74607,6 +74814,37 @@
       "market": 1,
       "updated_at": "2026-12-24T02:06:10+00:00"
     },
+    "603116": {
+      "company_intro": "浙江红蜻蜓鞋业股份有限公司创始于1995年，是一家多品牌、多品类的时尚鞋履品牌运营商。",
+      "concepts": [
+        "参股券商",
+        "电商概念",
+        "新零售"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 81.04185834755,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -10854202.15,
+        "operating_cash_to_parent_profit": -9.585229270766883,
+        "parent_profit": 1132388.37,
+        "parent_profit_yoy_pct": 102.175721173121,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -1.893467857348,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603116&type=web",
+        "stale": false
+      },
+      "industry": "服装家纺",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "603118": {
       "company_intro": "目前公司主营通信产品制造和先进移动通信设备及应用产品等研发制造和销售。",
       "concepts": [
@@ -75166,13 +75404,13 @@
         "2026中报首亏"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -101.814553671839,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 229126225.41,
         "operating_cash_to_parent_profit": null,
@@ -75570,6 +75808,37 @@
       "industry": "电子元件",
       "market": 1,
       "updated_at": "2026-12-24T02:06:10+00:00"
+    },
+    "603177": {
+      "company_intro": "致力于提供环保全产业链和新能源钠电应用整体解决方案，业务范围涵盖烟气治理、固危废治理、新能源等领域。",
+      "concepts": [
+        "节能环保",
+        "尾气治理",
+        "碳交易"
+      ],
+      "customer_summary": "浙江德创环保科技股份有限公司(股票简称“德创环保”，股票代码为603177)成立于2005年，是国内知名的大型环保综合企业和能源服务供应商，致力于提供环保全产业链和新能源钠电应用整体解决方案。",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -974.572049787727,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 57407846.09,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -42206879.62,
+        "parent_profit_yoy_pct": -421.988194667814,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.896193516399,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603177&type=web",
+        "stale": false
+      },
+      "industry": "环境治理",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
     },
     "603178": {
       "company_intro": "宁波圣龙汽车动力系统股份有限公司(603178)是国际知名的汽车动力系统解决方案提供商。",
@@ -77436,13 +77705,13 @@
         "光通信模块"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -88.078938394842,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:21:12+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 355225501.31,
         "operating_cash_to_parent_profit": 9.145283120675828,
@@ -78292,13 +78561,13 @@
         "胎压监测"
       ],
       "customer_summary": "企业加快围绕轿车“高强度、轻量化”实施“新能源、新工艺、新材料”项目研究，形成自主核心技术，达到与轿车整车厂同步开发、设计和模块化供货能力;全面实施“智能制造”，总部、分部建立机器人自动冲压生。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -137.565956169084,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -643976674.42,
         "operating_cash_to_parent_profit": null,
@@ -79410,13 +79679,13 @@
         "芯片概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -67.266086631983,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:32:09+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -43394215.79,
         "operating_cash_to_parent_profit": null,
@@ -80263,6 +80532,37 @@
       "market": 1,
       "updated_at": "2026-10-20T01:30:50+00:00"
     },
+    "603616": {
+      "company_intro": "公司主营业务为生产制造预应力钢筒混凝土管(PCCP)、压力钢管及压力钢岔管、排水管、商品混凝土、混凝土箱涵。",
+      "concepts": [
+        "节能环保",
+        "水利建设",
+        "雄安新区"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -622.332809291242,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -29398760.89,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -38871442.37,
+        "parent_profit_yoy_pct": -498.224588774838,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -52.617157325776,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603616&type=web",
+        "stale": false
+      },
+      "industry": "水泥",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "603617": {
       "company_intro": "致力于成为国际领先的水泵专业制造商，成长为具有社会价值的中国水泵民族品牌。",
       "concepts": [
@@ -80806,13 +81106,13 @@
         "充电桩"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -347.842839363579,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -100878851.01,
         "operating_cash_to_parent_profit": null,
@@ -81817,13 +82117,13 @@
         "5G概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -160.466039945646,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:06:24+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 33775042.65,
         "operating_cash_to_parent_profit": null,
@@ -83109,6 +83409,37 @@
       "market": 1,
       "updated_at": "2026-12-28T01:41:17+00:00"
     },
+    "603920": {
+      "company_intro": "世运电路有决心、有能力为客户提供最优质的产品和服务。",
+      "concepts": [
+        "特斯拉概念",
+        "央国企改革",
+        "脑机接口"
+      ],
+      "customer_summary": "公司主要客户有特斯拉、松下、三菱、博世西门子、戴森、丰田、大众等国际知名企业。",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -47.2346113947,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "notice_date": "2026-10-21",
+        "operating_cash_flow": 493335119.78,
+        "operating_cash_to_parent_profit": 1.5408231537715393,
+        "parent_profit": 320176341.18,
+        "parent_profit_yoy_pct": -48.78440341412,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 23.559544424916,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603920&type=web",
+        "stale": false
+      },
+      "industry": "元件",
+      "market": 1,
+      "updated_at": "2026-12-29T02:01:22+00:00"
+    },
     "603926": {
       "company_intro": "公司主营三大板块:1、汽车传动系统制造板块;2、新能源汽车高精密零部件制造板块;3、汽车智慧服务板块。",
       "concepts": [
@@ -83735,13 +84066,13 @@
         "华为概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 47.575790516241,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 116752308.54,
         "operating_cash_to_parent_profit": 0.37548722120530426,
@@ -86567,13 +86898,13 @@
         "培育钻石"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 62.477717172279,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 123992045.9,
         "operating_cash_to_parent_profit": 1.1363220098808458,
@@ -88437,13 +88768,13 @@
         "中芯概念"
       ],
       "customer_summary": "华海清科依靠国际化的经营理念和人才团队、先进的工艺试验条件，致力于为半导体领域的企业提供先进的设备及工艺的集成解决方案，遵循“科技服务社会”的公司宗旨，持续以优良的品质和卓越的服务赢得国内外用。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 22.386593577022,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:51:51+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -87695294.81,
         "operating_cash_to_parent_profit": -0.08750979500755537,
@@ -93309,13 +93640,13 @@
         "PCB"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 62.332121667454,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -61035581.51,
         "operating_cash_to_parent_profit": null,
@@ -94235,13 +94566,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 844.036372342654,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:21:12+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 193206321.95,
         "operating_cash_to_parent_profit": 0.8285351461535022,
@@ -97562,13 +97893,13 @@
         "并购重组概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -42.517694839558,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 254127939.81,
         "operating_cash_to_parent_profit": 1.7419895865255695,
@@ -100488,13 +100819,13 @@
         "AI芯片"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 166.029655571758,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:02:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -1338096067.38,
         "operating_cash_to_parent_profit": -2.0941237578528438,
@@ -100884,5 +101215,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T01:46:17+00:00"
+  "updated_at": "2026-12-29T02:01:22+00:00"
 }
