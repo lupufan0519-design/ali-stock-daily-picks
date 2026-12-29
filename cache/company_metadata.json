@@ -2052,13 +2052,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -6.442321630465,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T06:21:13+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 287969135.76,
         "operating_cash_to_parent_profit": 2.5922294179404375,
@@ -27343,6 +27343,33 @@
       "industry": "自动化设备",
       "market": 0,
       "updated_at": "2026-12-24T02:06:10+00:00"
+    },
+    "002959": {
+      "company_intro": "16年来，凭借个性化的产品设计、丰富的产品线、成熟的营销模式及深受认同的品牌价值与理念。",
+      "concepts": [],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -40.383615798151,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T06:21:13+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 351195683.64,
+        "operating_cash_to_parent_profit": 2.3271507655176285,
+        "parent_profit": 150912303.94,
+        "parent_profit_yoy_pct": -38.631792015606,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.224613633776,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002959&type=web",
+        "stale": false
+      },
+      "industry": "小家电",
+      "market": 0,
+      "updated_at": "2026-12-29T06:21:00+00:00"
     },
     "002961": {
       "company_intro": "公司通过多家全资子公司构建综合金融服务体系:瑞达新控专注风险管理业务;瑞达国际金融股份有限公司提供境外经纪、风险管理、交易通道及资产管理。",
@@ -67290,13 +67317,13 @@
         "化债(AMC)概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 52.798662660972,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-29T06:21:13+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 1122820469.37,
         "operating_cash_to_parent_profit": null,
@@ -71168,13 +71195,13 @@
         "标准普尔"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -5245.4703640064,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:36:09+00:00",
+        "fetched_at": "2026-12-29T06:21:13+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -606881743.28,
         "operating_cash_to_parent_profit": null,
@@ -74565,6 +74592,37 @@
       "industry": "电力",
       "market": 1,
       "updated_at": "2026-12-28T01:35:52+00:00"
+    },
+    "601996": {
+      "company_intro": "广西丰林木业集团股份有限公司(简称丰林或丰林集团)(SH601996)。",
+      "concepts": [
+        "西部大开发",
+        "土地流转",
+        "农业种植"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -29.730196679608,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T06:21:13+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": -53848358.91,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -136632169.51,
+        "parent_profit_yoy_pct": -130.216487429338,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -3.852023651792,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601996&type=web",
+        "stale": false
+      },
+      "industry": "家居用品",
+      "market": 1,
+      "updated_at": "2026-12-29T06:21:00+00:00"
     },
     "601999": {
       "company_intro": "公司主营业务涵盖图书、期刊、电子出版物、音像制品、其他印刷品等文化传媒产品的编辑、出版、发行和市场运作。",
@@ -103264,5 +103322,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T06:16:02+00:00"
+  "updated_at": "2026-12-29T06:21:00+00:00"
 }
