@@ -5062,13 +5062,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -3.144162434116,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T05:46:13+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 75662440.01,
         "operating_cash_to_parent_profit": null,
@@ -64292,6 +64292,33 @@
       "market": 1,
       "updated_at": "2026-10-13T05:20:46+00:00"
     },
+    "600467": {
+      "company_intro": "目前公司形成了以海参增养殖与精深加工为主营业务。",
+      "concepts": [],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -7.425059197895,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T05:46:13+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": 37205474.65,
+        "operating_cash_to_parent_profit": 1.1467184482009352,
+        "parent_profit": 32445169.7,
+        "parent_profit_yoy_pct": 20.025659661219,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 4.006507225958,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600467&type=web",
+        "stale": false
+      },
+      "industry": "海洋渔业",
+      "market": 1,
+      "updated_at": "2026-12-29T05:46:00+00:00"
+    },
     "600468": {
       "company_intro": "百利电气将持续致力于以科技创新为先导，质量稳定为基石，人才建设为保障。",
       "concepts": [
@@ -103146,5 +103173,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:25:51+00:00"
+  "updated_at": "2026-12-29T05:46:00+00:00"
 }
