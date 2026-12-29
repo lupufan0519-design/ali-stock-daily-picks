@@ -4659,13 +4659,13 @@
         "光纤概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -353.921592503244,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:56:06+00:00",
+        "fetched_at": "2026-12-29T06:31:12+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 39448192.53,
         "operating_cash_to_parent_profit": null,
@@ -64065,13 +64065,13 @@
         "中药概念"
       ],
       "customer_summary": "国药现代全面服务于“健康中国”国家战略，以实现创新驱动、可持续发展、做强做优做大国有资本为发展目标，以高质量打造“化学制药为主体、生物制药和大健康为两翼”的战略格局为重点任务，秉持国药集团“护。",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -62.633818271812,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-25T01:36:21+00:00",
+        "fetched_at": "2026-12-29T06:31:12+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 67277127.62,
         "operating_cash_to_parent_profit": 0.2163382853690105,
