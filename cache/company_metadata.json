@@ -9559,13 +9559,13 @@
         "中俄贸易概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -34.185466331838,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-25T01:32:26+00:00",
+        "fetched_at": "2026-12-29T05:11:03+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -29981463.05,
         "operating_cash_to_parent_profit": -0.754634429524722,
@@ -15455,13 +15455,13 @@
         "调味品概念"
       ],
       "customer_summary": "与可口可乐、百事可乐、卡夫、雀巢、伊利、蒙牛等著名企业结成战略合作伙伴，产品远销70多个国家和地区。",
-      "financial_as_of": "2026-12-18",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -17.124483475896,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-18T01:31:37+00:00",
+        "fetched_at": "2026-12-29T05:11:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 215612882.21,
         "operating_cash_to_parent_profit": 1.8911617530554674,
@@ -30629,14 +30629,12 @@
       ],
       "customer_summary": "",
       "financial_as_of": "2026-12-29",
-      "financial_error": "TimeoutError: The read operation timed out",
-      "financial_retry_after": "2026-12-29T05:01:47+00:00",
       "financials": {
         "adjusted_profit_yoy_pct": 163.041812969019,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:51:51+00:00",
+        "fetched_at": "2026-12-29T05:11:03+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -22565504.73,
         "operating_cash_to_parent_profit": -0.49567718154561013,
@@ -70278,9 +70276,28 @@
         "医疗器械概念"
       ],
       "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -2.100019907205,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T05:11:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 187008148.82,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -895339175.13,
+        "parent_profit_yoy_pct": 5.931184281773,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -12.471955238527,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600881&type=web",
+        "stale": false
+      },
       "industry": "综合Ⅱ",
       "market": 1,
-      "updated_at": "2026-09-04T01:30:50+00:00"
+      "updated_at": "2026-12-29T05:11:00+00:00"
     },
     "600884": {
       "company_intro": "宁波杉杉股份有限公司，A股代码:600884，于上交所主板A股上市。",
@@ -103098,5 +103115,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:05:59+00:00"
+  "updated_at": "2026-12-29T05:11:00+00:00"
 }
