@@ -2106,6 +2106,37 @@
       "market": 0,
       "updated_at": "2026-12-28T01:41:17+00:00"
     },
+    "000529": {
+      "company_intro": "公司主营种猪和种禽，在惠州、兴宁、狮山、从化、河源等地拥有大型畜禽生产基地。",
+      "concepts": [
+        "粤港自贸",
+        "央国企改革",
+        "冷链物流"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -332.991600005519,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T05:55:51+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -135419181.79,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -8305625.48,
+        "parent_profit_yoy_pct": -112.368955962969,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -10.162872897994,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000529&type=web",
+        "stale": false
+      },
+      "industry": "食品加工",
+      "market": 0,
+      "updated_at": "2026-12-29T05:55:48+00:00"
+    },
     "000530": {
       "company_intro": "主要提供通用设备相关产品与服务。",
       "concepts": [
@@ -103204,5 +103235,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:50:56+00:00"
+  "updated_at": "2026-12-29T05:55:48+00:00"
 }
