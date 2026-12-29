@@ -32050,28 +32050,28 @@
         "PPP模式"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-09",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -15.62930497968,
-        "as_of": "2026-10-09",
+        "adjusted_profit_yoy_pct": -30.696125919391,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-09T01:31:40+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": 350373164.63,
-        "operating_cash_to_parent_profit": 1.0095784427588959,
-        "parent_profit": 347048975.88,
-        "parent_profit_yoy_pct": -14.377459396128,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -11.426155815638,
+        "fetched_at": "2026-12-29T06:36:01+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 628501139.86,
+        "operating_cash_to_parent_profit": 1.1658981981173677,
+        "parent_profit": 539070341.54,
+        "parent_profit_yoy_pct": -29.377723653413,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -20.613487542164,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300144&type=web",
         "stale": false
       },
       "industry": "旅游及景区",
       "market": 0,
-      "updated_at": "2026-10-09T01:30:51+00:00"
+      "updated_at": "2026-12-29T06:35:57+00:00"
     },
     "300145": {
       "company_intro": "公司主要从事流体设备制造，工业危固废处置及资源化利用，环境工程咨询、设计、施工、运营一体化服务。",
@@ -103322,5 +103322,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T06:21:00+00:00"
+  "updated_at": "2026-12-29T06:35:57+00:00"
 }
