@@ -685,13 +685,13 @@
         "东北振兴"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 127.20233690225,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:46:36+00:00",
+        "fetched_at": "2026-12-29T03:11:03+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": 1067340237.9,
         "operating_cash_to_parent_profit": 2.804698252460365,
@@ -15581,9 +15581,28 @@
         "医疗器械概念"
       ],
       "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 10.213797336068,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T03:11:03+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 802536638.28,
+        "operating_cash_to_parent_profit": 1.245786973584245,
+        "parent_profit": 644200537.73,
+        "parent_profit_yoy_pct": 10.933901793389,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 15.471618482808,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002294&type=web",
+        "stale": false
+      },
       "industry": "化学制药",
       "market": 0,
-      "updated_at": "2026-08-25T01:35:37+00:00"
+      "updated_at": "2026-12-29T03:11:00+00:00"
     },
     "002295": {
       "company_intro": "广东精艺金属股份有限公司于1999年7月在顺德创立，并于2009年9月29日在深交所成功上市。",
@@ -17639,13 +17658,13 @@
         "单抗概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -56.243980670958,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-29T03:11:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1500692995.39,
         "operating_cash_to_parent_profit": 3.8098483871460176,
@@ -57142,13 +57161,13 @@
         "新材料"
       ],
       "customer_summary": "常友科技集团股份有限公司是国内在风电、轨交、芯材领域集研发、制造、服务于一体的科创型企业，成立于2006年12月19日，公司总部位于江苏省常州市金坛区亿晶路222号。",
-      "financial_as_of": "2026-12-23",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -30.409295153112,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-23T01:33:24+00:00",
+        "fetched_at": "2026-12-29T03:11:03+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -92112763.58,
         "operating_cash_to_parent_profit": -2.3702751993812026,
@@ -72286,28 +72305,28 @@
         "水利建设"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": 20.744439259299,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 28.147883263078,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-20",
-        "operating_cash_flow": -297210453.45,
-        "operating_cash_to_parent_profit": -0.4319492076791534,
-        "parent_profit": 688068060.24,
-        "parent_profit_yoy_pct": 15.025545952787,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 7.955553290468,
+        "fetched_at": "2026-12-29T03:11:03+00:00",
+        "notice_date": "2026-10-22",
+        "operating_cash_flow": -2552222338.17,
+        "operating_cash_to_parent_profit": -2.2117922841326934,
+        "parent_profit": 1153915924.42,
+        "parent_profit_yoy_pct": 22.950528017798,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 10.650953589006,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601179&type=web",
         "stale": false
       },
       "industry": "电网设备",
       "market": 1,
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-29T03:11:00+00:00"
     },
     "601188": {
       "company_intro": "黑龙江交通发展股份有限公司(以下简称“龙江交通”或“公司”)是经国务院批准、中国证监会核准。",
@@ -102962,5 +102981,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T03:01:26+00:00"
+  "updated_at": "2026-12-29T03:11:00+00:00"
 }
