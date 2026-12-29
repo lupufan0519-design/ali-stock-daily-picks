@@ -13424,13 +13424,13 @@
         "电商概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 39.059166477635,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T05:51:01+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 104178638.24,
         "operating_cash_to_parent_profit": null,
@@ -64032,6 +64032,37 @@
       "market": 1,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "600429": {
+      "company_intro": "三元食品为在京的老红军战士终生无偿提供鲜奶;2003-2007年，连续5年赞助平谷山区贫困学校;2007年。",
+      "concepts": [
+        "婴童概念",
+        "央国企改革",
+        "乳业"
+      ],
+      "customer_summary": "几十年来，三元食品一直做为历次国家和北京市重大政治活动、经济文化大型活动的乳制品供应商。",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -14.162025791302,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T05:51:01+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 207378067.65,
+        "operating_cash_to_parent_profit": 1.1173190666231583,
+        "parent_profit": 185603265.75,
+        "parent_profit_yoy_pct": -21.378649083212,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 2.361425929967,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600429&type=web",
+        "stale": false
+      },
+      "industry": "饮料乳品",
+      "market": 1,
+      "updated_at": "2026-12-29T05:50:56+00:00"
+    },
     "600433": {
       "company_intro": "公司主营业务涵盖特种纸(热敏纸、热升华转印纸、高档涂布白卡纸等)及特种材料(不干胶标签、医疗胶片涂料、数码印刷膜、造纸化工品等)的研发、。",
       "concepts": [
@@ -72958,13 +72989,13 @@
         "医疗器械概念"
       ],
       "customer_summary": "数十年励精图治，公司产品及服务备受市场认可，成为各行业客户最值得信赖的合作伙伴。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -30.258615760888,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T05:51:01+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -80977116.64,
         "operating_cash_to_parent_profit": null,
@@ -103173,5 +103204,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:46:00+00:00"
+  "updated_at": "2026-12-29T05:50:56+00:00"
 }
