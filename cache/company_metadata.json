@@ -63850,6 +63850,35 @@
       "market": 1,
       "updated_at": "2026-10-20T01:46:40+00:00"
     },
+    "600408": {
+      "company_intro": "山西安泰集团股份有限公司前身创建于1983年。",
+      "concepts": [
+        "煤化工概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": 29.018866623875,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T06:16:04+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 190109734.93,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -120411167.95,
+        "parent_profit_yoy_pct": 22.735993787267,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 1.999876221453,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600408&type=web",
+        "stale": false
+      },
+      "industry": "焦炭Ⅱ",
+      "market": 1,
+      "updated_at": "2026-12-29T06:16:02+00:00"
+    },
     "600409": {
       "company_intro": "主要产品9大类100多个品种，产品远销亚、非、欧、美、澳五大洲100多个国家和地区。",
       "concepts": [],
@@ -67963,28 +67992,28 @@
         "上海自贸"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -14.731611178195,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -6.917983215512,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 37624979.44,
+        "fetched_at": "2026-12-29T06:16:04+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -60405095.07,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -455388497.21,
-        "parent_profit_yoy_pct": -14.477871231966,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -41.841527135906,
+        "parent_profit": -739746433.57,
+        "parent_profit_yoy_pct": -6.795892337571,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -51.571631263943,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600708&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 1,
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-29T06:16:02+00:00"
     },
     "600711": {
       "company_intro": "公司致力于能源金属资源的开发利用，主营业务板块包括能源金属业务、基本金属业务、金属贸易业务及其他。",
@@ -103235,5 +103264,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:55:48+00:00"
+  "updated_at": "2026-12-29T06:16:02+00:00"
 }
