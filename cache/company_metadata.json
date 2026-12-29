@@ -18183,13 +18183,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 7209.20931787659,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-25T01:36:21+00:00",
+        "fetched_at": "2026-12-29T05:06:02+00:00",
         "notice_date": "2026-10-21",
         "operating_cash_flow": 183725531.08,
         "operating_cash_to_parent_profit": 1.0439026054474332,
@@ -29392,13 +29392,13 @@
         "乡村振兴"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 4.860908079578,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T05:06:02+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 140269143.32,
         "operating_cash_to_parent_profit": null,
@@ -63736,13 +63736,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 19.062331075251,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-25T01:32:26+00:00",
+        "fetched_at": "2026-12-29T05:06:02+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 53273839.15,
         "operating_cash_to_parent_profit": null,
@@ -65064,10 +65064,8 @@
         "stale": false
       },
       "industry": "房地产开发",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-29T04:51:16+00:00",
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-29T05:05:59+00:00"
     },
     "600513": {
       "company_intro": "主要产品涵盖泌尿系统类、抗组胺类、心血管类、甾体激素类和抗生素类五大系列。",
@@ -84049,9 +84047,11 @@
       "updated_at": "2026-12-23T01:55:50+00:00"
     },
     "603801": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
-      "customer_summary": "",
+      "company_intro": "我们不仅提供家具，更致力于为家庭创造“自在由我，舒适生活”的可能。",
+      "concepts": [
+        "工业互联网"
+      ],
+      "customer_summary": "目前，我们在全球建立近4000家终端门店，业务覆盖澳大利亚、北美、东南亚、中东等市场，成为希尔顿、瑰丽等多家国际酒店集团与地产企业的长期合作伙伴。",
       "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -277.501081500926,
@@ -84071,10 +84071,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603801&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "家居用品",
       "market": 1,
-      "retry_after": "2026-12-29T04:56:05+00:00"
+      "updated_at": "2026-12-29T05:05:59+00:00"
     },
     "603803": {
       "company_intro": "瑞斯康达科技发展股份有限公司是业界领先的光网络产品及系统解决方案提供商。",
@@ -103099,5 +103098,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:01:21+00:00"
+  "updated_at": "2026-12-29T05:05:59+00:00"
 }
