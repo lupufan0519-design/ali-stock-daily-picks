@@ -2887,28 +2887,28 @@
         "充电桩"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -2.214875533968,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -11.487834022519,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:30:48+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": -135973902.64,
+        "fetched_at": "2026-12-29T05:15:58+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 23382878.87,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -97364779.07,
-        "parent_profit_yoy_pct": -30.657402979548,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -51.471832560692,
+        "parent_profit": -111735480.12,
+        "parent_profit_yoy_pct": -50.107171505746,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -65.778073380575,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000572&type=web",
         "stale": false
       },
       "industry": "乘用车",
       "market": 0,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-29T05:15:55+00:00"
     },
     "000582": {
       "company_intro": "为我们奋进新时代新征程提供了科学指引和根本遵循。",
@@ -68685,28 +68685,28 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -9.432451351826,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 2.297826745439,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": -205537835.75,
+        "fetched_at": "2026-12-29T05:15:58+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": -216361678.33,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -68773684.08,
-        "parent_profit_yoy_pct": -7.255856295374,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -70.288175886236,
+        "parent_profit": -108218393.2,
+        "parent_profit_yoy_pct": 3.807280391095,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -61.962670281692,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600773&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 1,
-      "updated_at": "2026-09-29T16:22:36+00:00"
+      "updated_at": "2026-12-29T05:15:55+00:00"
     },
     "600774": {
       "company_intro": "主要提供化学制药相关产品与服务。",
@@ -103115,5 +103115,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T05:11:00+00:00"
+  "updated_at": "2026-12-29T05:15:55+00:00"
 }
