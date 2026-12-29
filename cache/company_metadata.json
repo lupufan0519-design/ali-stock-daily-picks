@@ -13594,10 +13594,8 @@
         "stale": false
       },
       "industry": "通信设备",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-29T03:46:17+00:00",
-      "updated_at": "2026-10-13T05:00:51+00:00"
+      "updated_at": "2026-12-29T05:01:21+00:00"
     },
     "002195": {
       "company_intro": "主要提供IT服务Ⅱ相关产品与服务。",
@@ -39585,10 +39583,8 @@
         "stale": false
       },
       "industry": "IT服务Ⅱ",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 0,
-      "retry_after": "2026-12-29T03:46:17+00:00",
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-29T05:01:21+00:00"
     },
     "300545": {
       "company_intro": "是国内领先的LCD/OLED整线模组、柔性制造及非标自动化设备专业解决方案提供商;在新型半导体显示、汽车智能座舱系统、半导体封测、新能源。",
@@ -94820,10 +94816,8 @@
         "stale": false
       },
       "industry": "软件开发",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
       "market": 1,
-      "retry_after": "2026-12-29T03:46:17+00:00",
-      "updated_at": "2026-09-21T01:45:43+00:00"
+      "updated_at": "2026-12-29T05:01:21+00:00"
     },
     "688327": {
       "company_intro": "为智慧金融、智慧城市、智慧治理、智慧商业、AIGC等领域提供信息化、数字化和智能化的人工智能服务与行业解决方案。",
@@ -103105,5 +103099,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T03:15:58+00:00"
+  "updated_at": "2026-12-29T05:01:21+00:00"
 }
