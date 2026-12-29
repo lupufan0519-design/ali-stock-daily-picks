@@ -28498,28 +28498,28 @@
         "体育产业"
       ],
       "customer_summary": "在探路者探索、担当、协同、诚信、学习的价值观内核下，公司对内建立了独特的员工行为准则，对外将此理念延伸到同合作伙伴及社会关系的处理中，将生态环境保护和社会公益责任作为企业文化的重要组成部分，从。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": 191.047727785093,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -72.718904712273,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
-        "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": -43296917.77,
-        "operating_cash_to_parent_profit": -0.8447675633516933,
-        "parent_profit": 51253054.27,
-        "parent_profit_yoy_pct": 155.06499618343,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 42.337963809841,
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
+        "notice_date": "2026-10-24",
+        "operating_cash_flow": -120153387.61,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -6848376.77,
+        "parent_profit_yoy_pct": -120.72940212667,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 39.351931108922,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300005&type=web",
         "stale": false
       },
       "industry": "服装家纺",
       "market": 0,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-29T02:06:06+00:00"
     },
     "300006": {
       "company_intro": "公司产品主要涵盖抗感染、抗肿瘤、消化道等化学制药领域。",
@@ -38671,13 +38671,13 @@
         "新能源车"
       ],
       "customer_summary": "宁波横河精密工业股份有限公司(原宁波横河模具股份有限公司)始建于1992年，于2016年8月在深交所上市(股票代码:300539).公司是全球超特密模及产品供应商。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -17.178085011522,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 49813953.44,
         "operating_cash_to_parent_profit": 1.5386959252701933,
@@ -88458,13 +88458,13 @@
         "智能驾驶"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -113.753917392974,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-25T01:32:26+00:00",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -52158454.25,
         "operating_cash_to_parent_profit": -12.868275117309423,
@@ -93228,13 +93228,13 @@
         "创新药"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 25.54547173164,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -26258800.0,
         "operating_cash_to_parent_profit": -0.04469857637209708,
@@ -95928,6 +95928,37 @@
       "industry": "光伏设备",
       "market": 1,
       "updated_at": "2026-10-19T17:00:42+00:00"
+    },
+    "688517": {
+      "company_intro": "致力于成为“工业4.0时代的匠人企业”创造价值，推动社会进步。",
+      "concepts": [
+        "智能电网",
+        "充电桩",
+        "半导体概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-29",
+      "financials": {
+        "adjusted_profit_yoy_pct": -48.703372932676,
+        "as_of": "2026-12-29",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 33049618.43,
+        "operating_cash_to_parent_profit": 1.1307851916739484,
+        "parent_profit": 29227141.17,
+        "parent_profit_yoy_pct": -50.596162058221,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -5.150163841876,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688517&type=web",
+        "stale": false
+      },
+      "industry": "电网设备",
+      "market": 1,
+      "updated_at": "2026-12-29T02:06:06+00:00"
     },
     "688518": {
       "company_intro": "公司致力于为全球制造业客户提供高品质的激光器、激光焊接头、激光焊接机、机器人焊接工作站、激光焊接自动化成套设备及各种非标自动化解决方案。",
@@ -100788,13 +100819,13 @@
         "充电桩"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": -34.414897737651,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T02:06:24+00:00",
+        "fetched_at": "2026-12-29T02:06:18+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 360228906.78,
         "operating_cash_to_parent_profit": 2.3928223831731135,
@@ -101215,5 +101246,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T02:01:22+00:00"
+  "updated_at": "2026-12-29T02:06:06+00:00"
 }
