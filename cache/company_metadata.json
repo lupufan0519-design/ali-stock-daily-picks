@@ -20205,28 +20205,28 @@
         "工业大麻"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-29",
       "financials": {
-        "adjusted_profit_yoy_pct": -151.356240597377,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -224.011952425523,
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
-        "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:51:05+00:00",
-        "notice_date": "2026-08-25",
-        "operating_cash_flow": 109100721.0,
-        "operating_cash_to_parent_profit": 3.4378947359883174,
-        "parent_profit": 31734747.39,
-        "parent_profit_yoy_pct": -4.710274102984,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -14.876093943399,
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-29T02:25:59+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 178605717.82,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -5585568.51,
+        "parent_profit_yoy_pct": -108.297165164416,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -11.060959050718,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002565&type=web",
         "stale": false
       },
       "industry": "包装印刷",
       "market": 0,
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-29T02:25:56+00:00"
     },
     "002566": {
       "company_intro": "吉林省集安益盛药业股份有限公司坐落于长白山南麓、鸭绿江北岸的吉林省集安市。",
@@ -21104,13 +21104,13 @@
         "电网概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 47.664696321522,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-29T02:25:59+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 45598667.93,
         "operating_cash_to_parent_profit": null,
@@ -29622,13 +29622,13 @@
       "company_intro": "世纪鼎利专注于为通信运营商、系统设备商、网络服务商等提供专业的网络测试、优化、建设、运维、运营方面的产品、服务和解决方案。",
       "concepts": [],
       "customer_summary": "与全球主流通信芯片厂家签署授权合作协议，用于终端、器件及网络等研发测试，长期与政府机构、运营商、科研单位保持合作交流，致力成为国内领先的移动通信网络优化综合服务供应商，为中国网络强国和数字强国。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-29",
       "financials": {
         "adjusted_profit_yoy_pct": 181.814913945244,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-29T02:25:59+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -8206588.29,
         "operating_cash_to_parent_profit": -0.5130907771594259,
@@ -101716,5 +101716,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-29T02:16:19+00:00"
+  "updated_at": "2026-12-29T02:25:56+00:00"
 }
