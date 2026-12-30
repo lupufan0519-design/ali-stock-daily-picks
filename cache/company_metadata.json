@@ -9696,6 +9696,33 @@
       "market": 0,
       "updated_at": "2026-12-28T01:35:52+00:00"
     },
+    "001330": {
+      "company_intro": "集团以影视投资、影视发行、院线及影院管理为主营业务，覆盖版权运营、IP衍生、广告营销、艺人经纪等业务。",
+      "concepts": [],
+      "customer_summary": "集团长期坚持将科技创新融入影视制作流程，率先应用AI等先进技术服务于创作，深入探索影视工业化之路，持续为观众呈现高品质视听内容。",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": 76.802616858982,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-30T01:56:15+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 158481887.32,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -245766192.47,
+        "parent_profit_yoy_pct": 77.849995537413,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -21.073970153397,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ001330&type=web",
+        "stale": false
+      },
+      "industry": "影视",
+      "market": 0,
+      "updated_at": "2026-12-30T01:56:11+00:00"
+    },
     "001331": {
       "company_intro": "为工业燃料、城镇燃气、交通燃料等应用领域客户提供一站式LNG运贸解决方案。",
       "concepts": [
@@ -73757,6 +73784,37 @@
       "market": 1,
       "updated_at": "2026-12-15T15:56:03+00:00"
     },
+    "601155": {
+      "company_intro": "主要提供房地产开发相关产品与服务。",
+      "concepts": [
+        "装配建筑",
+        "中证500",
+        "标准普尔"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": 2.559760843734,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-30T01:56:15+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 1506371258.0,
+        "operating_cash_to_parent_profit": 1.5609367070594102,
+        "parent_profit": 965043138.0,
+        "parent_profit_yoy_pct": -0.90642346566,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -27.488753396917,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601155&type=web",
+        "stale": false
+      },
+      "industry": "房地产开发",
+      "market": 1,
+      "updated_at": "2026-12-30T01:56:11+00:00"
+    },
     "601162": {
       "company_intro": "天风证券始终致力于打造管理规范、业绩优良、服务辐射能力的新型券商。",
       "concepts": [
@@ -76091,13 +76149,13 @@
         "C2M概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 62.619287748332,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-30T01:56:15+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 139385058.19,
         "operating_cash_to_parent_profit": null,
@@ -91212,13 +91270,13 @@
         "先进封装"
       ],
       "customer_summary": "通过与全球的供应商合作，形成了稳定的供应链系统。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 102.661806126108,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T01:56:15+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -35576147.8,
         "operating_cash_to_parent_profit": -0.014635650699928258,
@@ -104871,5 +104929,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T01:45:58+00:00"
+  "updated_at": "2026-12-30T01:56:11+00:00"
 }
