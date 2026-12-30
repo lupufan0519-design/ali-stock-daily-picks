@@ -1080,6 +1080,37 @@
       "market": 0,
       "updated_at": "2026-10-13T05:10:47+00:00"
     },
+    "000153": {
+      "company_intro": "公司主营业务主要包括制剂、原料药、健康医疗和商业物流四大板块:制剂板块在以化学制剂为主的同时。",
+      "concepts": [
+        "参股银行",
+        "中药概念",
+        "流感"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": 2.455282737421,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 143232215.69,
+        "operating_cash_to_parent_profit": 1.6706826162912938,
+        "parent_profit": 85732750.37,
+        "parent_profit_yoy_pct": -14.510306778828,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -22.447972974484,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000153&type=web",
+        "stale": false
+      },
+      "industry": "化学制药",
+      "market": 0,
+      "updated_at": "2026-12-30T05:25:54+00:00"
+    },
     "000155": {
       "company_intro": "四川省新能源动力股份有限公司(以下简称“公司”)是四川能源发展集团有限责任公司控股的A股上市公司。",
       "concepts": [
@@ -18290,13 +18321,13 @@
         "单抗概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -56.243980670958,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:11:03+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1500692995.39,
         "operating_cash_to_parent_profit": 3.8098483871460176,
@@ -19250,13 +19281,13 @@
         "小金属概念"
       ],
       "customer_summary": "产能、品质及市场占有率位居行业前列，拥有国内国外两大市场，是多家世界500强化工及涂料企业长期稳定的合作伙伴。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 237.690858620484,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:51:25+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 310532364.32,
         "operating_cash_to_parent_profit": 5.017457000865906,
@@ -33546,13 +33577,13 @@
         "国产软件"
       ],
       "customer_summary": "在影视版权新媒体发行版块，公司作为国内领先的数字版权分销商、全媒体文化传播服务提供商、数字生活内容运营商，集版权采购、数字分销、内容运营于一身，携手国内外千余家出品公司，积累了10万余小时的影。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 14.867105781343,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:46:06+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 561035081.09,
         "operating_cash_to_parent_profit": 3.290815204368035,
@@ -41860,13 +41891,13 @@
         "人工智能"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 934.646656143167,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -454959845.0,
         "operating_cash_to_parent_profit": -0.5868844362428228,
@@ -49718,13 +49749,13 @@
         "换电概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 16.133303434957,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 345547219.65,
         "operating_cash_to_parent_profit": 1.6598351651926373,
@@ -69434,13 +69465,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 85.644855707559,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -56324051.36,
         "operating_cash_to_parent_profit": null,
@@ -74738,13 +74769,13 @@
         "AI语料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -107.939452603899,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -163065879.5,
         "operating_cash_to_parent_profit": -8.807725207874928,
@@ -79402,13 +79433,13 @@
         "昨日高振幅"
       ],
       "customer_summary": "公司销售网络发达，产品远销至全球多个国家，是多家全球同业著名跨国公司的战略合作伙伴。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 142.834782095978,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:36:10+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -102515431.75,
         "operating_cash_to_parent_profit": -2.473152504080284,
@@ -96004,13 +96035,13 @@
         "农药兽药"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -35.780466284935,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:25:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -85479528.83,
         "operating_cash_to_parent_profit": null,
@@ -105016,5 +105047,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T05:21:00+00:00"
+  "updated_at": "2026-12-30T05:25:54+00:00"
 }
