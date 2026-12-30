@@ -32742,13 +32742,13 @@
         "PPP模式"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -30.696125919391,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T06:36:01+00:00",
+        "fetched_at": "2026-12-30T01:46:01+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 628501139.86,
         "operating_cash_to_parent_profit": 1.1658981981173677,
@@ -65922,31 +65922,31 @@
       "concepts": [
         "新能源",
         "新材料",
-        "参股期货"
+        "期货概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-09",
+      "financial_as_of": "2026-12-30",
       "financials": {
-        "adjusted_profit_yoy_pct": 65.224781582434,
-        "as_of": "2026-10-09",
+        "adjusted_profit_yoy_pct": 56.047035583817,
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-09T05:25:53+00:00",
-        "notice_date": "2026-08-08",
-        "operating_cash_flow": 1868375779.7,
+        "fetched_at": "2026-12-30T01:46:01+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 2548284137.88,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -280967783.21,
-        "parent_profit_yoy_pct": 68.282455383611,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -3.36484415325,
+        "parent_profit": -537474929.52,
+        "parent_profit_yoy_pct": 59.621771836883,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -2.050176666368,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600500&type=web",
         "stale": false
       },
       "industry": "化学制品",
       "market": 1,
-      "updated_at": "2026-09-30T01:36:06+00:00"
+      "updated_at": "2026-12-30T01:45:58+00:00"
     },
     "600503": {
       "company_intro": "华丽家族股份有限公司(SH.600503)是一家在上海证券交易所上市的公众公司。",
@@ -86380,13 +86380,13 @@
         "青蒿素"
       ],
       "customer_summary": "在国内市场，公司与云南白药集团建立良好合作伙伴关系，成为云南白药创可贴及部分贴膏剂产品的独家产品提供商;在国际市场，公司与美国、日本、德国、俄罗斯、意大利、澳大利亚和阿尔及利亚等国家的医用敷料。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -5.081805623267,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T02:31:31+00:00",
+        "fetched_at": "2026-12-30T01:46:01+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 32188603.76,
         "operating_cash_to_parent_profit": null,
@@ -104871,5 +104871,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T01:41:04+00:00"
+  "updated_at": "2026-12-30T01:45:58+00:00"
 }
