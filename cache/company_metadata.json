@@ -66376,7 +66376,11 @@
     },
     "600518": {
       "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "concepts": [
+        "中药概念",
+        "养老概念",
+        "电商概念"
+      ],
       "customer_summary": "",
       "financial_as_of": "2026-12-30",
       "financials": {
@@ -66397,10 +66401,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600518&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "中药Ⅱ",
       "market": 1,
-      "retry_after": "2026-12-30T03:41:04+00:00"
+      "updated_at": "2026-12-30T05:01:18+00:00"
     },
     "600520": {
       "company_intro": "主营业务包括半导体集成电路封装模具及设备、塑料型材挤出模具及设备、带式输送机托辊轴承座、密封件等。",
@@ -105010,5 +105013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T03:21:11+00:00"
+  "updated_at": "2026-12-30T05:01:18+00:00"
 }
