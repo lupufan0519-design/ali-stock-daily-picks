@@ -73845,13 +73845,13 @@
         "云计算"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 82.151749767387,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:15:54+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 3215590000.0,
         "operating_cash_to_parent_profit": 0.07964386331796484,
