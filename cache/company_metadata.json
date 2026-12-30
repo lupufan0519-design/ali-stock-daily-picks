@@ -14421,13 +14421,13 @@
         "物联网"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 88.379970796876,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-24T02:41:02+00:00",
+        "fetched_at": "2026-12-30T02:50:59+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 86488871.53,
         "operating_cash_to_parent_profit": 3.3662568261477976,
