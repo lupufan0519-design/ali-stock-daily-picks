@@ -35233,13 +35233,13 @@
         "PPP模式"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-25",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -7.496209671734,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-25T01:32:26+00:00",
+        "fetched_at": "2026-12-30T06:15:54+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -35664131.6,
         "operating_cash_to_parent_profit": null,
