@@ -6552,6 +6552,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "000860": {
+      "company_intro": "公司从事的主要业务包括:白酒酿造与销售;种猪繁育、生猪养殖、屠宰及肉制品加工。",
+      "concepts": [
+        "酿酒概念",
+        "央国企改革",
+        "京津冀"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": -339.825014078388,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-30T02:31:15+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": -600166867.99,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -194597142.91,
+        "parent_profit_yoy_pct": -352.78015723584,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -17.776277575234,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000860&type=web",
+        "stale": false
+      },
+      "industry": "白酒Ⅱ",
+      "market": 0,
+      "updated_at": "2026-12-30T02:31:12+00:00"
+    },
     "000862": {
       "company_intro": "公司主营新能源发电、新能源装备制造及检修安装服务业务。",
       "concepts": [
@@ -104948,5 +104979,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T02:01:26+00:00"
+  "updated_at": "2026-12-30T02:31:12+00:00"
 }
