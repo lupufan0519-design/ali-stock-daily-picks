@@ -67305,13 +67305,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 99.174377105335,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-30T05:11:03+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": 4299927196.79,
         "operating_cash_to_parent_profit": 2.6586477977466325,
