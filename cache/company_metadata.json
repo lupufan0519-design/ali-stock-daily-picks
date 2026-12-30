@@ -65573,6 +65573,37 @@
       "market": 1,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "600477": {
+      "company_intro": "以“让公司持续发展、为客户创造更大价值、为职员提供发展平台、为股东提供长期回报、为社会承担更多责任”为使命。",
+      "concepts": [
+        "长江三角",
+        "电商概念",
+        "一带一路"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": -46.409705875989,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-30T02:41:06+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 242794602.08,
+        "operating_cash_to_parent_profit": 3.8574444634408214,
+        "parent_profit": 62941827.0,
+        "parent_profit_yoy_pct": -57.703388975727,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -21.089325902951,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600477&type=web",
+        "stale": false
+      },
+      "industry": "专业工程",
+      "market": 1,
+      "updated_at": "2026-12-30T02:41:03+00:00"
+    },
     "600478": {
       "company_intro": "长期致力于先进电池及材料的开发与产业化。",
       "concepts": [
@@ -104979,5 +105010,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T02:31:12+00:00"
+  "updated_at": "2026-12-30T02:41:03+00:00"
 }
