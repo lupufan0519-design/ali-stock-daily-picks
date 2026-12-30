@@ -3259,28 +3259,28 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-30",
       "financials": {
-        "adjusted_profit_yoy_pct": 1.842041434313,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -137.600061469629,
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-14",
-        "operating_cash_flow": 1889263398.15,
-        "operating_cash_to_parent_profit": 13.216296339293187,
-        "parent_profit": 142949533.64,
-        "parent_profit_yoy_pct": 503.706762809223,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -4.41079786146,
+        "fetched_at": "2026-12-30T05:21:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 2288659177.91,
+        "operating_cash_to_parent_profit": 433.2002036313874,
+        "parent_profit": 5283144.28,
+        "parent_profit_yoy_pct": -52.461365528186,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -2.195486874613,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000599&type=web",
         "stale": false
       },
       "industry": "汽车零部件",
       "market": 0,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-30T05:21:00+00:00"
     },
     "000600": {
       "company_intro": "主营业务为投资、建设、运营管理以电力生产为主的能源项目，公司电力业务以燃煤火力发电和供热为主。",
@@ -3748,8 +3748,12 @@
       "updated_at": "2026-12-30T01:31:06+00:00"
     },
     "000635": {
-      "company_intro": "公司主营业务资料正在自动补全。",
-      "concepts": [],
+      "company_intro": "主营范围:电石、聚氯乙烯、烧碱、盐酸等生产和销售，电力、热力生产和销售。",
+      "concepts": [
+        "光伏概念",
+        "西部大开发",
+        "央国企改革"
+      ],
       "customer_summary": "",
       "financial_as_of": "2026-12-30",
       "financials": {
@@ -3770,10 +3774,9 @@
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000635&type=web",
         "stale": false
       },
-      "industry": "",
-      "last_error": "RuntimeError: company metadata endpoints returned no data",
+      "industry": "化学原料",
       "market": 0,
-      "retry_after": "2026-12-30T03:31:06+00:00"
+      "updated_at": "2026-12-30T05:21:00+00:00"
     },
     "000636": {
       "company_intro": "风华高科致力于成为世界一流的电子元器件整合配套供应商及解决方案提供商。",
@@ -6212,13 +6215,13 @@
         "高市盈率"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 158.864565187336,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:38:38+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 82028114.19,
         "operating_cash_to_parent_profit": 3.9106129103501406,
@@ -18473,13 +18476,13 @@
         "芯片概念"
       ],
       "customer_summary": "我们通过多种方式参与到集成电路(晶圆制造及封装)、平板显示(包含LCD及OLED)等电子制造产业链各个环节，丰富产品链为客户提供多方位的产品和技术服务，并积极探索新业务模式提升高附加值满足市场。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 2.566877795806,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:51:25+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 949063263.59,
         "operating_cash_to_parent_profit": 1.138122826006281,
@@ -32738,13 +32741,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -31.295271862632,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 114311315.43,
         "operating_cash_to_parent_profit": 1.7389548146828955,
@@ -37399,13 +37402,13 @@
         "5G概念"
       ],
       "customer_summary": "公司主要从事高性能石英玻璃、石英纤维及复合材料的研发生产，主要服务于半导体、光通讯、光伏太阳能、高端光学及航空航天等高新技术领域。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 47.144970424126,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 229802987.7,
         "operating_cash_to_parent_profit": 0.48216056687165354,
@@ -41299,13 +41302,13 @@
         "固态电池"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 116.544094425179,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 286252991.39,
         "operating_cash_to_parent_profit": 17.185444552219284,
@@ -45363,13 +45366,13 @@
         "芯片概念"
       ],
       "customer_summary": "公司射频前端分立器件和射频模组产品主要应用于智能手机等移动智能终端产品，客户覆盖全球主要安卓手机厂商，同时还可应用于智能穿戴、通信基站、汽车电子、蓝牙耳机、VR/AR设备及网通组网设备等需要无。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -282.2428260453,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 9252854.39,
         "operating_cash_to_parent_profit": null,
@@ -63391,13 +63394,13 @@
         "元宇宙概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -649.216290220636,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:06:24+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 151812452.45,
         "operating_cash_to_parent_profit": null,
@@ -67894,13 +67897,13 @@
         "天然气"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 110.831942658793,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:51:51+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 1799696304.5,
         "operating_cash_to_parent_profit": 15.688121538492766,
@@ -68204,13 +68207,13 @@
         "新材料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -523.997471450989,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -1170424586.37,
         "operating_cash_to_parent_profit": -597.9474527776908,
@@ -71314,13 +71317,13 @@
         "内贸流通"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -11.019538830686,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:51:25+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -9099853.79,
         "operating_cash_to_parent_profit": -2.8069470396526257,
@@ -72986,13 +72989,13 @@
         "石墨烯"
       ],
       "customer_summary": "公司是集清洁能源、煤基石油化工生产;石墨深加工、石墨烯及应用、针状焦及锂电原材料等新材料开发;石墨和煤炭开采及洗选;发电及供热民生服务于一体的大型股份制企业。",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -47.74076425485,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T01:34:04+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 257829462.6,
         "operating_cash_to_parent_profit": null,
@@ -83437,13 +83440,13 @@
         "流感"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -21.101524396883,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 129516773.37,
         "operating_cash_to_parent_profit": null,
@@ -87242,13 +87245,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 205.804921940176,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:46:06+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 33778341.29,
         "operating_cash_to_parent_profit": 0.19080849402420427,
@@ -91571,13 +91574,13 @@
         "先进封装"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -21.023120245972,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -270385549.15,
         "operating_cash_to_parent_profit": -0.25258165462801446,
@@ -92096,13 +92099,13 @@
         "天然气"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -141.852465925787,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:56:14+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 411903181.13,
         "operating_cash_to_parent_profit": 26.244846762668324,
@@ -94581,13 +94584,13 @@
         "钙钛矿电池"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-16",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 10.95104806794,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-16T01:31:08+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 610848060.25,
         "operating_cash_to_parent_profit": null,
@@ -97369,13 +97372,13 @@
         "PCB"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 62.332121667454,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -61035581.51,
         "operating_cash_to_parent_profit": null,
@@ -97462,28 +97465,28 @@
         "化妆品概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-30",
       "financials": {
-        "adjusted_profit_yoy_pct": -25.486814237596,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -13.473132254809,
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 524173956.77,
-        "operating_cash_to_parent_profit": 3.430692789591607,
-        "parent_profit": 152789535.21,
-        "parent_profit_yoy_pct": -30.818104015827,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -22.316704883108,
+        "fetched_at": "2026-12-30T05:21:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 579398947.24,
+        "operating_cash_to_parent_profit": 3.1135322805848458,
+        "parent_profit": 186090554.08,
+        "parent_profit_yoy_pct": -26.265833623296,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -17.935778483769,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH688363&type=web",
         "stale": false
       },
       "industry": "医疗美容",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-30T05:21:00+00:00"
     },
     "688368": {
       "company_intro": "晶丰明源专注于电源管理和电机控制芯片的研发和销售，坚持自主创新。",
@@ -99345,13 +99348,13 @@
         "5G概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -62.568606951136,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -4650793451.41,
         "operating_cash_to_parent_profit": -375.0456609872727,
@@ -101983,13 +101986,13 @@
         "合成生物"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -26.738319671848,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:21:03+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 173359783.26,
         "operating_cash_to_parent_profit": 1.3206032188171408,
@@ -105013,5 +105016,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T05:05:54+00:00"
+  "updated_at": "2026-12-30T05:21:00+00:00"
 }
