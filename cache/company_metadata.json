@@ -1547,13 +1547,13 @@
         "低空经济"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -61.932740838944,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:42:00+00:00",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 83651702.08,
         "operating_cash_to_parent_profit": 3.791311374387429,
@@ -26079,13 +26079,13 @@
         "智能家居"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -10.564565143565,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -352573090.04,
         "operating_cash_to_parent_profit": -0.7630341528033993,
@@ -31346,13 +31346,13 @@
         "新材料"
       ],
       "customer_summary": "上海安诺其集团股份有限公司，创立于1999年，起步于精细化工产业，2010年4月在深交所创业板上市(股票简称:安诺其，股票代码:300067)，2014年10月开启集团化发展，是行业领先的全面。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 183.591527052842,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:16:09+00:00",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 33738436.72,
         "operating_cash_to_parent_profit": 0.9501082573207565,
@@ -47829,9 +47829,28 @@
         "化妆品概念"
       ],
       "customer_summary": "未来，爱美客将继续秉承“创造感动”的理念，服务于国家大健康发展战略，满足人民群众日益增长的美好生活需求，把公司打造成为技术领先、产品具有国际竞争力的知名企业。",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": -28.129113490951,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 747531973.74,
+        "operating_cash_to_parent_profit": 0.9449335587013358,
+        "parent_profit": 791094746.14,
+        "parent_profit_yoy_pct": -27.639153558626,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -6.483015854132,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300896&type=web",
+        "stale": false
+      },
       "industry": "医疗美容",
       "market": 0,
-      "updated_at": "2026-08-25T01:30:44+00:00"
+      "updated_at": "2026-12-30T05:31:03+00:00"
     },
     "300900": {
       "company_intro": "公司始终坚持“精益制造，航空报国”的发展理念，持续聚焦航空航天高端装备研发、生产、制造战略定位。",
@@ -52957,13 +52976,13 @@
         "广东自贸区"
       ],
       "customer_summary": "公司以“帮更多人表达爱，让爱情幸福长久”为使命，坚持“一生·唯一·真爱”的爱情观，以国际化的品牌运营为发展战略主线，完善的线上线下渠道网络为发展基础，强大的产业链资源整合能力为依托，聚集国内及。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -1903.75670809906,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 8297190.17,
         "operating_cash_to_parent_profit": 0.21905703253491748,
@@ -64134,13 +64153,13 @@
         "芯片概念"
       ],
       "customer_summary": "华微电子通过了ISO9001和IATF16949质量管理体系、ISO14001环境管理体系、ISO45001职业健康安全管理体系、QC080000有害物质过程管理体系及信息化和工业化融合管理体。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 10.931052642207,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 136247395.13,
         "operating_cash_to_parent_profit": 0.8493072695809529,
@@ -68445,6 +68464,37 @@
       "industry": "软件开发",
       "market": 1,
       "updated_at": "2026-09-23T03:36:04+00:00"
+    },
+    "600655": {
+      "company_intro": "上海豫园旅游商城(集团)股份有限公司(简称:豫园股份600655.SH)是中国资本市场最早的见证者、参与者和建设者之一。",
+      "concepts": [
+        "黄金概念",
+        "中药概念",
+        "新零售"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": 107.071464269378,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-30T05:31:07+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 64194317.85,
+        "operating_cash_to_parent_profit": 0.3816220894648136,
+        "parent_profit": 168214366.05,
+        "parent_profit_yoy_pct": 134.4875800202,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -19.07994683936,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600655&type=web",
+        "stale": false
+      },
+      "industry": "一般零售",
+      "market": 1,
+      "updated_at": "2026-12-30T05:31:03+00:00"
     },
     "600657": {
       "company_intro": "信达地产股份有限公司(以下简称“信达地产”)发端于中国信达成立时中国建设银行划转中国信达的9家资本金实体。",
@@ -75513,28 +75563,28 @@
         "风能"
       ],
       "customer_summary": "晶科电力科技股份有限公司作为一家行业领先的清洁能源供应商和服务商，晶科电力科技股份有限公司(601778.SH)，以“改变能源结构、承担未来责任”为使命，专注三大主营板块，电站开发、电站服务、。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-30",
       "financials": {
-        "adjusted_profit_yoy_pct": -454.995985341725,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -190.271308195526,
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 777837771.55,
+        "fetched_at": "2026-12-30T05:31:07+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 763482362.63,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -187459760.38,
-        "parent_profit_yoy_pct": -252.761859449503,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -33.936247834782,
+        "parent_profit": -178058279.3,
+        "parent_profit_yoy_pct": -150.060181094857,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -28.723728947589,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH601778&type=web",
         "stale": false
       },
       "industry": "电力",
       "market": 1,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-30T05:31:03+00:00"
     },
     "601799": {
       "company_intro": "公司专注于汽车车灯的研发、设计、制造和销售，是我国主要的汽车全套车灯总成制造商和设计方案提供商之一。",
@@ -105047,5 +105097,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T05:25:54+00:00"
+  "updated_at": "2026-12-30T05:31:03+00:00"
 }
