@@ -50887,13 +50887,13 @@
         "谷子经济"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": -346.806519411588,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T02:01:28+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -91500728.01,
         "operating_cash_to_parent_profit": null,
@@ -69454,14 +69454,33 @@
     "600732": {
       "company_intro": "公司专注于光伏发电核心产品的研发与制造，并提供覆盖“光-储-用”一体化的整体解决方案。",
       "concepts": [
+        "新能源",
         "光伏概念",
-        "长江三角",
-        "BC电池"
+        "长江三角"
       ],
       "customer_summary": "",
+      "financial_as_of": "2026-12-30",
+      "financials": {
+        "adjusted_profit_yoy_pct": -8.913868615205,
+        "as_of": "2026-12-30",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-30T02:01:28+00:00",
+        "notice_date": "2026-10-22",
+        "operating_cash_flow": 1946974799.48,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -709080946.3,
+        "parent_profit_yoy_pct": -33.222164975932,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 24.793885631016,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600732&type=web",
+        "stale": false
+      },
       "industry": "光伏设备",
       "market": 1,
-      "updated_at": "2026-09-03T01:30:44+00:00"
+      "updated_at": "2026-12-30T02:01:26+00:00"
     },
     "600733": {
       "company_intro": "北汽蓝谷主营业务包括纯电动乘用车研发设计、生产制造与销售服务，目前全力打造极狐、北京汽车、华彰汽车三大品牌。",
@@ -104929,5 +104948,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T01:56:11+00:00"
+  "updated_at": "2026-12-30T02:01:26+00:00"
 }
