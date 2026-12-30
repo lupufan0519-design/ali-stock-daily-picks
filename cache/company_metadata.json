@@ -44960,13 +44960,13 @@
         "创新药"
       ],
       "customer_summary": "公司为百事可乐、可口可乐、红牛、七喜、GSK等国际知名企业为全球供应商。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-30",
       "financials": {
         "adjusted_profit_yoy_pct": 1877.39925405313,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-30T05:05:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 2671053802.09,
         "operating_cash_to_parent_profit": 2.2077434656465322,
@@ -55400,28 +55400,28 @@
         "OLED"
       ],
       "customer_summary": "作为显示面板重要合作伙伴，公司拥有包括京东方、华星光电、群创光电、天马、惠科等知名面板企业客户，并取得了众多境内外知名消费电子生产企业、汽车生产企业和VR生产企业等终端客户的认可，公司积极投身。",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-30",
       "financials": {
-        "adjusted_profit_yoy_pct": 151.026102194914,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 131.312646449282,
+        "as_of": "2026-12-30",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-14T05:25:43+00:00",
-        "notice_date": "2026-08-22",
-        "operating_cash_flow": 164919099.74,
-        "operating_cash_to_parent_profit": 8.200824394709583,
-        "parent_profit": 20110063.55,
-        "parent_profit_yoy_pct": 176.031560600314,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 29.364257541718,
+        "fetched_at": "2026-12-30T05:05:57+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": 207194272.13,
+        "operating_cash_to_parent_profit": 18.20167474725211,
+        "parent_profit": 11383253.19,
+        "parent_profit_yoy_pct": 229.544697037291,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 20.735330118748,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301321&type=web",
         "stale": false
       },
       "industry": "光学光电子",
       "market": 0,
-      "updated_at": "2026-10-13T01:40:48+00:00"
+      "updated_at": "2026-12-30T05:05:54+00:00"
     },
     "301322": {
       "company_intro": "股票代码:301322)----新能源电动车专注者，成立于2004年。",
@@ -105013,5 +105013,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-30T05:01:18+00:00"
+  "updated_at": "2026-12-30T05:05:54+00:00"
 }
