@@ -6091,13 +6091,13 @@
         "高市盈率"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 112.342786888709,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:41:23+00:00",
+        "fetched_at": "2026-12-31T02:25:54+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 167020662.0,
         "operating_cash_to_parent_profit": 13.865053325649567,
@@ -6215,13 +6215,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -62.012021436348,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:25:54+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -26114077.14,
         "operating_cash_to_parent_profit": null,
@@ -66687,13 +66687,13 @@
         "长江三角"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 19.062331075251,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T05:06:02+00:00",
+        "fetched_at": "2026-12-31T02:25:54+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 53273839.15,
         "operating_cash_to_parent_profit": null,
@@ -81896,28 +81896,28 @@
         "人工智能"
       ],
       "customer_summary": "快克智能装备股份有限公司创立于1993年(股票代码:603203)，是一家专业的智能装备供应商，致力于为精密电子组装&半导体封装领域提供成套装备解决方案，公司的主要产品包括:智能制造成套设备、。",
-      "financial_as_of": "2026-10-14",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": 28.31083795935,
-        "as_of": "2026-10-14",
+        "adjusted_profit_yoy_pct": 22.284383387586,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-14T02:02:10+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 103959521.19,
-        "operating_cash_to_parent_profit": 0.6863778957713398,
-        "parent_profit": 151461056.41,
-        "parent_profit_yoy_pct": 13.966553087449,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 31.816426028544,
+        "fetched_at": "2026-12-31T02:25:54+00:00",
+        "notice_date": "2026-10-31",
+        "operating_cash_flow": 205446137.51,
+        "operating_cash_to_parent_profit": 0.8746464673445842,
+        "parent_profit": 234890490.25,
+        "parent_profit_yoy_pct": 18.365910105661,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 25.333329998379,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603203&type=web",
         "stale": false
       },
       "industry": "自动化设备",
       "market": 1,
-      "updated_at": "2026-10-13T05:25:41+00:00"
+      "updated_at": "2026-12-31T02:25:51+00:00"
     },
     "603206": {
       "company_intro": "在信息通信系统综合服务、数智化+双碳综合服务、教育培训综合服务三大主营业务领域。",
@@ -96600,13 +96600,13 @@
         "AIPC"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 71.58743903381,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-31T02:25:54+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 1361913886.09,
         "operating_cash_to_parent_profit": 0.7124480329271955,
@@ -107949,5 +107949,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:21:00+00:00"
+  "updated_at": "2026-12-31T02:25:51+00:00"
 }
