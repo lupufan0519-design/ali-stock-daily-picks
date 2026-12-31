@@ -6648,6 +6648,37 @@
       "market": 0,
       "updated_at": "2026-10-20T01:46:40+00:00"
     },
+    "000850": {
+      "company_intro": "安徽华茂纺织股份有限公司(以下简称“公司”或“本公司”)始建于1958年。",
+      "concepts": [
+        "创投",
+        "参股券商",
+        "参股银行"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": 283.42190845622,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
+        "notice_date": "2026-10-26",
+        "operating_cash_flow": 2088355.11,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -35702136.82,
+        "parent_profit_yoy_pct": -120.804039994315,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.079147718851,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000850&type=web",
+        "stale": false
+      },
+      "industry": "纺织制造",
+      "market": 0,
+      "updated_at": "2026-12-31T02:46:00+00:00"
+    },
     "000859": {
       "company_intro": "公司总部位于中国(安徽)自由贸易试验区合肥片区合肥市高新区铭传路1000号。",
       "concepts": [
@@ -13821,13 +13852,13 @@
         "特斯拉概念"
       ],
       "customer_summary": "“环球”牌铝箔曾荣膺“中国名牌产品”称号，“ALCHA”品牌铝箔为海内外客户认可，公司主导产品亲水涂层铝箔是国内首个获得所有外资空调器企业认证的品牌;汽车用热交换器专用合金材料获得国际顶级企业。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -119.067045513427,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:41:15+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": -557746253.85,
         "operating_cash_to_parent_profit": -162.39371233934588,
@@ -33802,13 +33833,13 @@
         "光伏概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -31.295271862632,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T05:21:03+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 114311315.43,
         "operating_cash_to_parent_profit": 1.7389548146828955,
@@ -42640,13 +42671,13 @@
         "固态电池"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 116.544094425179,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T05:21:03+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 286252991.39,
         "operating_cash_to_parent_profit": 17.185444552219284,
@@ -47935,13 +47966,13 @@
         "国产软件"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -842.812496518202,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-23",
         "operating_cash_flow": -114083717.46,
         "operating_cash_to_parent_profit": -481.4527407791912,
@@ -67482,13 +67513,13 @@
         "贬值受益"
       ],
       "customer_summary": "是柳工、龙工、厦工等国内工程机械车辆生产厂家的战略供应商，是VOLVO等全球建筑设备企业轮胎配套产品供应商。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -62.429378220261,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:36:07+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -148063395.3,
         "operating_cash_to_parent_profit": -1.8058927851440036,
@@ -85713,6 +85744,35 @@
       "market": 1,
       "updated_at": "2026-12-28T01:35:52+00:00"
     },
+    "603520": {
+      "company_intro": "不断丰富造影剂系列产品，护航影像诊断，铸就\"司太立\"知名医药品牌。",
+      "concepts": [
+        "专精特新"
+      ],
+      "customer_summary": "2020年，集团实现制剂商业化生产，并在2021年、2022年分别中标国家第五批、第七批集采，现已成为国内造影剂制剂产品的主要供应商，产品覆盖近30个省份、3000多家医院。",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -30.999841540061,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": 229460616.06,
+        "operating_cash_to_parent_profit": 5.079002280752544,
+        "parent_profit": 45178285.69,
+        "parent_profit_yoy_pct": 56.733894808799,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.848689135545,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH603520&type=web",
+        "stale": false
+      },
+      "industry": "化学制药",
+      "market": 1,
+      "updated_at": "2026-12-31T02:46:00+00:00"
+    },
     "603528": {
       "company_intro": "主要提供软件开发相关产品与服务。",
       "concepts": [
@@ -85841,13 +85901,13 @@
         "预制菜概念"
       ],
       "customer_summary": "山东惠发食品股份有限公司成立于2005年2月，2017年6月13日在上海证券交易所挂牌上市，成功登陆A股主板，是一家集预制菜品研发、生产、销售和提供健康食材供应链服务于一体的综合性食品企业。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 60.127628295785,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 81842196.75,
         "operating_cash_to_parent_profit": null,
@@ -94197,13 +94257,13 @@
         "先进封装"
       ],
       "customer_summary": "通过与全球的供应商合作，形成了稳定的供应链系统。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 102.661806126108,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:56:15+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -35576147.8,
         "operating_cash_to_parent_profit": -0.014635650699928258,
@@ -102004,13 +102064,13 @@
         "光通信模块"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 112.290595469097,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:46:03+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 28723772.67,
         "operating_cash_to_parent_profit": 28.241464376548027,
@@ -107980,5 +108040,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:31:28+00:00"
+  "updated_at": "2026-12-31T02:46:00+00:00"
 }
