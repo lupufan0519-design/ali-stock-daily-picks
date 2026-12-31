@@ -20743,13 +20743,13 @@
         "独角兽"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -24.65657932029,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T06:35:53+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 63849547.64,
         "operating_cash_to_parent_profit": 7.871736079247751,
