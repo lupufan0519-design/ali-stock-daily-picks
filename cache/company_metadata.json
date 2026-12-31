@@ -23892,28 +23892,28 @@
         "特斯拉概念"
       ],
       "customer_summary": "公司客户包括奔驰、宝马、奥迪、大众、一汽集团、上汽集团、吉利、长城等国内外汽车厂商。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": -94.533846818022,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -109.234411060042,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T05:15:50+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 346314345.68,
-        "operating_cash_to_parent_profit": 12.858281866488444,
-        "parent_profit": 26933174.22,
-        "parent_profit_yoy_pct": -75.946548771975,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -8.430974547842,
+        "fetched_at": "2026-12-31T06:01:22+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 391869497.88,
+        "operating_cash_to_parent_profit": 136.73304277981023,
+        "parent_profit": 2865945.86,
+        "parent_profit_yoy_pct": -98.593076593271,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -16.380199201238,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002662&type=web",
         "stale": false
       },
       "industry": "汽车零部件",
       "market": 0,
-      "updated_at": "2026-10-19T17:00:42+00:00"
+      "updated_at": "2026-12-31T06:01:19+00:00"
     },
     "002663": {
       "company_intro": "作为全国园林行业龙头企业之一，普邦股份坚持可持续发展战略，持续深耕生态景观业务。",
@@ -108253,5 +108253,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T03:15:54+00:00"
+  "updated_at": "2026-12-31T06:01:19+00:00"
 }
