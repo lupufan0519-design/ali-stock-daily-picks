@@ -88579,13 +88579,13 @@
         "回购计划"
       ],
       "customer_summary": "对于众多细分市场，公司都有相应的多个系列产品服务于不同个性性能要求和加工工艺的系列，使客户使用到更合适的染料和纺织助剂。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 72.725868220034,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T07:01:21+00:00",
         "notice_date": "2026-10-20",
         "operating_cash_flow": 91714558.39,
         "operating_cash_to_parent_profit": 0.8207452186836244,
