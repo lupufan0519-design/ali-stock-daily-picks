@@ -15098,13 +15098,13 @@
         "工业大麻"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -171.608276549988,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-31T05:01:15+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -54828642.44,
         "operating_cash_to_parent_profit": null,
@@ -74584,13 +74584,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 6.773109124033,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T05:01:15+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -504862894.73,
         "operating_cash_to_parent_profit": null,
