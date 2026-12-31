@@ -164,13 +164,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -1036.66922343362,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 448139289.66,
         "operating_cash_to_parent_profit": null,
@@ -532,28 +532,28 @@
         "深圳特区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": 296.14338300084,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 56.945015257251,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T02:45:50+00:00",
-        "notice_date": "2026-08-28",
-        "operating_cash_flow": 154650050.67,
-        "operating_cash_to_parent_profit": 5.582729019509987,
-        "parent_profit": 27701514.82,
-        "parent_profit_yoy_pct": 1260.82643982253,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 60.148327666545,
+        "fetched_at": "2026-12-31T03:01:17+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 311183186.23,
+        "operating_cash_to_parent_profit": 10.584827494831,
+        "parent_profit": 29398985.14,
+        "parent_profit_yoy_pct": -17.612774492399,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 37.342111988313,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ000036&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 0,
-      "updated_at": "2026-10-20T02:45:47+00:00"
+      "updated_at": "2026-12-31T03:01:14+00:00"
     },
     "000037": {
       "company_intro": "从事发电厂(站)的建设工程总承包、提供技术咨询和技术服务为主营业务的中外合资股份制企业。",
@@ -4722,13 +4722,13 @@
         "钠离子电池"
       ],
       "customer_summary": "(2)品牌优势:公司产品“红双环”牌纯碱和“红双圈”牌氯化铵均为“湖北名牌产品”，在国际国内享有良好声誉和稳定客户群体，2021年双环科技被授予“高新技术企业”称号。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -81.471895154537,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 64844285.52,
         "operating_cash_to_parent_profit": null,
@@ -23972,6 +23972,37 @@
       "industry": "汽车零部件",
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
+    },
+    "002666": {
+      "company_intro": "主要提供化学制品相关产品与服务。",
+      "concepts": [
+        "创投",
+        "特斯拉概念",
+        "燃料电池概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -63.287990489312,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 65100393.99,
+        "operating_cash_to_parent_profit": 1.4817998883384729,
+        "parent_profit": 43933323.59,
+        "parent_profit_yoy_pct": -45.113063179972,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -2.012258445677,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002666&type=web",
+        "stale": false
+      },
+      "industry": "化学制品",
+      "market": 0,
+      "updated_at": "2026-12-31T03:01:14+00:00"
     },
     "002668": {
       "company_intro": "主要产品包括冰箱(含冷柜)和洗衣机两大类。",
@@ -62617,13 +62648,13 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -33.364411888625,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-28T02:03:03+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -223563506.58,
         "operating_cash_to_parent_profit": null,
@@ -64076,13 +64107,13 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 84.465298761429,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 768600239.35,
         "operating_cash_to_parent_profit": null,
@@ -74832,13 +74863,13 @@
         "西部大开发"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 23.810648441346,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 316441295.05,
         "operating_cash_to_parent_profit": 5.595219307634441,
@@ -82547,13 +82578,13 @@
         "维生素"
       ],
       "customer_summary": "历经近二十年的发展，公司已成长为全球维生素市场的重要供应商之一，并于2022年7月12日在上交所主板成功首发上市(股票简称:天新药业;股票代码:603235)。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -9.849478699268,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:01:47+00:00",
+        "fetched_at": "2026-12-31T03:01:17+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 568854035.24,
         "operating_cash_to_parent_profit": 1.3535463993213404,
@@ -108191,5 +108222,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:55:52+00:00"
+  "updated_at": "2026-12-31T03:01:14+00:00"
 }
