@@ -9516,6 +9516,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "001278": {
+      "company_intro": "公司专注于乘用车市场的零部件配套领域，覆盖传统燃油车和新能源汽车上百个车系。",
+      "concepts": [
+        "新材料",
+        "新能源车",
+        "半导体概念"
+      ],
+      "customer_summary": "成立以来，公司荣获东风本田“优秀供应商”、上汽通用“质量创领奖”及一汽轿车“特殊贡献奖”等客户奖项，市场影响力与知名度不断提升。",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -455.947296651462,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-31T02:31:31+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -86418019.43,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -224743684.6,
+        "parent_profit_yoy_pct": -496.012207581047,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.275984900967,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ001278&type=web",
+        "stale": false
+      },
+      "industry": "汽车零部件",
+      "market": 0,
+      "updated_at": "2026-12-31T02:31:28+00:00"
+    },
     "001279": {
       "company_intro": "安徽强邦新材料股份有限公司是一家专注于感光材料领域的高新技术企业、国家级专精特新“小巨人”企业。",
       "concepts": [
@@ -107949,5 +107980,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:25:51+00:00"
+  "updated_at": "2026-12-31T02:31:28+00:00"
 }
