@@ -3290,13 +3290,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 203.420298068196,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 620984399.04,
         "operating_cash_to_parent_profit": 15.737540807366102,
@@ -7022,13 +7022,13 @@
         "军民融合"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -292.40615732264,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:41:15+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -137490566.18,
         "operating_cash_to_parent_profit": -3.1829713257688663,
@@ -8057,13 +8057,13 @@
         "医疗器械概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -145.998396497829,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 11042920.76,
         "operating_cash_to_parent_profit": null,
@@ -22100,13 +22100,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 284.12133551717,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-26",
         "operating_cash_flow": 659353665.37,
         "operating_cash_to_parent_profit": 16.242016676140437,
@@ -30113,13 +30113,13 @@
         "电商概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-22",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -42.201861774159,
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-22T01:31:10+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 201958365.0,
         "operating_cash_to_parent_profit": 1.472481821708947,
@@ -33423,6 +33423,37 @@
       "industry": "光学光电子",
       "market": 0,
       "updated_at": "2026-12-17T01:30:59+00:00"
+    },
+    "300121": {
+      "company_intro": "致力于打造一个可持续绿色发展的橡胶助剂龙头企业。",
+      "concepts": [
+        "新材料",
+        "特斯拉概念",
+        "硅能源"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -1.939843775119,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 156784877.21,
+        "operating_cash_to_parent_profit": 1.2711359279857075,
+        "parent_profit": 123342337.95,
+        "parent_profit_yoy_pct": -22.816146689538,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 15.645712112379,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300121&type=web",
+        "stale": false
+      },
+      "industry": "橡胶",
+      "market": 0,
+      "updated_at": "2026-12-31T02:55:52+00:00"
     },
     "300122": {
       "company_intro": "公司主营的人用疫苗为国家七大战略性新兴产业，发展前景广阔。",
@@ -41127,13 +41158,13 @@
         "人造肉"
       ],
       "customer_summary": "作为农业产业化国家重点龙头企业及中国航天事业战略合作伙伴，雪榕生物秉承“科技还原生态之美”的发展理念，专注于科学培植食用菌，引领均衡膳食之道，打造航天品质食用菌全国供应链，实力守护14亿国人健。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 29.721278724807,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 286175514.07,
         "operating_cash_to_parent_profit": null,
@@ -64525,6 +64556,37 @@
       "market": 1,
       "updated_at": "2026-12-21T01:31:09+00:00"
     },
+    "600249": {
+      "company_intro": "两面针公司致力于中草药的研究与运用，致力于提高人们的健康生活品质，是中药牙膏生产技术领先型企业。",
+      "concepts": [
+        "旅游酒店",
+        "参股券商",
+        "参股银行"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -190.779990651805,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
+        "notice_date": "2026-10-28",
+        "operating_cash_flow": -10479426.04,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -31908610.74,
+        "parent_profit_yoy_pct": -235.837362955711,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -12.648302430503,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH600249&type=web",
+        "stale": false
+      },
+      "industry": "个护用品",
+      "market": 1,
+      "updated_at": "2026-12-31T02:55:52+00:00"
+    },
     "600250": {
       "company_intro": "目前公司主营进出口贸易和国内贸易，出口产品包括纺织服装、机电设备等。",
       "concepts": [
@@ -73315,13 +73377,13 @@
         "降解塑料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 96.359651603298,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 58810366.08,
         "operating_cash_to_parent_profit": null,
@@ -74367,13 +74429,13 @@
         "降解塑料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -131.541308995912,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:41:15+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 217991857.93,
         "operating_cash_to_parent_profit": null,
@@ -76741,13 +76803,13 @@
         "医疗器械概念"
       ],
       "customer_summary": "数十年励精图治，公司产品及服务备受市场认可，成为各行业客户最值得信赖的合作伙伴。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -30.258615760888,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:41:15+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -80977116.64,
         "operating_cash_to_parent_profit": null,
@@ -77698,13 +77760,13 @@
         "风能"
       ],
       "customer_summary": "晶科电力科技股份有限公司作为一家行业领先的清洁能源供应商和服务商，晶科电力科技股份有限公司(601778.SH)，以“改变能源结构、承担未来责任”为使命，专注三大主营板块，电站开发、电站服务、。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -190.271308195526,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T05:31:07+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 763482362.63,
         "operating_cash_to_parent_profit": null,
@@ -88763,13 +88825,13 @@
         "PPP模式"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -109.758830894661,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -290525704.59,
         "operating_cash_to_parent_profit": null,
@@ -89130,13 +89192,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 151.640031497831,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:36:07+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 247640546.2,
         "operating_cash_to_parent_profit": 3.0154153839959337,
@@ -91575,6 +91637,33 @@
       "industry": "互联网电商",
       "market": 1,
       "updated_at": "2026-12-31T01:41:04+00:00"
+    },
+    "605138": {
+      "company_intro": "主要产品为棉花、棉纱、面料和成衣，是纺织服装行业中集研发、设计、生产、销售、服务于一体的多品种、全产业链跨国企业。",
+      "concepts": [],
+      "customer_summary": "盛泰智造集团股份有限公司(原“浙江盛泰服装集团股份有限公司”，以下简称“公司”)是由香港盛泰、雅戈尔集团、日本伊藤忠等多家公司于2007年共同投资组建，是一家具备核心生产技术的主要服务于国内外。",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -102.619160205841,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 64727675.63,
+        "operating_cash_to_parent_profit": 0.43668569741696484,
+        "parent_profit": 148224858.32,
+        "parent_profit_yoy_pct": 281.255692484415,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 5.744985776455,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SH605138&type=web",
+        "stale": false
+      },
+      "industry": "服装家纺",
+      "market": 1,
+      "updated_at": "2026-12-31T02:55:52+00:00"
     },
     "605162": {
       "company_intro": "主营业务为向全市三个开发区150多家企业供热(低压、高压蒸汽)，向空分企业供应压缩空气。",
@@ -107244,13 +107333,13 @@
         "抖音概念(字节概念)"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-24",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 110.949803526192,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-24T02:09:28+00:00",
+        "fetched_at": "2026-12-31T02:55:57+00:00",
         "notice_date": "2026-10-22",
         "operating_cash_flow": -200812013.59,
         "operating_cash_to_parent_profit": -6.462961469589181,
@@ -108102,5 +108191,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:50:55+00:00"
+  "updated_at": "2026-12-31T02:55:52+00:00"
 }
