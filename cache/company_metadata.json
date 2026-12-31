@@ -747,13 +747,13 @@
         "深圳特区"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 547.307986498818,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -120603524.62,
         "operating_cash_to_parent_profit": -1.471786807224021,
@@ -20001,13 +20001,13 @@
         "冷链物流"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -73.504367352108,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:41:15+00:00",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 701200860.39,
         "operating_cash_to_parent_profit": 15.613653080100082,
@@ -24572,6 +24572,37 @@
       "market": 0,
       "updated_at": "2026-09-23T03:36:04+00:00"
     },
+    "002707": {
+      "company_intro": "均能为消费者提供满意的全方位出境游和出境服务。",
+      "concepts": [
+        "旅游酒店",
+        "大数据",
+        "互联网金融"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": 2.29649915964,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 507598486.86,
+        "operating_cash_to_parent_profit": 7.492941933001045,
+        "parent_profit": 67743550.05,
+        "parent_profit_yoy_pct": 1.081739378281,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -9.761513136892,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002707&type=web",
+        "stale": false
+      },
+      "industry": "旅游及景区",
+      "market": 0,
+      "updated_at": "2026-12-31T02:21:00+00:00"
+    },
     "002708": {
       "company_intro": "主要产品为滚针轴承、滚子轴承、离合器分离轴承与轮毂轴承单元、同步器中间环及工程机械轴承等。",
       "concepts": [
@@ -25880,13 +25911,13 @@
         "流感"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 635.115661650465,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T03:05:48+00:00",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 377068518.24,
         "operating_cash_to_parent_profit": 6.1356916803371195,
@@ -71971,13 +72002,13 @@
         "昨日高振幅"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 72.915607609547,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:36:07+00:00",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
         "notice_date": "2026-10-20",
         "operating_cash_flow": 25171746.09,
         "operating_cash_to_parent_profit": 1.789680757910116,
@@ -89251,13 +89282,13 @@
       "company_intro": "致力于“打造有机国药第一品牌，世界灵芝领导品牌”。",
       "concepts": [],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -39.082000507143,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:21:03+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -668143.83,
         "operating_cash_to_parent_profit": -0.016440977760548956,
@@ -107918,5 +107949,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:16:03+00:00"
+  "updated_at": "2026-12-31T02:21:00+00:00"
 }
