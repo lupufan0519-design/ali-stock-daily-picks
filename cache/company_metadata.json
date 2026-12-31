@@ -8816,6 +8816,37 @@
       "market": 0,
       "updated_at": "2026-10-13T05:25:41+00:00"
     },
+    "001212": {
+      "company_intro": "主要提供装修建材相关产品与服务。",
+      "concepts": [
+        "新材料",
+        "光伏概念",
+        "粤港自贸"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -3327.89294721288,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
+        "notice_date": "2026-10-27",
+        "operating_cash_flow": 54427438.96,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -8816150.85,
+        "parent_profit_yoy_pct": -338.262404555257,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -20.359593511424,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ001212&type=web",
+        "stale": false
+      },
+      "industry": "装修建材",
+      "market": 0,
+      "updated_at": "2026-12-31T02:11:02+00:00"
+    },
     "001216": {
       "company_intro": "致力于成为世界生活陶瓷领袖型企业、规范公正的价值平台企业、可持续发展的百年品牌企业。",
       "concepts": [
@@ -13968,6 +13999,37 @@
       "market": 0,
       "updated_at": "2026-10-19T17:00:42+00:00"
     },
+    "002172": {
+      "company_intro": "澳洋健康的主营业务为医疗服务、医药物流、康养服务。",
+      "concepts": [
+        "节能环保",
+        "长江三角",
+        "中药概念"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -13.749298998722,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "ok",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
+        "notice_date": "2026-10-23",
+        "operating_cash_flow": -81818486.67,
+        "operating_cash_to_parent_profit": -2.182563677825188,
+        "parent_profit": 37487330.84,
+        "parent_profit_yoy_pct": -6.547280621089,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -8.220413411093,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002172&type=web",
+        "stale": false
+      },
+      "industry": "医疗服务",
+      "market": 0,
+      "updated_at": "2026-12-31T02:11:02+00:00"
+    },
     "002173": {
       "company_intro": "创新医疗管理股份有限公司是一家以提供医疗服务为主营业务的上市公司。",
       "concepts": [
@@ -15792,13 +15854,13 @@
         "天然气"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 32.907996500682,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 38197193.58,
         "operating_cash_to_parent_profit": 0.3052640663765341,
@@ -20805,13 +20867,13 @@
         "人造肉"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -215.509062996146,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -3081817.51,
         "operating_cash_to_parent_profit": null,
@@ -43198,13 +43260,13 @@
         "新能源车"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -91.412478121388,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": -628171324.26,
         "operating_cash_to_parent_profit": null,
@@ -56134,13 +56196,13 @@
         "半导体概念"
       ],
       "customer_summary": "经过多年的积累与沉淀，公司具有行业内先进的综合技术和生产能力，成为国内优秀的节能服务供应商。",
-      "financial_as_of": "2026-12-17",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -31.740247506374,
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-17T01:31:28+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -44580104.19,
         "operating_cash_to_parent_profit": null,
@@ -59230,33 +59292,32 @@
     "301518": {
       "company_intro": "专注于聚醚多元醇系列产品的生产与研发，生产的各类聚醚多元醇和聚合物多元醇系列产品。",
       "concepts": [
-        "养老金",
         "专精特新",
-        "基金增仓"
+        "疑似减持受限"
       ],
       "customer_summary": "自成立伊始，公司以国际领先的技术、高端的技术人才和DCS控制系统为依托，始终秉承“推动低碳经济，引领科技化工”的企业使命，专注于聚醚多元醇系列产品的生产与研发，生产的各类聚醚多元醇和聚合物多元。",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": -207.816119514285,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": -196.288427640565,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-10-20T01:39:46+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": -67798099.95,
+        "fetched_at": "2026-12-31T02:11:06+00:00",
+        "notice_date": "2026-10-29",
+        "operating_cash_flow": -80546638.82,
         "operating_cash_to_parent_profit": null,
-        "parent_profit": -41059102.0,
-        "parent_profit_yoy_pct": -199.83118379414,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": 29.797139341623,
+        "parent_profit": -68548484.2,
+        "parent_profit_yoy_pct": -190.115962220003,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 29.042551111382,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ301518&type=web",
         "stale": false
       },
       "industry": "化学制品",
       "market": 0,
-      "updated_at": "2026-10-20T01:35:39+00:00"
+      "updated_at": "2026-12-31T02:11:02+00:00"
     },
     "301520": {
       "company_intro": "公司自成立以来。",
@@ -60031,13 +60092,13 @@
         "先进封装"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": null,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -99656928.9,
         "operating_cash_to_parent_profit": -4.800147126008805,
@@ -60734,13 +60795,13 @@
         "专精特新"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -94.369813079288,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T01:48:43+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -37189228.55,
         "operating_cash_to_parent_profit": -8.427636928537284,
@@ -63554,13 +63615,13 @@
         "参股保险"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -0.17754950704,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:36:07+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -281909574.87,
         "operating_cash_to_parent_profit": -4.83788216574961,
@@ -101046,13 +101107,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 844.036372342654,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 193206321.95,
         "operating_cash_to_parent_profit": 0.8285351461535022,
@@ -105302,13 +105363,13 @@
         "新能源车"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -772.571039150857,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:11:06+00:00",
         "notice_date": "2026-10-27",
         "operating_cash_flow": 44095232.01,
         "operating_cash_to_parent_profit": null,
@@ -107826,5 +107887,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T01:55:56+00:00"
+  "updated_at": "2026-12-31T02:11:02+00:00"
 }
