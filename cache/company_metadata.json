@@ -6776,13 +6776,13 @@
         "PPP模式"
       ],
       "customer_summary": "安凯客车产品覆盖传统动力、纯电动、氢燃料动力、CNG/LNG、混合动力等多种动力平台，车长覆盖5.4米-18米不同米段，服务于客运、旅游、团体、公交、校车、双层观光车等各细分领域，大中型客车同。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -90.705436656482,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": -536525369.03,
         "operating_cash_to_parent_profit": null,
@@ -8877,6 +8877,37 @@
       "industry": "家居用品",
       "market": 0,
       "updated_at": "2026-12-28T01:35:52+00:00"
+    },
+    "001217": {
+      "company_intro": "公司主要产品有液氨、硝酸系列(浓硝酸和稀硝酸)、过氧化氢系列(27.5%、35%、50%过氧化氢及电子级过氧化氢)、碳酸氢铵(含工业级)。",
+      "concepts": [
+        "化工原料",
+        "氢能源",
+        "染料"
+      ],
+      "customer_summary": "",
+      "financial_as_of": "2026-12-31",
+      "financials": {
+        "adjusted_profit_yoy_pct": -209.34200794972,
+        "as_of": "2026-12-31",
+        "basis": "year_to_date",
+        "cash_ratio_status": "nonpositive_profit",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
+        "notice_date": "2026-10-26",
+        "operating_cash_flow": 29460901.65,
+        "operating_cash_to_parent_profit": null,
+        "parent_profit": -14488419.88,
+        "parent_profit_yoy_pct": -165.90702655852,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 8.6952813006,
+        "source": "东方财富财务分析",
+        "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ001217&type=web",
+        "stale": false
+      },
+      "industry": "化学原料",
+      "market": 0,
+      "updated_at": "2026-12-31T02:16:03+00:00"
     },
     "001218": {
       "company_intro": "湖南丽臣实业股份有限公司始建于1956年，位于长沙经济技术开发区社塘路399号。",
@@ -35984,13 +36015,13 @@
         "虚拟现实"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -54.46100954926,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-29T02:02:02+00:00",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 68545981.65,
         "operating_cash_to_parent_profit": null,
@@ -49240,13 +49271,13 @@
         "染料"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-28",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -2.158433115934,
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-28T01:56:06+00:00",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
         "notice_date": "2026-10-29",
         "operating_cash_flow": 57235168.02,
         "operating_cash_to_parent_profit": 0.5416060122114085,
@@ -51230,28 +51261,28 @@
         "网红经济"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-10-20",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": 26.384243071627,
-        "as_of": "2026-10-20",
+        "adjusted_profit_yoy_pct": 480.237008944496,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-10-20T01:32:20+00:00",
-        "notice_date": "2026-08-26",
-        "operating_cash_flow": 69300374.96,
-        "operating_cash_to_parent_profit": 2.983121676263253,
-        "parent_profit": 23230824.11,
-        "parent_profit_yoy_pct": 25.216496439253,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -1.74150866245,
+        "fetched_at": "2026-12-31T02:16:06+00:00",
+        "notice_date": "2026-10-26",
+        "operating_cash_flow": 983537.02,
+        "operating_cash_to_parent_profit": 0.020028567437053932,
+        "parent_profit": 49106708.36,
+        "parent_profit_yoy_pct": 366.492097948172,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": 11.044123731659,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ300997&type=web",
         "stale": false
       },
       "industry": "饮料乳品",
       "market": 0,
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-31T02:16:03+00:00"
     },
     "300998": {
       "company_intro": "为世界知名品牌汽车零部件供应商提供优质模具。",
@@ -72138,13 +72169,13 @@
         "新零售"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 122.939282565511,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 65604840.41,
         "operating_cash_to_parent_profit": 6.062947375074627,
@@ -88700,13 +88731,13 @@
         "近期摘帽"
       ],
       "customer_summary": "广东四通集团股份有限公司(股票名称:四通股份，股票代码:603838)是一家集研发、设计、生产、销售于一体的新型家居生活陶瓷供应商，产品覆盖日用陶瓷、卫生陶瓷、艺术陶瓷等全系列家居生活用瓷;是。",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -9.042321178854,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T02:16:06+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": -105679339.0,
         "operating_cash_to_parent_profit": null,
@@ -107887,5 +107918,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T02:11:02+00:00"
+  "updated_at": "2026-12-31T02:16:03+00:00"
 }
