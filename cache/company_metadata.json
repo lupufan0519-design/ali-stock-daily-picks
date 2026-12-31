@@ -40476,13 +40476,13 @@
         "5G概念"
       ],
       "customer_summary": "公司是全球领先的人工智能及高性能计算PCB供应商，专注于高阶HDI、高多层PCB的研发、生产和销售，产品广泛应用于人工智能、新能源汽车、高速网络通信等高增长领域。",
-      "financial_as_of": "2026-12-29",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 13.738844718272,
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-29T02:31:31+00:00",
+        "fetched_at": "2026-12-31T06:16:03+00:00",
         "notice_date": "2026-10-30",
         "operating_cash_flow": 3520617335.05,
         "operating_cash_to_parent_profit": 1.0404441849172887,
