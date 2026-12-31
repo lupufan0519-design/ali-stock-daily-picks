@@ -15470,13 +15470,13 @@
         "特斯拉概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 22.57036254759,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T06:06:10+00:00",
         "notice_date": "2026-10-28",
         "operating_cash_flow": 606369900.4,
         "operating_cash_to_parent_profit": 4.267860857532317,
@@ -79747,13 +79747,13 @@
         "转债标的"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": 163.707642873273,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T06:06:10+00:00",
         "notice_date": "2026-10-24",
         "operating_cash_flow": 245747434.93,
         "operating_cash_to_parent_profit": 0.7590792400416402,
