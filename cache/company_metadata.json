@@ -15563,28 +15563,28 @@
         "旅游概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-09-22",
+      "financial_as_of": "2026-12-31",
       "financials": {
-        "adjusted_profit_yoy_pct": -15.986732230335,
-        "as_of": "2026-09-22",
+        "adjusted_profit_yoy_pct": -23.813912690217,
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "ok",
-        "fetched_at": "2026-09-23T03:37:11+00:00",
-        "notice_date": "2026-08-27",
-        "operating_cash_flow": 5534876483.62,
-        "operating_cash_to_parent_profit": 3.5693488969335156,
-        "parent_profit": 1550668383.35,
-        "parent_profit_yoy_pct": -16.301114068566,
-        "report_date": "2026-06-30",
-        "report_label": "2026年中报",
-        "revenue_yoy_pct": -29.34751530033,
+        "fetched_at": "2026-12-31T06:21:02+00:00",
+        "notice_date": "2026-10-30",
+        "operating_cash_flow": 8259309627.65,
+        "operating_cash_to_parent_profit": 4.335668502082606,
+        "parent_profit": 1904967970.61,
+        "parent_profit_yoy_pct": -20.446597372282,
+        "report_date": "2026-09-30",
+        "report_label": "2026年三季报",
+        "revenue_yoy_pct": -33.5317440516,
         "source": "东方财富财务分析",
         "source_url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?code=SZ002244&type=web",
         "stale": false
       },
       "industry": "房地产开发",
       "market": 0,
-      "updated_at": "2026-09-23T03:36:04+00:00"
+      "updated_at": "2026-12-31T06:20:59+00:00"
     },
     "002245": {
       "company_intro": "江苏蔚蓝锂芯集团股份有限公司主要从事锂电池、LED芯片及金属物流配送三大业务。",
@@ -71556,13 +71556,13 @@
         "央国企改革"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -3746.16505104998,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:32:00+00:00",
+        "fetched_at": "2026-12-31T06:21:02+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": 445417675.79,
         "operating_cash_to_parent_profit": null,
@@ -108253,5 +108253,5 @@
       "updated_at": "2026-09-30T01:36:06+00:00"
     }
   },
-  "updated_at": "2026-12-31T06:01:19+00:00"
+  "updated_at": "2026-12-31T06:20:59+00:00"
 }
