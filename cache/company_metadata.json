@@ -96656,13 +96656,13 @@
         "半导体概念"
       ],
       "customer_summary": "",
-      "financial_as_of": "2026-12-30",
+      "financial_as_of": "2026-12-31",
       "financials": {
         "adjusted_profit_yoy_pct": -57.407422759351,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "basis": "year_to_date",
         "cash_ratio_status": "nonpositive_profit",
-        "fetched_at": "2026-12-30T01:36:07+00:00",
+        "fetched_at": "2026-12-31T05:55:48+00:00",
         "notice_date": "2026-10-31",
         "operating_cash_flow": -205149762.41,
         "operating_cash_to_parent_profit": null,
